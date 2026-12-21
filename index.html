@@ -563,12 +563,12 @@ const svPage=s=>{const im=svImgs(s);return `${ph(s.t,s.s,null,`<a href="#servici
 <section class="sec" style="padding-top:64px"><div class="w sdl">
 <div>
 <p class="lead">${s.intro}</p>
-<div class="sd-g">${im.slice(0,4).map(src=>`<img src="${src}" alt="${s.t}" data-src="${src}" loading="lazy">`).join('')}</div>
+<div class="sd-g">${im.slice(0,im.length>=4?4:2).map(src=>`<img src="${src}" alt="${s.t}" data-src="${src}" loading="lazy">`).join('')}</div>
 <h2 style="font-size:28px">Qué hacemos</h2><ul class="chk">${s.do.map(d=>`<li>${d}</li>`).join('')}</ul>
 <p class="h4">Ideal para</p><div class="tags">${s.for.map(f=>`<span>${f}</span>`).join('')}</div>
 <h2 style="font-size:28px">Preguntas frecuentes</h2>${faqBlock(s.faq)}
 </div>
-<aside class="side"><h3>Presupuesto de ${s.t.toLowerCase()}</h3><p style="color:var(--mut)">Mandanos fotos y medidas aproximadas. Si hace falta, coordinamos una visita para medir.</p>
+<aside class="side"><h3>Presupuesto para ${s.t}</h3><p style="color:var(--mut)">Mandanos fotos y medidas aproximadas. Si hace falta, coordinamos una visita para medir.</p>
 <a class="btn" href="#cotizar" data-pre="${s.id}">Pedir presupuesto</a>
 <a class="btn o" href="${wa(`Hola Cristales Aylen, quiero consultar por: ${s.t}`)}" target="_blank" rel="noopener">${waI} Consultar por WhatsApp</a>
 <p style="margin:22px 0 0;font-size:15px;color:var(--mut)">Lunes a viernes de 9 a 15 h y sábados de 9 a 12 h. Urgencias por WhatsApp.</p></aside>
