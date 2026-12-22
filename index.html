@@ -4,36 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Cristales Aylen — Vidriería en Lomas de Zamora</title>
-<meta name="claude:search" content="Sitio web de una vidriería de zona sur con secciones de servicios (cada uno con su página), obras con galería y visor de fotos, guía para elegir vidrio, comercios y obras, nosotros, tienda de vidrio espejo para artesanías con carrito y un cotizador paso a paso por WhatsApp. Estilo arquitectónico y sobrio: blanco, verde canto de vidrio y rojo de marca, con un panel de vidrio esmerilado sobre fotos reales de obras.">
+<meta name="claude:search" content="Sitio web de una vidriería de zona sur centrado en fotos reales de obras a pantalla completa: servicios con página propia, galería de obras con visor, guía para elegir vidrio, página para comercios y obras, tienda de vidrio espejo para artesanías con carrito y cotizador paso a paso por WhatsApp. Estilo editorial y arquitectónico, blanco con verde canto de vidrio y rojo de marca.">
 <meta name="description" content="Vidriería en Lomas de Zamora con 27 años de oficio. Vidrios, espejos, DVH, mamparas, puertas blindex y aberturas para casas, comercios, edificios y obras de zona sur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/frente-obra-l.webp" imagesrcset="img/frente-obra-s.webp 900w, img/frente-obra-l.webp 2000w" imagesizes="100vw">
 <style>
 :root{color-scheme:light dark;
---paper:light-dark(#ffffff,#0e1514);--mist:light-dark(#eef3f2,#151f1d);--mist2:light-dark(#e1eae8,#1c2826);
---ink:light-dark(#121817,#edf2f1);--mut:light-dark(#566563,#9db0ad);--line:light-dark(#d6e0de,#24312f);
---edge:light-dark(#2e5e57,#8fc1b8);--edged:#183b36;--red:#c8102e;--redh:#a90d26;
---ease:cubic-bezier(.2,.7,.1,1);--wd:118%}
+--paper:light-dark(#ffffff,#0f1514);--mist:light-dark(#f1f4f3,#161e1d);--mist2:light-dark(#e3e9e8,#1f2927);
+--ink:light-dark(#0f1413,#eef3f2);--mut:light-dark(#5b6765,#9fb0ad);--line:light-dark(#dfe5e4,#26302e);
+--edge:light-dark(#2e5e57,#8fc1b8);--edged:#163631;--red:#c8102e;--redh:#a50c25;
+--ease:cubic-bezier(.2,.7,.1,1);--wd:116%;--gut:clamp(20px,4vw,56px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.62 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 html{scroll-padding-top:90px}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:var(--wd);font-weight:700;letter-spacing:-.025em;line-height:1.04;margin:0 0 .5em;text-wrap:balance}
-h1{font-size:clamp(40px,5.6vw,72px)}h2{font-size:clamp(30px,3.8vw,48px)}h3{font-size:21px;letter-spacing:-.015em;line-height:1.2}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:var(--wd);font-weight:650;letter-spacing:-.028em;line-height:1.02;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,96px)}h2{font-size:clamp(32px,4.2vw,60px)}h3{font-size:21px;letter-spacing:-.015em;line-height:1.2;font-weight:600}
 p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:block}
-.w{max-width:1280px;margin:0 auto;padding:0 32px}
-.lead{font-size:19px;color:var(--mut);max-width:36em;line-height:1.55}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:2px;font:600 16px Archivo,sans-serif;text-decoration:none;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer;transition:background .2s}
+.w{max-width:1440px;margin:0 auto;padding:0 var(--gut)}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--mut);max-width:34em;line-height:1.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:2px;font:600 16px Archivo,sans-serif;text-decoration:none;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer;transition:background .2s}
 .btn:hover{background:var(--redh);border-color:var(--redh)}
 .btn.o{background:transparent;color:inherit;border-color:currentColor}.btn.o:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
 .btn.g{background:var(--edge);border-color:var(--edge);color:var(--paper)}
-.btn svg{width:18px;height:18px;flex:none}
-.lk{font-weight:600;text-decoration:underline;text-decoration-color:var(--edge);text-decoration-thickness:2px;text-underline-offset:6px}
+.btn svg{width:19px;height:19px;flex:none}
+.lk{font-weight:600;text-decoration:underline;text-decoration-color:var(--edge);text-decoration-thickness:2px;text-underline-offset:7px}
 .lk:hover{color:var(--edge)}
 :focus-visible{outline:2px solid var(--edge);outline-offset:3px}
-.sec{padding:120px 0}.sec.t{padding-top:0}
-.hr{border:0;border-top:1px solid var(--line);margin:0}
+.sec{padding:clamp(80px,10vw,150px) 0}.sec.t{padding-top:0}
+.cap{font-size:14px;color:var(--mut)}
+.ph-img{background:var(--mist);overflow:hidden}
+.ph-img img{width:100%;height:100%;object-fit:cover}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -41,26 +44,26 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 
 <style>
 #top{position:fixed;inset:0 0 auto;z-index:40;color:#fff;transition:background .3s,color .3s,border-color .3s;border-bottom:1px solid transparent}
-#top.solid{background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);border-color:var(--line)}
-#top .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:80px}
+#top.solid{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:var(--ink);border-color:var(--line)}
+#top .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
 .logo{text-decoration:none;text-align:center;line-height:.9;flex:none}
 .logo b{font:900 20px "Playfair Display",Georgia,serif;display:block}
 .logo span{display:block;border-top:1.5px solid currentColor;font:600 9px Archivo,sans-serif;letter-spacing:.34em;margin-top:5px;padding-top:4px}
 #nav{display:flex;gap:2px;list-style:none;margin:0;padding:0}
-#nav a{display:block;padding:10px 13px;text-decoration:none;font-size:15px;font-weight:500;opacity:.82}
+#nav a{display:block;padding:10px 13px;text-decoration:none;font-size:15px;font-weight:500;opacity:.8}
 #nav a:hover,#nav a.on{opacity:1}
-#nav a.on{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:1.5px}
+#nav a.on{text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:1.5px}
 .tr{display:flex;gap:10px;align-items:center}
-.tr .btn{min-height:44px;padding:0 18px;font-size:15px}
-.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid color-mix(in srgb,currentColor 35%,transparent);background:none;color:inherit;cursor:pointer;position:relative}
+.tr .btn{min-height:46px;padding:0 20px;font-size:15px}
+.ib{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid color-mix(in srgb,currentColor 35%,transparent);background:none;color:inherit;cursor:pointer;position:relative}
 .ib svg{width:19px;height:19px}
 #cartN{position:absolute;top:-3px;right:-3px;background:var(--red);color:#fff;border-radius:20px;font-size:11px;font-weight:700;min-width:19px;height:19px;display:grid;place-items:center;padding:0 5px}
 #cartN:empty{display:none}
 #burger{display:none}
-@media(max-width:1080px){#nav,.tr .btn{display:none}#burger{display:grid}}
+@media(max-width:1120px){#nav,.tr .btn{display:none}#burger{display:grid}}
 #mm{position:fixed;inset:0;z-index:60;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;padding:22px 24px;transform:translateY(-102%);transition:transform .45s var(--ease);visibility:hidden;overflow:auto}
 #mm.on{transform:none;visibility:visible}
-#mm a{font:700 30px Archivo,sans-serif;font-stretch:var(--wd);letter-spacing:-.02em;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+#mm a{font:650 30px Archivo,sans-serif;font-stretch:var(--wd);letter-spacing:-.02em;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
 #mm .x{align-self:flex-end;margin-bottom:16px}
 </style>
 <header id="top"><div class="w">
@@ -76,134 +79,141 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 
 <style>
 #app{min-height:80vh}
-#app.leave{opacity:0;transition:opacity .18s}
+#app.leave{opacity:0;transition:opacity .16s}
 #app.enter{animation:fin .45s var(--ease)}
 @keyframes fin{from{opacity:0}}
 
 /* hero */
-.hero{position:relative;min-height:min(100svh,940px);display:flex;align-items:center;color:#fff;background:#1a2321;overflow:hidden}
-.hero .sl{position:absolute;inset:0}
-.hero .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.8s ease}
-.hero .sl img.on{opacity:1}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c1312d0 0%,#0c131280 42%,#0c131210 75%)}
-.hero .w{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:90px}
-.pane{position:relative;max-width:660px;padding:48px 48px 42px 54px;background:linear-gradient(135deg,#ffffff26,#ffffff0d 60%,#ffffff1a);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);border:1px solid #ffffff3d;border-radius:2px;box-shadow:0 40px 80px -30px #0008;animation:pane 1.1s var(--ease) both}
-.pane::before{content:"";position:absolute;left:0;top:-1px;bottom:-1px;width:7px;background:linear-gradient(180deg,#b9e3da,#3f7d73 45%,#1c4842);box-shadow:1px 0 0 #ffffff55}
-.pane::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#ffffff1f 42%,transparent 52%);pointer-events:none}
-@keyframes pane{from{opacity:0;transform:translateY(18px);backdrop-filter:blur(0)}}
-.pane h1{margin-bottom:22px}
-.pane p{font-size:19px;color:#e6eeec;max-width:30em}
-.pane .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.pane .btn.o{color:#fff;border-color:#ffffff99}
-.trust{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:24px;border-top:1px solid #ffffff33;font-size:15px;color:#d5e1de}
-.trust b{display:block;color:#fff;font-size:22px;font-stretch:var(--wd);font-weight:700}
-.dots{position:absolute;right:32px;bottom:34px;z-index:3;display:flex;gap:8px}
-.dots button{width:28px;height:28px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
-.dots button::after{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid #fff;transition:background .3s}
-.dots button.on::after{background:#fff}
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;color:#fff;background:#18201f;overflow:hidden}
+.hero .sl,.hero .sl img{position:absolute;inset:0;width:100%;height:100%}
+.hero .sl img{object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.6s ease,transform 8s linear}
+.hero .sl img.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b1110f2 0%,#0b1110a8 30%,#0b111030 64%,#0b111077 100%),linear-gradient(90deg,#0b111088,transparent 60%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:0}
+.hero h1{max-width:11.5em;margin-bottom:26px}
+.hero .lead{color:#dfe8e6;max-width:32em;margin-bottom:34px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.o{color:#fff;border-color:#ffffffa0}
+.strip{margin-top:clamp(40px,6vh,72px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.4fr);border-top:1px solid #ffffff38;background:linear-gradient(90deg,#ffffff10,#ffffff06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);margin-inline:calc(-1*var(--gut));padding-inline:var(--gut)}
+.strip>div{padding:20px 24px 24px 0}
+.strip>div+div{padding-left:24px;border-left:1px solid #ffffff22}
+.strip b{display:block;font-size:24px;font-stretch:var(--wd);font-weight:650;letter-spacing:-.02em}
+.strip span{font-size:14px;color:#c9d6d3}
+.strip .now{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.strip .now span{display:block}
+.dots{display:flex;gap:4px}
+.dots button{width:30px;height:30px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
+.dots button::after{content:"";width:18px;height:2px;background:#ffffff66;transition:background .3s,width .3s}
+.dots button.on::after{background:#fff;width:26px}
+@media(max-width:900px){.strip{grid-template-columns:1fr 1fr}.strip>div:nth-child(3){display:none}.strip .now{grid-column:1/-1;border-left:0!important;padding-left:0!important;border-top:1px solid #ffffff22}}
+
+/* intro statement */
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:end}
+.intro p.big{font-size:clamp(26px,2.9vw,42px);font-stretch:108%;line-height:1.22;letter-spacing:-.02em;font-weight:500;margin:0;text-wrap:balance}
+.intro .acts{display:grid;gap:12px}
+@media(max-width:900px){.intro{grid-template-columns:1fr}}
 
 /* doors */
-.doors{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
-.door{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);text-decoration:none;min-height:400px;border-right:1px solid var(--line)}
-.door:last-child{border-right:0}
-.door>div{padding:56px 40px 48px max(32px,calc((100vw - 1280px)/2 + 32px));display:flex;flex-direction:column}
-.door:last-child>div{padding-left:48px}
-.door h2{font-size:clamp(28px,2.8vw,38px)}
-.door p{color:var(--mut)}
-.door ul{list-style:none;padding:0;margin:8px 0 28px;display:grid;gap:6px;font-size:16px}
-.door li::before{content:"";display:inline-block;width:14px;height:1.5px;background:var(--edge);vertical-align:middle;margin-right:10px}
-.door .lk{margin-top:auto}
-.door img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
-.door:hover .lk{color:var(--edge)}
-@media(max-width:1100px){.doors{grid-template-columns:1fr}.door{border-right:0;border-bottom:1px solid var(--line)}.door>div,.door:last-child>div{padding:48px 32px}}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.door{position:relative;display:block;aspect-ratio:4/5;max-height:860px;width:100%;overflow:hidden;color:#fff;text-decoration:none;background:#222}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.door:hover img{transform:scale(1.035)}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b1110e6 0%,#0b111066 40%,transparent 70%)}
+.door div{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:clamp(24px,3.4vw,52px)}
+.door h2{font-size:clamp(30px,3.2vw,48px);margin-bottom:12px}
+.door p{color:#d8e3e1;margin:0 0 20px;max-width:28em}
+.door .lk{color:#fff;text-decoration-color:#ffffffaa}
+@media(max-width:800px){.doors{grid-template-columns:1fr}.door{aspect-ratio:4/4.4}}
 
-/* index list of services */
-.ix{border-top:1px solid var(--ink)}
-.ix a{display:grid;grid-template-columns:56px minmax(0,1.1fr) minmax(0,1.3fr) 120px;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s,padding .3s var(--ease)}
-.ix a:hover{background:var(--mist);padding-inline:16px}
-.ix .n{font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
-.ix h3{margin:0;font-size:24px}
-.ix p{margin:0;color:var(--mut);font-size:16px}
-.ix img{width:120px;height:78px;object-fit:cover;opacity:.0;transform:scale(.96);transition:opacity .3s,transform .3s var(--ease)}
-.ix a:hover img,.ix a:focus-visible img{opacity:1;transform:none}
-.shd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:48px}
-.shd p{margin:0}
-@media(max-width:900px){.shd{grid-template-columns:1fr;gap:16px;margin-bottom:32px}}
+/* rail */
+.rhd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.rhd h2{margin:0}
+.arr{display:flex;gap:8px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--gut);scroll-padding-inline:var(--gut);max-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail a{flex:0 0 clamp(250px,23vw,340px);scroll-snap-align:start;text-decoration:none}
+.rail .ph-img{aspect-ratio:3/4;margin-bottom:16px}
+.rail img{transition:transform 1.2s var(--ease)}
+.rail a:hover img{transform:scale(1.04)}
+.rail h3{margin-bottom:4px}.rail p{color:var(--mut);font-size:15px;margin:0}
+.rail a:hover h3{color:var(--edge)}
+.railw{max-width:1440px;margin:0 auto}
 
-/* statement band */
-.band{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--mist)}
-.band img{width:100%;height:100%;object-fit:cover;min-height:520px}
-.band>div{padding:80px max(32px,calc((100vw - 1280px)/2 + 32px)) 80px 72px;display:flex;flex-direction:column;justify-content:center}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 28px;margin-top:34px}
-.facts b{display:block;font-size:44px;font-stretch:var(--wd);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--edge);margin-bottom:8px}
-.facts span{font-size:15px;color:var(--mut)}
-@media(max-width:900px){.band{grid-template-columns:1fr}.band img{min-height:300px;max-height:360px}.band>div{padding:56px 32px}}
+/* projects bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(110px,11vw,170px);gap:10px}
+.bento button{border:0;padding:0;background:var(--mist);cursor:zoom-in;position:relative;overflow:hidden}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.bento button:hover img{transform:scale(1.04)}
+.bento span{position:absolute;left:0;bottom:0;padding:9px 14px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:500;transform:translateY(100%);transition:transform .35s var(--ease)}
+.bento button:hover span,.bento button:focus-visible span{transform:none}
+.b1{grid-column:span 5;grid-row:span 4}.b2{grid-column:span 4;grid-row:span 2}.b3{grid-column:span 3;grid-row:span 3}.b4{grid-column:span 4;grid-row:span 2}.b5{grid-column:span 3;grid-row:span 3}.b6{grid-column:span 4;grid-row:span 2}.b7{grid-column:span 3;grid-row:span 2}
+@media(max-width:800px){.bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:6px}.bento button{grid-column:span 1!important;grid-row:span 2!important}.bento .b1{grid-column:span 2!important;grid-row:span 3!important}.bento span{transform:none;font-size:12px}}
+
+/* facts band */
+.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--edged);color:#fff}
+.band .ph-img{min-height:560px}
+.band>div:last-child{padding:clamp(48px,7vw,110px) var(--gut);display:flex;flex-direction:column;justify-content:center}
+.band .lead{color:#c3d9d5}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin-top:40px;border-top:1px solid #ffffff2a;padding-top:36px}
+.facts b{display:block;font-size:clamp(34px,3.4vw,50px);font-stretch:var(--wd);font-weight:650;letter-spacing:-.03em;line-height:1;margin-bottom:10px}
+.facts span{font-size:15px;color:#bcd2ce}
+@media(max-width:900px){.band{grid-template-columns:1fr}.band .ph-img{min-height:0;aspect-ratio:4/3}}
 
 /* process */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:48px}
-.steps div{padding:26px 28px 0 0;border-right:1px solid var(--line)}
-.steps div+div{padding-left:28px}
-.steps div:last-child{border-right:0}
-.steps .n{font-size:14px;color:var(--edge);font-weight:600;font-variant-numeric:tabular-nums;display:block;margin-bottom:28px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:56px}
+.steps div{padding:28px 32px 0 0}
+.steps div+div{padding-left:32px;border-left:1px solid var(--line)}
+.steps .n{font-size:14px;color:var(--edge);font-weight:600;display:block;margin-bottom:36px}
 .steps p{color:var(--mut);font-size:16px;margin:0}
-@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps div{padding:22px 16px 26px 0!important;border-right:0;border-bottom:1px solid var(--line)}.steps div:nth-child(even){padding-left:16px!important;border-left:1px solid var(--line)}}
-
-/* works strip */
-.works{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:280px 280px;gap:6px}
-.works button{border:0;padding:0;background:#222;cursor:zoom-in;position:relative;overflow:hidden}
-.works button:first-child{grid-row:span 2}
-.works img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.works button:hover img{transform:scale(1.03)}
-.works span,.gal span{position:absolute;left:0;bottom:0;padding:10px 14px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:500}
-@media(max-width:800px){.works{grid-template-columns:1fr 1fr;grid-template-rows:240px 160px 160px}.works button:first-child{grid-column:span 2;grid-row:auto}.works button:nth-child(n+6){display:none}}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps div{padding:22px 16px 26px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}.steps div:nth-child(even){padding-left:16px!important;border-left:1px solid var(--line)!important}}
 
 /* reviews */
-.rq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:64px;align-items:start}
-.rvw{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:1px solid var(--ink)}
+.rq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.rvw{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:1px solid var(--ink)}
 .rvw::-webkit-scrollbar{display:none}
-.rvw figure{flex:0 0 100%;scroll-snap-align:start;margin:0;padding:34px 0 0}
-.rvw blockquote{margin:0 0 26px;font-size:clamp(24px,2.6vw,34px);font-stretch:108%;font-weight:500;letter-spacing:-.015em;line-height:1.25;text-wrap:balance}
-.rvw figcaption{color:var(--mut);font-size:15px}
-.rvw figcaption b{color:var(--ink);font-weight:600}
-.st{color:#d49a00;letter-spacing:2px;font-size:15px;margin-bottom:18px}
-.rnav{display:flex;align-items:center;gap:14px;margin-top:30px;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
-.gscore{display:flex;align-items:baseline;gap:12px;margin:20px 0 6px}
-.gscore b{font-size:72px;font-stretch:var(--wd);font-weight:700;letter-spacing:-.04em;line-height:1}
-@media(max-width:900px){.rq{grid-template-columns:1fr;gap:20px}}
+.rvw figure{flex:0 0 100%;scroll-snap-align:start;margin:0;padding:36px 0 0}
+.rvw blockquote{margin:0 0 28px;font-size:clamp(24px,2.7vw,38px);font-stretch:106%;font-weight:500;letter-spacing:-.018em;line-height:1.24;text-wrap:balance}
+.rvw figcaption{color:var(--mut);font-size:15px}.rvw figcaption b{color:var(--ink);font-weight:600}
+.st{color:#cf9400;letter-spacing:2px;font-size:15px;margin-bottom:18px}
+.rnav{display:flex;align-items:center;gap:12px;margin-top:32px;font-size:14px;color:var(--mut)}
+.gscore{display:flex;align-items:baseline;gap:14px;margin:22px 0 6px}
+.gscore b{font-size:clamp(60px,6vw,88px);font-stretch:var(--wd);font-weight:650;letter-spacing:-.04em;line-height:1}
+@media(max-width:900px){.rq{grid-template-columns:1fr;gap:16px}}
 
 /* closing */
-.close{background:var(--edged);color:#fff;position:relative;overflow:hidden}
-.close .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end;padding-block:96px}
-.close p{color:#c4dad6;font-size:19px;margin:0}
+.close{position:relative;color:#fff;overflow:hidden;background:#18201f}
+.close .ph-img{position:absolute;inset:0}
+.close::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1110ee 0%,#0b1110c0 50%,#0b111070)}
+.close .w{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end;padding-block:clamp(90px,10vw,150px)}
+.close p{color:#d3dfdc;font-size:19px;margin:0;max-width:30em}
 .close .acts{display:grid;gap:12px}
-.close .btn.o{color:#fff;border-color:#ffffff80}
-.close::before{content:"";position:absolute;inset:0 0 0 auto;width:42%;background:linear-gradient(115deg,transparent,#ffffff0a 40%,#ffffff14);border-left:1px solid #ffffff1f}
-@media(max-width:860px){.close .w{grid-template-columns:1fr;padding-block:72px}}
+.close .btn.o{color:#fff;border-color:#ffffff99}
+@media(max-width:860px){.close .w{grid-template-columns:1fr}}
 
 /* page header */
-.ph{padding:168px 0 56px;border-bottom:1px solid var(--line)}
-.ph .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:end}
-.ph h1{margin:0}.ph .lead{margin:0}
-.crumb{font-size:14px;color:var(--mut);margin-bottom:24px}.crumb a{text-decoration:none}.crumb a:hover{color:var(--edge)}
-.phimg{height:min(46vw,520px);overflow:hidden}
-.phimg img{width:100%;height:100%;object-fit:cover}
+.ph{padding:176px 0 56px}
+.ph .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end}
+.ph h1{margin:0;font-size:clamp(40px,5.6vw,84px)}.ph .lead{margin:0}
+.crumb{font-size:14px;color:var(--mut);margin-bottom:28px}.crumb a{text-decoration:none}.crumb a:hover{color:var(--edge)}
+.phimg{height:min(56vw,680px)}
 @media(max-width:900px){.ph .grid{grid-template-columns:1fr;gap:18px}}
 
 /* service detail */
-.sdl{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:72px;align-items:start}
-.sdl .lead{color:var(--ink);font-size:21px}
-.sd-g{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:48px 0}
-.sd-g img{width:100%;aspect-ratio:4/5;object-fit:cover;cursor:zoom-in}
-.chk{list-style:none;padding:0;margin:0 0 36px;border-top:1px solid var(--line)}
-.chk li{padding:14px 0 14px 30px;border-bottom:1px solid var(--line);position:relative}
-.chk li::before{content:"";position:absolute;left:0;top:24px;width:14px;height:1.5px;background:var(--edge)}
-.side{position:sticky;top:110px;border:1px solid var(--line);padding:34px;background:var(--paper)}
-.side::before{content:"";display:block;height:5px;margin:-34px -34px 30px;background:linear-gradient(90deg,#b9e3da,#3f7d73 50%,#1c4842)}
-.side h3{font-size:24px}
-.side .btn{width:100%;margin-top:10px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 36px}.tags span{background:var(--mist);padding:6px 14px;font-size:15px}
+.sdl{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.sdl>div>.lead{color:var(--ink);font-size:clamp(19px,1.7vw,23px);line-height:1.5;max-width:none}
+.sd-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:56px 0}
+.sd-g button{border:0;padding:0;background:var(--mist);cursor:zoom-in;aspect-ratio:4/5;overflow:hidden}
+.sd-g img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.sd-g button:hover img{transform:scale(1.03)}
+.chk{list-style:none;padding:0;margin:0 0 40px;border-top:1px solid var(--line)}
+.chk li{padding:15px 0 15px 32px;border-bottom:1px solid var(--line);position:relative}
+.chk li::before{content:"";position:absolute;left:0;top:26px;width:16px;height:1.5px;background:var(--edge)}
+.side{position:sticky;top:112px;border:1px solid var(--line);padding:36px;background:var(--paper)}
+.side::before{content:"";display:block;height:5px;margin:-36px -36px 32px;background:linear-gradient(90deg,#b9e3da,#3f7d73 50%,#1c4842)}
+.side h3{font-size:24px}.side .btn{width:100%;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px}.tags span{background:var(--mist);padding:7px 15px;font-size:15px}
 .h4{font-size:15px;font-weight:600;color:var(--mut);margin:0 0 14px}
-@media(max-width:960px){.sdl{grid-template-columns:1fr;gap:40px}.side{position:static}}
+@media(max-width:960px){.sdl{grid-template-columns:1fr}.side{position:static}}
 
 /* faq */
 .faq{border-top:1px solid var(--line)}
@@ -214,46 +224,47 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{color:var(--mut);padding-bottom:22px;margin:0;max-width:40em}
 
-/* grid of services on servicios page */
-.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 28px}
+/* services grid */
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px 20px}
 .sg a{text-decoration:none;display:block}
-.sg .im{aspect-ratio:4/3;overflow:hidden;margin-bottom:18px;background:var(--mist)}
-.sg img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.sg a:hover img{transform:scale(1.03)}
+.sg .ph-img{aspect-ratio:4/5;margin-bottom:18px}
+.sg img{transition:transform 1.2s var(--ease)}
+.sg a:hover img{transform:scale(1.035)}
 .sg h3{margin-bottom:6px}.sg p{color:var(--mut);margin:0;font-size:16px}
 .sg a:hover h3{color:var(--edge)}
-@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}}
+@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 12px}}
 
 /* gallery */
 .flt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:32px}
-.flt button{min-height:42px;padding:0 16px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 15px Archivo,sans-serif;cursor:pointer;border-radius:2px}
+.flt button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 15px Archivo,sans-serif;cursor:pointer;border-radius:2px}
 .flt button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.gal{columns:3 280px;column-gap:6px}
-.gal button{display:block;width:100%;margin:0 0 6px;padding:0;border:0;overflow:hidden;position:relative;cursor:zoom-in;background:var(--mist);break-inside:avoid}
+.gal{columns:3 300px;column-gap:10px}
+.gal button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;overflow:hidden;position:relative;cursor:zoom-in;background:var(--mist);break-inside:avoid}
 .gal img{width:100%;height:auto;transition:transform 1.2s var(--ease)}
 .gal button:hover img{transform:scale(1.03)}
-#lb{position:fixed;inset:0;z-index:80;background:#0c1312f2;display:none;align-items:center;justify-content:center;padding:70px 80px}
+.gal span{position:absolute;left:0;bottom:0;padding:9px 14px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:500}
+#lb{position:fixed;inset:0;z-index:80;background:#0b1110f4;display:none;align-items:center;justify-content:center;padding:70px 84px}
 #lb.on{display:flex;animation:fin .25s}
 #lb img{max-width:100%;max-height:100%;object-fit:contain}
 #lb .ib{position:absolute;color:#fff;background:#0006}
-#lbx{top:18px;right:18px}#lbp{left:18px;top:calc(50% - 22px)}#lbn{right:18px;top:calc(50% - 22px)}
+#lbx{top:18px;right:18px}#lbp{left:18px;top:calc(50% - 23px)}#lbn{right:18px;top:calc(50% - 23px)}
 #lbc{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#c8d6d3;font-size:14px}
 @media(max-width:600px){#lb{padding:70px 0}#lbp,#lbn{top:auto;bottom:12px}}
 
 /* guide */
 .gt{width:100%;border-collapse:collapse;font-size:16px}
-.gt th,.gt td{text-align:left;padding:18px 16px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.gt th,.gt td{text-align:left;padding:20px 16px 20px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .gt thead th{font-size:14px;color:var(--mut);font-weight:500;border-bottom:1px solid var(--ink)}
-.gt tbody th{font-size:19px;font-stretch:var(--wd);font-weight:700;letter-spacing:-.01em;min-width:9em}
-.gt tbody th small{display:block;font:400 14px Archivo,sans-serif;color:var(--mut);letter-spacing:0;margin-top:4px}
+.gt tbody th{font-size:20px;font-stretch:var(--wd);font-weight:650;letter-spacing:-.01em;min-width:9em}
+.gt tbody th small{display:block;font:400 14px/1.5 Archivo,sans-serif;color:var(--mut);letter-spacing:0;margin-top:6px;max-width:30em}
 .lv{display:inline-flex;gap:3px;vertical-align:middle}.lv i{width:16px;height:6px;background:var(--mist2)}.lv i.f{background:var(--edge)}
 .gt td.u{color:var(--mut)}
 
 /* shop */
-.shop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:72px;align-items:start}
-.pimg{background:#1d2a28;position:sticky;top:110px}
+.shop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.pimg{background:#1d2a28;position:sticky;top:112px}
 .pimg svg{display:block;width:100%;height:auto}
-.pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:24px 0;border:0;padding:0}
+.pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:26px 0;border:0;padding:0}
 .pk legend{font-weight:600;margin-bottom:10px;font-size:15px}
 .pk label{border:1px solid var(--line);padding:16px 18px;cursor:pointer;position:relative;transition:border-color .2s}
 .pk input{position:absolute;opacity:0}
@@ -261,20 +272,20 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .pk label:has(input:focus-visible){outline:2px solid var(--edge);outline-offset:2px}
 .pk b{display:block;font-size:20px;font-stretch:var(--wd)}.pk small{color:var(--mut);font-size:15px}
 .pk em{position:absolute;top:14px;right:14px;color:var(--edge);font:600 12px Archivo,sans-serif;font-style:normal}
-.price{font-size:48px;font-stretch:var(--wd);font-weight:700;letter-spacing:-.03em}
+.price{font-size:50px;font-stretch:var(--wd);font-weight:650;letter-spacing:-.03em}
 .old{text-decoration:line-through;color:var(--mut);font-size:18px;margin-left:12px}
 .qty{display:inline-flex;align-items:center;border:1px solid var(--line)}
-.qty button{width:50px;height:50px;border:0;background:none;color:var(--ink);font-size:22px;cursor:pointer}
+.qty button{width:52px;height:52px;border:0;background:none;color:var(--ink);font-size:22px;cursor:pointer}
 .qty output{min-width:34px;text-align:center;font-weight:700}
 .buy{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px}.buy .btn{flex:1}
 .perks{border-top:1px solid var(--line)}
 .perks div{padding:16px 0;border-bottom:1px solid var(--line)}
 .perks b{display:block}.perks span{color:var(--mut);font-size:15px}
-.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-top:80px;overflow-x:auto}
-.tabs button{border:0;background:none;color:var(--mut);font:600 16px Archivo,sans-serif;padding:16px 22px 16px 0;margin-right:22px;cursor:pointer;border-bottom:2px solid transparent;flex:none}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-top:80px;overflow-x:auto}
+.tabs button{border:0;background:none;color:var(--mut);font:600 16px Archivo,sans-serif;padding:16px 0;margin-right:30px;cursor:pointer;border-bottom:2px solid transparent;flex:none}
 .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--edge)}
 .tp{padding:30px 0;max-width:760px}
-@media(max-width:900px){.shop{grid-template-columns:1fr;gap:32px}.pimg{position:static}}
+@media(max-width:900px){.shop{grid-template-columns:1fr}.pimg{position:static}}
 
 /* forms & wizard */
 .fld{display:grid;gap:6px;margin-bottom:18px}.fld>span{font-weight:600;font-size:15px}
@@ -282,10 +293,10 @@ input,select,textarea{width:100%;min-height:52px;font:16px Archivo,sans-serif;pa
 input:focus,select:focus,textarea:focus{outline:0;border-color:var(--edge);box-shadow:0 0 0 3px color-mix(in srgb,var(--edge) 20%,transparent)}
 textarea{min-height:120px;resize:vertical}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.wzl{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.6fr);gap:64px;align-items:start}
-.wsteps{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink);position:sticky;top:110px}
+.wzl{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.6fr);gap:clamp(28px,5vw,80px);align-items:start}
+.wsteps{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink);position:sticky;top:112px}
 .wsteps li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--mut);display:flex;gap:14px;font-weight:500}
-.wsteps li span{font-variant-numeric:tabular-nums;width:22px}
+.wsteps li span{width:22px}
 .wsteps li.on{color:var(--ink);font-weight:700}.wsteps li.dn{color:var(--edge)}
 .opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
 .opts label{border:1px solid var(--line);padding:16px 18px;cursor:pointer;font-weight:600;display:flex;flex-direction:column;gap:4px;position:relative;transition:border-color .2s}
@@ -297,33 +308,30 @@ textarea{min-height:120px;resize:vertical}
 .wnav{display:flex;justify-content:space-between;gap:10px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 .sum{background:var(--mist);padding:22px;white-space:pre-wrap;font-size:15px;margin-top:6px}
 .err{color:var(--red);font-weight:600;min-height:24px;margin-top:12px}
-@media(max-width:900px){.wzl{grid-template-columns:1fr;gap:28px}.wsteps{position:static;display:flex;border-top:0}.wsteps li{flex:1;border-bottom:3px solid var(--line);padding:0 0 10px;font-size:0;gap:0}.wsteps li span{font-size:13px}.wsteps li.on,.wsteps li.dn{border-color:var(--edge)}}
+@media(max-width:900px){.wzl{grid-template-columns:1fr}.wsteps{position:static;display:flex;border-top:0}.wsteps li{flex:1;border-bottom:3px solid var(--line);padding:0 0 10px;font-size:0;gap:0}.wsteps li span{font-size:13px}.wsteps li.on,.wsteps li.dn{border-color:var(--edge)}}
 
 /* contact */
-.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
 .cl{border-top:1px solid var(--ink)}
 .cl>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
-.cl dt,.cl .k{color:var(--mut);font-size:15px}
-.cl .v{font-size:18px}
+.cl .k{color:var(--mut);font-size:15px}.cl .v{font-size:18px}
 .cl a{text-decoration:none}.cl a:hover{color:var(--edge)}
-.map{display:block;position:relative;background:var(--mist);aspect-ratio:16/10;text-decoration:none;color:var(--ink);overflow:hidden;margin-bottom:24px}
+.map{display:block;position:relative;background:var(--mist);aspect-ratio:16/10;text-decoration:none;color:var(--ink);overflow:hidden;margin-bottom:28px}
 .map svg{width:100%;height:100%;display:block}
 .map span{position:absolute;left:16px;bottom:16px;background:var(--paper);padding:10px 16px;font-weight:600;font-size:15px}
-@media(max-width:900px){.ct{grid-template-columns:1fr;gap:40px}.cl>div{grid-template-columns:1fr;gap:2px}}
-
-/* split */
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
-.split img{width:100%;aspect-ratio:4/5;object-fit:cover}
-@media(max-width:900px){.split{grid-template-columns:1fr;gap:32px}}
-.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:40px}
-.who div{padding:24px 24px 0 0}.who div+div{padding-left:24px;border-left:1px solid var(--line)}
+@media(max-width:900px){.ct{grid-template-columns:1fr}.cl>div{grid-template-columns:1fr;gap:2px}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.split .ph-img{aspect-ratio:4/5}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:44px}
+.who div{padding:26px 26px 0 0}.who div+div{padding-left:26px;border-left:1px solid var(--line)}
 .who p{color:var(--mut);font-size:16px;margin:0}
 @media(max-width:860px){.who{grid-template-columns:1fr 1fr}.who div{padding:20px 12px 20px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
 </style>
 <main id="app" tabindex="-1"></main>
 
 <style>
-footer{border-top:1px solid var(--line);padding:80px 0 36px;font-size:15px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:88px 0 36px;font-size:15px;color:var(--mut)}
 footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
 footer h4{font:600 15px Archivo,sans-serif;color:var(--ink);margin:0 0 16px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
@@ -331,7 +339,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--edge)}
 footer .logo{color:var(--ink);display:inline-block;margin-bottom:20px}
 footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px}
 @media(max-width:860px){footer .fg{grid-template-columns:1fr 1fr}}
-#wa{position:fixed;right:22px;bottom:22px;z-index:45;height:54px;padding:0 20px 0 16px;border-radius:30px;background:#1fa855;color:#fff;display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 12px 30px -12px #0007}
+#wa{position:fixed;right:22px;bottom:22px;z-index:45;height:54px;padding:0 20px 0 16px;border-radius:30px;background:#1fa855;color:#fff;display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 12px 30px -12px #0008}
 #wa svg{width:24px;height:24px}
 </style>
 <footer><div class="w">
@@ -345,7 +353,6 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 </div></footer>
 
 <a id="wa" href="https://wa.me/5491164625899?text=Hola%20Cristales%20Aylen%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1 1 .5 2 1.1 2.8 1.2 1.7 2.7 3 4.6 3.8 1.6.6 2.3.7 3.1.5.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>WhatsApp</a>
-
 <nav id="bn" aria-label="Navegación rápida"></nav>
 
 <div id="lb" role="dialog" aria-label="Foto ampliada"><img id="lbi" alt=""><button class="ib" id="lbx" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button><button class="ib" id="lbp" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 6l-6 6 6 6"/></svg></button><button class="ib" id="lbn" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg></button><div id="lbc"></div></div>
@@ -353,53 +360,37 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 <style>
 #cart{position:fixed;inset:0;z-index:70;visibility:hidden}
 #cart.on{visibility:visible}
-#cart .bk{position:absolute;inset:0;background:#0c131299;opacity:0;transition:opacity .3s}
+#cart .bk{position:absolute;inset:0;background:#0b111099;opacity:0;transition:opacity .3s}
 #cart.on .bk{opacity:1}
 #cart .p{position:absolute;right:0;top:0;bottom:0;width:min(460px,100%);background:var(--paper);padding:28px;display:flex;flex-direction:column;gap:14px;overflow:auto;transform:translateX(100%);transition:transform .4s var(--ease)}
 #cart.on .p{transform:none}
 #cart .row{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:14px 0}
 .qs{display:flex;align-items:center;gap:6px}
 .qs button{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
-
 /* ===== mobile ===== */
-#bn{display:none}
+#bn{display:none}.hint{display:none}
 @media(max-width:760px){
  body{font-size:16px}
- .w{padding:0 20px}
- .sec{padding:72px 0}
  .lead{font-size:17px}
- h1{font-size:clamp(34px,9.6vw,44px)}h2{font-size:clamp(27px,7.4vw,34px)}
- .hero{min-height:0;align-items:flex-end}
- .hero::after{background:linear-gradient(0deg,#0c1312e6 10%,#0c131266 60%,#0c131233)}
- .hero .w{padding:120px 14px 18px}
- .pane{padding:28px 22px 24px 28px}
- .pane p{font-size:16px}
- .pane .cta .btn{flex:1 1 100%}
- .trust{gap:18px;margin-top:24px;padding-top:18px}.trust b{font-size:19px}
- .dots{top:96px;bottom:auto;right:16px}
- .door{grid-template-columns:1fr;min-height:0}.door img{order:-1;height:200px}
- .door>div,.door:last-child>div{padding:30px 20px 34px}
- .ix a{grid-template-columns:84px minmax(0,1fr);gap:16px;padding:16px 0}
- .ix a:hover{padding-inline:0;background:none}
- .ix .n{display:none}
- .ix img{opacity:1;transform:none;width:84px;height:64px;grid-row:1/3;grid-column:1}
- .ix h3{font-size:19px;grid-column:2}.ix p{grid-column:2;font-size:14.5px;line-height:1.45}
- .facts b{font-size:34px}
- .rvw blockquote{font-size:22px}
- .gscore b{font-size:56px}
- .sg{grid-template-columns:1fr 1fr;gap:26px 12px}.sg h3{font-size:17px}.sg p{display:none}.sg .im{margin-bottom:10px}
- .gal{columns:2;column-gap:4px}.gal button{margin-bottom:4px}.gal span{font-size:11px;padding:4px 8px}
- .flt{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px 20px;padding:0 20px 4px;scrollbar-width:none}.flt button{flex:none}
+ h1{font-size:clamp(36px,10.4vw,48px)}h2{font-size:clamp(28px,8vw,38px)}
+ .hero{height:auto;min-height:100svh;max-height:none}
+ .hero .w{min-height:100svh;padding-top:110px}
+ .hero .cta .btn{flex:1 1 100%}
+ .hero .lead{margin-bottom:26px}
+ .strip>div{padding:14px 12px 16px 0}.strip>div+div{padding-left:12px}.strip b{font-size:19px}.strip span{font-size:13px}
+ .rail a{flex-basis:72vw}
+ .sg h3{font-size:17px}.sg p{display:none}.sg .ph-img{margin-bottom:10px}
+ .gal{columns:2;column-gap:5px}.gal button{margin-bottom:5px}.gal span{font-size:11px;padding:4px 8px}
+ .flt{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*var(--gut)) 20px;padding:0 var(--gut) 4px;scrollbar-width:none}.flt button{flex:none}
  .gt thead{display:none}.gt tr{display:grid;grid-template-columns:1fr 1fr;padding:18px 0;border-bottom:1px solid var(--line);gap:8px 12px}
  .gt th,.gt td{border:0;padding:0}.gt tbody th{grid-column:1/-1;margin-bottom:4px}
  .gt td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}
  .gt td.u{grid-column:1/-1;font-size:15px}
- .ph{padding:116px 0 36px}
- .phimg{height:240px}
- .sd-g{margin:32px 0}
- .pimg svg{max-height:280px}
+ .ph{padding:120px 0 36px}.phimg{height:300px}
+ .sd-g{margin:36px 0;gap:6px}
  .two{grid-template-columns:1fr}
  .close .acts .btn{width:100%}
+ .side{padding:26px}.side::before{margin:-26px -26px 24px}
  footer{padding:56px 0 110px}footer .fg{grid-template-columns:1fr;gap:30px}
  #wa{display:none}
  #bn{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:45;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
@@ -408,14 +399,13 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
  #bn a.on{color:var(--edge)}
  #bn a.cta{color:#fff;background:var(--red);border-radius:8px;margin:0 3px}
  #bn a.wa{color:#1fa855}
- .hint{display:block!important;font-size:13px;color:var(--mut);margin:-8px 0 14px}
+ .hint{display:block;font-size:13px;color:var(--mut);margin:-6px 0 14px}
 }
-.hint{display:none}
 </style>
 <div id="cart" aria-hidden="true"><div class="bk" id="cbk"></div><div class="p" role="dialog" aria-label="Tu pedido">
   <div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:30px;margin:0">Tu pedido</h2><button class="ib" id="cx" type="button" aria-label="Cerrar pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <div id="items"></div>
-  <div style="display:flex;justify-content:space-between;font-size:22px;font-weight:700;font-stretch:118%"><span>Total</span><span id="tot">$0</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:22px;font-weight:700;font-stretch:116%"><span>Total</span><span id="tot">$0</span></div>
   <label class="fld"><span>Nombre</span><input id="cn" autocomplete="name"></label>
   <label class="fld"><span>Localidad y provincia</span><input id="cl" placeholder="Por ejemplo: Rosario, Santa Fe"></label>
   <button class="btn" id="send" type="button">Enviar pedido por WhatsApp</button>
@@ -428,161 +418,176 @@ const $=i=>document.getElementById(i);
 const fmt=n=>'$'+n.toLocaleString('es-AR');
 const WA='5491164625899';
 const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
-const I=(k,n)=>`img/${k}${n}.jpg`;
 const waI='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1 1 .5 2 1.1 2.8 1.2 1.7 2.7 3 4.6 3.8 1.6.6 2.3.7 3.1.5.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg>';
+const svg=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${p}</svg>`;
 const NAV=[['inicio','Inicio'],['servicios','Servicios'],['obras','Obras'],['guia','Qué vidrio elegir'],['empresas','Comercios y obras'],['tienda','Tienda'],['nosotros','Nosotros'],['contacto','Contacto']];
+const META={"frente-obra":[2000,1500],"hall-blindex":[1601,2000],"frente-blindex":[1600,2000],"frente-acceso":[1124,2000],"frente-edificio":[1586,2000],"puerta-edificio":[1406,2000],"puerta-aluminio":[1406,2000],"puerta-doble":[1021,2000],"mampara-1":[1601,2000],"mampara-2":[1600,2000],"mampara-3":[1688,2000],"mampara-4":[1124,2000],"mampara-5":[1124,2000],"mampara-6":[1124,2000],"mampara-7":[1124,2000],"mampara-8":[1124,2000],"espejo-led-1":[1124,2000],"espejo-led-2":[1406,2000],"espejo-arco":[1124,2000],"espejo-1":[1011,2000],"espejo-2":[1011,2000],"oficina-1":[2000,1280],"oficina-2":[1124,2000],"oficina-3":[1124,2000],"oficina-4":[1011,2000],"oficina-5":[1124,2000],"oficina-6":[1011,2000],"oficina-7":[1923,2000],"balcon-1":[1124,2000],"balcon-2":[2000,1367],"balcon-3":[1406,2000],"balcon-4":[1406,2000],"escalera-1":[1124,2000],"escalera-2":[1124,2000],"escalera-3":[1124,2000],"escalera-4":[1124,2000],"ventana-1":[1765,2000],"ventana-2":[1600,2000],"ventana-3":[2000,1126],"ventana-4":[1011,2000],"techo-1":[2000,1861],"ventanal-1":[1752,2000],"mueble-1":[2000,2000],"mesa-1":[1265,2000],"estante-1":[1406,2000],"mostrador-1":[2000,2000]};
+/* picture helper: n = photo name */
+const pic=(n,alt='',sizes='(max-width:800px) 100vw, 50vw',lazy=true)=>{const d=META[n]||[1600,2000];return`<img src="img/${n}-l.webp" srcset="img/${n}-s.webp 900w, img/${n}-l.webp 2000w" sizes="${sizes}" width="${d[0]}" height="${d[1]}" alt="${alt}" ${lazy?'loading="lazy" decoding="async"':'fetchpriority="high"'}>`};
 const SV=[
-{id:'puertas-blindex',t:'Puertas blindex',s:'Templado de 10 mm para frentes de locales y edificios.',img:['puertas',[2,3,1,4]],cat:'puertas',
+{id:'puertas-blindex',t:'Puertas blindex',s:'Templado de 10 mm para frentes de locales y edificios.',ph:['hall-blindex', 'frente-blindex', 'puerta-edificio', 'puerta-doble'],cat:'puertas',
  intro:'La puerta blindex es la cara de tu local. Instalamos y reparamos puertas de vidrio templado con herrajes, frenos hidráulicos y cerraduras, y respondemos rápido cuando una falla te deja el local abierto.',
  do:['Puertas blindex nuevas, simples o dobles, a medida','Cambio de freno hidráulico, zócalos, bisagras y cerraduras','Ajuste de puertas que arrastran o no cierran','Reposición de paños rotos con urgencia','Frentes completos con paños fijos y puerta'],
  for:['Locales comerciales','Edificios y consorcios','Oficinas','Consultorios'],
  faq:[['¿Qué vidrio lleva una puerta blindex?','Vidrio templado, normalmente de 10 mm. El templado es varias veces más resistente que el común y, si se rompe, se desgrana en trozos chicos que no cortan como una astilla.'],['¿Arreglan una puerta que ya está colocada?','Sí. La mayoría de las fallas son de herrajes o del freno, y se resuelven sin cambiar el vidrio.'],['¿Puedo cortar o agujerear un templado después?','No. El templado no se puede cortar ni perforar una vez fabricado, por eso medimos en obra antes de encargarlo.']]},
-{id:'vidrieras-frentes',t:'Vidrieras y frentes',s:'Frentes vidriados para comercios, oficinas y edificios.',img:['puertas',[1,4]],extra:['hero'],cat:'puertas',
+{id:'vidrieras-frentes',t:'Vidrieras y frentes',s:'Frentes vidriados para comercios, oficinas y edificios.',ph:['frente-obra', 'frente-acceso', 'frente-edificio', 'frente-blindex'],cat:'puertas',
  intro:'Diseñamos y colocamos frentes vidriados completos: vidriera, puerta y paños fijos con perfilería de aluminio. Un frente bien hecho deja ver el local desde la vereda y aguanta el uso de todos los días.',
  do:['Frentes completos de local con perfilería de aluminio','Vidrieras con vidrio laminado de seguridad','Frentes de edificios y halls de entrada','Reposición de vidrieras rotas, también de urgencia','Cambio de vidrio común por laminado'],
  for:['Comercios a la calle','Halls de edificios','Showrooms','Oficinas en planta baja'],
  faq:[['¿Qué vidrio conviene para una vidriera?','Laminado. Si se golpea, la lámina interna mantiene los trozos pegados y el hueco queda cerrado hasta que se reemplaza.'],['Me rompieron la vidriera, ¿qué hago?','Escribinos por WhatsApp con una foto y la dirección. En zona sur vamos en el acto para asegurar el local y medir el reemplazo.']]},
-{id:'reposicion-urgencias',t:'Reposición y urgencias',s:'Vidrios rotos en el día, en toda la zona sur.',img:['ventanas',[1,2]],extra:['puertas3'],cat:'ventanas',
+{id:'reposicion-urgencias',t:'Reposición y urgencias',s:'Vidrios rotos en el día, en toda la zona sur.',ph:['ventana-3', 'ventana-1', 'ventana-4', 'ventana-2'],cat:'ventanas',
  intro:'Se rompió un vidrio y no puede esperar. Medimos, cortamos y colocamos el reemplazo lo antes posible. Si traés la hoja al local, en muchos casos te la llevás lista el mismo día.',
  do:['Reposición de vidrios de ventanas, puertas y paños','Corte de vidrio a medida en el local','Vidrios comunes, laminados y templados','Atención de urgencias en comercios','Retiro de la hoja y entrega colocada'],
  for:['Casas','Locales','Edificios','Oficinas'],
  faq:[['¿Puedo llevar la ventana al local?','Sí. Traé la hoja a Colombres 917 y te colocamos el vidrio nuevo.'],['¿Cubren toda la zona sur?','Sí: Lomas de Zamora, Banfield, Temperley, Adrogué, Lanús, Turdera, Llavallol y alrededores.']]},
-{id:'dvh',t:'DVH doble vidriado',s:'Aislación térmica y acústica para casas y oficinas.',img:['ventanas',[3,1]],extra:['oficinas2'],cat:'ventanas',
+{id:'dvh',t:'DVH doble vidriado',s:'Aislación térmica y acústica para casas y oficinas.',ph:['ventanal-1', 'ventana-1', 'ventana-2', 'ventana-4'],cat:'ventanas',
  intro:'El DVH son dos vidrios separados por una cámara de aire sellada. Aísla mucho mejor que un vidrio simple: entra menos frío, menos calor y menos ruido de la calle, y se empaña mucho menos.',
  do:['Fabricación de DVH a medida','Combinaciones con laminado de seguridad','Cambio de vidrio simple por DVH cuando la carpintería lo permite','Ventanales y paños fijos de obra'],
  for:['Dormitorios sobre avenidas','Departamentos','Oficinas','Obras nuevas'],
  faq:[['¿Puedo poner DVH en mi ventana actual?','Depende del perfil: el DVH es más grueso que un vidrio simple. Lo vemos en una visita o con fotos de la ventana.'],['¿Sirve para el ruido?','Sí, reduce bastante el ruido. Si el ruido es muy fuerte, se combina con un vidrio laminado de un lado.']]},
-{id:'espejos',t:'Espejos y espejos LED',s:'A medida, biselados y con luz LED.',img:['espejos',[1,3,2,4]],cat:'espejos',
+{id:'espejos',t:'Espejos y espejos LED',s:'A medida, biselados y con luz LED.',ph:['espejo-led-1', 'espejo-arco', 'espejo-led-2', 'espejo-1'],cat:'espejos',
  intro:'Hacemos espejos a medida para baños, dormitorios, gimnasios y locales: con bisel, con canto pulido o con luz LED integrada. Cortamos en el taller y te lo dejamos instalado.',
  do:['Espejos a medida con canto pulido o biselado','Espejos con LED perimetral o retroiluminado','Espejos de cuerpo entero y para gimnasios','Espejos para muebles y revestimientos','Espejo cortado para artesanías (ver tienda)'],
  for:['Baños','Dormitorios y vestidores','Gimnasios y estudios','Peluquerías y locales'],
  faq:[['¿Los espejos LED se pueden hacer de cualquier medida?','Sí, se fabrican a medida. Contanos el ancho, el alto y dónde va el enchufe.'],['¿Instalan espejos grandes de gimnasio?','Sí, medimos la pared y los colocamos con fijaciones adecuadas para su peso.']]},
-{id:'mamparas',t:'Mamparas de baño',s:'Corredizas, batientes y paños fijos en templado.',img:['mamparas',[1,3,2,4]],cat:'mamparas',
+{id:'mamparas',t:'Mamparas de baño',s:'Corredizas, batientes y paños fijos en templado.',ph:['mampara-1', 'mampara-2', 'mampara-3', 'mampara-4'],cat:'mamparas',
  intro:'Mamparas a medida en vidrio templado, transparente o esmerilado, con perfiles de aluminio o herrajes a la vista. Medimos tu baño y la dejamos colocada y sellada.',
  do:['Mamparas corredizas de una o dos hojas','Mamparas batientes y paños fijos','Vidrio transparente, esmerilado o con diseño','Cambio de cortina por mampara'],
  for:['Duchas','Bañeras','Baños chicos','Obras y reformas'],
  faq:[['¿Qué vidrio usan?','Templado, porque es el adecuado para un lugar donde hay agua, golpes y gente descalza.'],['¿Cuánto tardan?','Después de medir, el templado se fabrica a medida. Te damos el plazo exacto al cotizar.']]},
-{id:'balcones-barandas',t:'Balcones, barandas y escaleras',s:'Barandas de vidrio laminado y cerramientos.',img:['balcones',[1,2]],extra:['escaleras1','escaleras3'],cat:'balcones',
+{id:'balcones-barandas',t:'Balcones, barandas y escaleras',s:'Barandas de vidrio laminado y cerramientos.',ph:['balcon-1', 'escalera-1', 'balcon-3', 'escalera-2'],cat:'balcones',
  intro:'Barandas de vidrio para balcones, terrazas y escaleras, con vidrio laminado de seguridad y fijaciones de acero o aluminio. Dejan pasar la vista y la luz sin perder protección.',
  do:['Barandas de balcón y terraza','Barandas de escalera','Escalones y pisos de vidrio','Cerramientos de balcón'],
  for:['Edificios','Casas','Locales con entrepiso','Oficinas'],
  faq:[['¿Qué vidrio va en una baranda?','Laminado de seguridad: si se rompe, la lámina mantiene el paño en su lugar y evita una caída.']]},
-{id:'aberturas',t:'Aberturas y ventanas',s:'Ventanas, ventanales y puertas de aluminio.',img:['ventanas',[3,2,1]],cat:'ventanas',
+{id:'aberturas',t:'Aberturas y ventanas',s:'Ventanas, ventanales y puertas de aluminio.',ph:['ventana-1', 'puerta-doble', 'techo-1', 'ventana-2'],cat:'ventanas',
  intro:'Fabricamos y colocamos ventanas, ventanales y puertas de aluminio con el vidrio que necesites: simple, laminado o DVH. También hacemos cerramientos y techos corredizos.',
  do:['Ventanas corredizas y de abrir','Ventanales para obra','Puertas de aluminio','Cerramientos y techos corredizos','Ventanas interiores y paños fijos'],
  for:['Obras nuevas','Reformas','Locales','Quinchos y galerías'],
  faq:[['¿Hacen la abertura completa o solo el vidrio?','Las dos cosas: abertura completa con vidrio colocado, o solo el vidrio sobre una abertura existente.']]},
-{id:'oficinas-divisores',t:'Oficinas y divisores',s:'Paneles vidriados, puertas y esmerilados.',img:['oficinas',[1,4,2,3]],cat:'oficinas',
+{id:'oficinas-divisores',t:'Oficinas y divisores',s:'Paneles vidriados, puertas y esmerilados.',ph:['oficina-1', 'oficina-2', 'oficina-4', 'oficina-5'],cat:'oficinas',
  intro:'Dividimos espacios de trabajo con paneles vidriados que separan sin quitar luz. Se combinan con vinilo esmerilado para dar privacidad donde hace falta.',
  do:['Paneles divisores de piso a techo','Puertas de vidrio para oficinas','Esmerilado y vinilos para privacidad','Divisores de escritorio'],
  for:['Oficinas','Consultorios','Estudios','Coworkings'],
  faq:[['¿Se puede trabajar con la oficina funcionando?','Sí, coordinamos horarios para molestar lo menos posible.']]},
-{id:'muebles-tapas',t:'Muebles y tapas de vidrio',s:'Tapas de mesa, estantes y muebles espejados.',img:['muebles',[1,2,4,3,5]],cat:'muebles',
+{id:'muebles-tapas',t:'Muebles y tapas de vidrio',s:'Tapas de mesa, estantes y muebles espejados.',ph:['mueble-1', 'mesa-1', 'estante-1', 'mostrador-1'],cat:'muebles',
  intro:'Tapas de vidrio para mesas y escritorios, estantes, vitrinas y muebles espejados, con cantos pulidos para que no corten.',
  do:['Tapas de mesa a medida','Estantes de vidrio','Muebles espejados','Vitrinas y exhibidores'],
  for:['Casas','Locales','Bares y cafeterías','Showrooms'],
  faq:[['¿Qué espesor conviene para una tapa de mesa?','Depende del tamaño y del apoyo. Lo definimos con la medida de la mesa.']]},
-{id:'mosquiteros-polarizados',t:'Mosquiteros y polarizados',s:'Mosquiteros a medida y polarizado de vidrios.',img:['ventanas',[2]],extra:['oficinas1'],cat:'ventanas',
+{id:'mosquiteros-polarizados',t:'Mosquiteros y polarizados',s:'Mosquiteros a medida y polarizado de vidrios.',ph:['ventana-4', 'oficina-3'],cat:'ventanas',
  intro:'Mosquiteros fijos y corredizos a medida para tus ventanas, y polarizado de vidrios para bajar el sol, el calor y ganar privacidad.',
  do:['Mosquiteros fijos, corredizos y de abrir','Polarizado de vidrios de casa y local','Láminas de control solar','Vinilos esmerilados'],
  for:['Ventanas','Vidrieras','Oficinas','Dormitorios'],
  faq:[['¿El polarizado se pone del lado de adentro?','Normalmente sí, así está protegido de la intemperie.']]}
 ];
-const svImgs=s=>[...s.img[1].map(n=>I(s.img[0],n)),...(s.extra||[]).map(e=>e==='hero'?'img/hero.jpg':`img/${e}.jpg`)];
-
-const CATS={puertas:['Puertas y frentes',4],mamparas:['Mamparas',4],espejos:['Espejos',4],oficinas:['Oficinas',4],balcones:['Balcones',2],escaleras:['Escaleras',3],ventanas:['Ventanas',3],muebles:['Muebles',5]};
-const PICS=[{k:'puertas',n:'Frente vidriado',src:'img/hero.jpg'},...Object.entries(CATS).flatMap(([k,[n,c]])=>Array.from({length:c},(_,i)=>({k,n,src:I(k,i+1)})))];
 
 const REV=[['Jimena Viva','Los contacté a la mañana y al mediodía ya tenía el vidrio colocado impecable! Los recomiendo'],['María Victoria Ambrosis','Vinieron a buscar la ventana rota a la mañana y en menos de 2 horas ya estaba colocada con vidrio nuevo. Muy buen servicio'],['Veronica Samper','En 20 minutos se llevó la ventana y me la trajo. El presupuesto más bajo de todos los que pedí.'],['Juan Sebastian Paredes','Excelente atención y colocación. En menos de 24 horas, ya tenía todo medido y colocado.'],['Luis Bastien','La atención excelente tanto telefónica como personal, llevé a cortar un vidrio templado y me explicaron los riesgos, pero el trabajo salió genial!'],['lorena flores','Compré un vidrio grande, me equivoqué en las medidas y me pudieron ayudar a resolverlo. Entrega rápida y precios accesibles.'],['Maximiliano Picon','Estaban tapados de trabajo y nos atendieron maravilla y rapidísimo. Recomiendo 100%'],['Rebeca Sozzani','Son muy atentos, tienen buenos precios y trabajan con rapidez. Los recomiendo!'],['Daiana Robles','Excelente servicio, además del precio y rapidez. Super recomendado!!!'],['Romina Castiñeira','Siempre brindando soluciones!! Son unos genios!! Excelentes personas!'],['Daniel Torres','Muy buena atención y buenos precios ofrece esta tienda.']];
 
 const PK=[{id:'100',g:'100 g',p:5990},{id:'250',g:'250 g',p:13990},{id:'500',g:'500 g',p:26990,tag:'Más elegido'},{id:'1000',g:'1 kg',p:49990,tag:'Mejor precio'}];
 const BASE=5990;
 
+const LABEL={'frente-obra':'Frente vidriado de local','hall-blindex':'Acceso con puertas blindex','frente-blindex':'Frente de local en blindex','frente-acceso':'Frente de acceso','frente-edificio':'Frente de edificio','puerta-edificio':'Puerta de edificio','puerta-aluminio':'Puerta de aluminio','puerta-doble':'Puerta doble de aluminio',
+'mampara-1':'Mampara de baño','mampara-2':'Mampara de baño','mampara-3':'Mampara de baño','mampara-4':'Mampara de baño','mampara-5':'Mampara de baño','mampara-6':'Mampara de baño','mampara-7':'Mampara de baño','mampara-8':'Mampara de baño',
+'espejo-led-1':'Espejo con LED','espejo-led-2':'Espejo con LED','espejo-arco':'Espejo de arco','espejo-1':'Espejo a medida','espejo-2':'Espejo a medida',
+'oficina-1':'Sala vidriada','oficina-2':'Divisores de oficina','oficina-3':'Divisores de oficina','oficina-4':'Divisores de oficina','oficina-5':'Divisores de oficina','oficina-6':'Divisores de oficina','oficina-7':'Divisores de oficina',
+'balcon-1':'Baranda de balcón','balcon-2':'Baranda de balcón','balcon-3':'Barandas de balcón','balcon-4':'Barandas de balcón','escalera-1':'Baranda de escalera','escalera-2':'Baranda de escalera','escalera-3':'Baranda de escalera','escalera-4':'Baranda de escalera',
+'ventana-1':'Ventana de aluminio','ventana-2':'Ventana corrediza','ventana-3':'Frente con aberturas','ventana-4':'Aberturas de aluminio','techo-1':'Techo vidriado','ventanal-1':'Ventanal de obra',
+'mueble-1':'Mueble espejado','mesa-1':'Tapa de mesa','estante-1':'Estantes de vidrio','mostrador-1':'Mampara de mostrador'};
+const CATS={puertas:['Puertas y frentes',['frente-obra','hall-blindex','frente-blindex','frente-acceso','frente-edificio','puerta-edificio','puerta-doble']],mamparas:['Mamparas',['mampara-1','mampara-2','mampara-3','mampara-4','mampara-5','mampara-6','mampara-7','mampara-8']],espejos:['Espejos',['espejo-led-1','espejo-arco','espejo-led-2','espejo-1','espejo-2']],oficinas:['Oficinas',['oficina-1','oficina-2','oficina-3','oficina-4','oficina-5','oficina-6','oficina-7']],barandas:['Balcones y escaleras',['balcon-1','escalera-1','balcon-2','escalera-2','balcon-3','escalera-3','balcon-4','escalera-4']],aberturas:['Aberturas y ventanas',['ventana-3','ventana-1','techo-1','ventana-2','ventana-4','ventanal-1']],muebles:['Muebles',['mueble-1','mesa-1','estante-1','mostrador-1']]};
+const PICS=Object.entries(CATS).flatMap(([k,[,l]])=>l.map(n=>({k,n,lab:LABEL[n]}))).filter(p=>META[p.n]);
 const ZONAS=['Lomas de Zamora','Banfield','Temperley','Adrogué','Turdera','Llavallol','Lanús','Remedios de Escalada','Burzaco','Monte Grande','Otra localidad'];
 
 /* partials */
-const ph=(t,s,img,crumb)=>`<section class="ph"><div class="w"><div class="crumb"><a href="#inicio">Inicio</a> / ${crumb||t}</div><div class="grid"><h1>${t}</h1><p class="lead">${s}</p></div></div></section>${img?`<div class="phimg"><img src="${img}" alt=""></div>`:''}`;
+const ph=(t,s,img,crumb)=>`<section class="ph"><div class="w"><div class="crumb"><a href="#inicio">Inicio</a> / ${crumb||t}</div><div class="grid"><h1>${t}</h1><p class="lead">${s}</p></div></div></section>${img?`<div class="phimg ph-img">${pic(img,'','100vw',false)}</div>`:''}`;
 const faqBlock=l=>`<div class="faq">${l.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
-const indexList=list=>`<div class="ix">${list.map((s,i)=>`<a href="#${s.id}"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${s.t}</h3><p>${s.s}</p><img src="${svImgs(s)[0]}" alt="" loading="lazy"></a>`).join('')}</div>`;
+const zoom=(n,cls='')=>`<button type="button" class="${cls}" data-z="${n}">${pic(n,LABEL[n]||'','(max-width:800px) 100vw, 40vw')}<span>${LABEL[n]||''}</span></button>`;
 const reviews=()=>`<section class="sec"><div class="w rq">
 <div><h2>Lo que dicen quienes ya nos llamaron</h2><div class="gscore"><b>5,0</b><span class="st" style="margin:0">★★★★★</span></div><p style="color:var(--mut)">Promedio de nuestras opiniones en Google.</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Cristales+Aylen+Colombres+917+Lomas+de+Zamora" target="_blank" rel="noopener">Ver todas en Google</a></div>
 <div><div class="rvw" id="rvw">${REV.map(([n,t])=>`<figure><div class="st">★★★★★</div><blockquote>“${t}”</blockquote><figcaption><b>${n}</b>, en Google</figcaption></figure>`).join('')}</div>
-<div class="rnav"><button class="ib" type="button" data-rs="-1" aria-label="Opinión anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 6l-6 6 6 6"/></svg></button><button class="ib" type="button" data-rs="1" aria-label="Opinión siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg></button><span id="rc">1 de ${REV.length}</span></div></div>
+<div class="rnav"><button class="ib" type="button" data-rs="-1" aria-label="Opinión anterior">${svg('<path d="M15 6l-6 6 6 6"/>')}</button><button class="ib" type="button" data-rs="1" aria-label="Opinión siguiente">${svg('<path d="M9 6l6 6-6 6"/>')}</button><span id="rc">1 de ${REV.length}</span></div></div>
 </div></section>`;
-const closing=(t='Contanos qué necesitás y te pasamos el presupuesto',s='Mandanos fotos y medidas aproximadas por WhatsApp, o completá el cotizador. Si hace falta, vamos a medir.')=>`<section class="close"><div class="w"><div><h2>${t}</h2><p>${s}</p></div><div class="acts"><a class="btn" href="#cotizar">Pedir presupuesto</a><a class="btn o" href="${wa('Hola Cristales Aylen, quiero hacer una consulta')}" target="_blank" rel="noopener">${waI} Escribir por WhatsApp</a></div></div></section>`;
+const closing=(t='Contanos qué necesitás y te pasamos el presupuesto',s='Mandanos fotos y medidas aproximadas por WhatsApp, o completá el cotizador. Si hace falta, vamos a medir.',img='hall-blindex')=>`<section class="close"><div class="ph-img">${pic(img,'','100vw')}</div><div class="w"><div><h2>${t}</h2><p>${s}</p></div><div class="acts"><a class="btn" href="#cotizar">Pedir presupuesto</a><a class="btn o" href="${wa('Hola Cristales Aylen, quiero hacer una consulta')}" target="_blank" rel="noopener">${waI} Escribir por WhatsApp</a></div></div></section>`;
+const rail=list=>`<div class="rail" id="rail">${list.map(s=>`<a href="#${s.id}"><div class="ph-img">${pic(s.ph[0],'','(max-width:800px) 72vw, 340px')}</div><h3>${s.t}</h3><p>${s.s}</p></a>`).join('')}</div>`;
 
 /* pages */
+const HERO=['frente-obra','hall-blindex','mampara-1','oficina-1'];
 const P={};
 P.inicio=()=>`
-<section class="hero"><div class="sl" id="sl">${['img/hero.jpg','img/puertas2.jpg','img/oficinas2.jpg','img/mamparas1.jpg'].map((s,i)=>`<img src="${s}" alt="" class="${i?'':'on'}" ${i?'loading="lazy"':''}>`).join('')}</div>
-<div class="w"><div class="pane">
-<h1>Vidrios, espejos y aberturas a medida en Lomas de Zamora</h1>
-<p>Hace 27 años que trabajamos para casas, comercios, edificios y obras de toda la zona sur. Medimos, fabricamos y colocamos.</p>
+<section class="hero"><div class="sl" id="sl">${HERO.map((n,i)=>pic(n,'','100vw',!!i).replace('<img','<img'+(i?'':' class="on"'))).join('')}</div>
+<div class="w">
+<h1>Vidrio a medida para casas, comercios y obras</h1>
+<p class="lead">27 años en Lomas de Zamora. Medimos, fabricamos y colocamos vidrios, espejos, mamparas, blindex y aberturas en toda la zona sur.</p>
 <div class="cta"><a class="btn" href="#cotizar">Pedir presupuesto</a><a class="btn o" href="${wa('Hola Cristales Aylen, tengo una urgencia con un vidrio')}" target="_blank" rel="noopener">${waI} Tengo una urgencia</a></div>
-<div class="trust"><div><b>27 años</b>de oficio</div><div><b>5,0 en Google</b>según nuestros clientes</div><div><b>Zona sur</b>y envíos al país</div></div>
-</div></div><div class="dots" id="dots"></div></section>
-
-<section class="doors">
-<a class="door" href="#servicios"><div><h2>Para tu casa</h2><p>Del espejo del baño a las ventanas de todo el departamento.</p><ul><li>Espejos a medida y con LED</li><li>Mamparas de baño</li><li>Reposición de vidrios rotos</li><li>DVH para frío y ruido</li><li>Mosquiteros</li></ul><span class="lk">Ver servicios para el hogar</span></div><img src="img/mamparas2.jpg" alt="Mampara de baño de vidrio templado" loading="lazy"></a>
-<a class="door" href="#empresas"><div><h2>Para tu empresa, comercio u obra</h2><p>Frentes, puertas y cerramientos, con respuesta rápida cuando algo se rompe.</p><ul><li>Frentes vidriados y vidrieras</li><li>Puertas blindex y herrajes</li><li>Divisores de oficina</li><li>Aberturas y DVH para obra</li><li>Urgencias en el día</li></ul><span class="lk">Ver soluciones para empresas</span></div><img src="img/oficinas1.jpg" alt="Divisores de vidrio en una oficina" loading="lazy"></a>
-</section>
-
-<section class="sec"><div class="w">
-<div class="shd"><h2>Todo lo que lleva vidrio</h2><p class="lead">Once servicios, un solo equipo. Elegí uno para ver fotos de obras, qué incluye y respuestas a las preguntas más comunes.</p></div>
-${indexList(SV)}
+<div class="strip"><div><b>27 años</b><span>de oficio</span></div><div><b>5,0 en Google</b><span>según nuestros clientes</span></div><div><b>En el día</b><span>urgencias de comercios</span></div><div class="now"><div><span>En la foto</span><b id="hcap" style="font-size:17px;font-weight:600">${LABEL[HERO[0]]}</b></div><div class="dots" id="dots"></div></div></div>
 </div></section>
 
-<section class="band"><img src="img/oficinas3.jpg" alt="Oficina con divisores de vidrio colocados por Cristales Aylen" loading="lazy"><div>
+<section class="sec"><div class="w intro">
+<p class="big">Somos la vidriería que llaman los comercios cuando se rompe una vidriera, y la que eligen las familias para el espejo del baño. El mismo cuidado para un trabajo chico que para un frente de edificio.</p>
+<div class="acts"><a class="btn g" href="#servicios">Ver servicios</a><a class="btn o" href="#obras">Ver obras terminadas</a></div>
+</div></section>
+
+<section class="sec t"><div class="w doors">
+<a class="door" href="#servicios">${pic('mampara-1','Mampara de baño colocada')}<div><h2>Para tu casa</h2><p>Espejos a medida y con LED, mamparas, reposición de vidrios rotos, DVH para el frío y el ruido, mosquiteros.</p><span class="lk">Ver servicios para el hogar</span></div></a>
+<a class="door" href="#empresas">${pic('frente-blindex','Frente de local en blindex')}<div><h2>Para tu empresa, comercio u obra</h2><p>Frentes vidriados, puertas blindex, divisores de oficina, aberturas para obra y urgencias en el día.</p><span class="lk">Ver soluciones para empresas</span></div></a>
+</div></section>
+
+<section class="sec"><div class="railw"><div class="w rhd"><h2>Lo que hacemos</h2><div class="arr"><button class="ib" type="button" data-rl="-1" aria-label="Servicios anteriores">${svg('<path d="M15 6l-6 6 6 6"/>')}</button><button class="ib" type="button" data-rl="1" aria-label="Más servicios">${svg('<path d="M9 6l6 6-6 6"/>')}</button></div></div>
+<div class="w"><span class="hint">Deslizá para ver los 11 servicios</span></div>
+${rail(SV)}</div></section>
+
+<section class="band"><div class="ph-img">${pic('puerta-edificio','Puerta de acceso a edificio','(max-width:900px) 100vw, 50vw')}</div><div>
 <h2>Sabemos lo que cuesta mantener un local abierto</h2>
 <p class="lead">Un vidrio roto es un local que no puede cerrar, una casa expuesta o una obra parada. Por eso respondemos en el acto y usamos el vidrio correcto para cada lugar.</p>
 <div class="facts"><div><b>27</b><span>años trabajando en Lomas de Zamora</span></div><div><b>11</b><span>líneas de servicio, de espejos a frentes de edificio</span></div><div><b>En el día</b><span>respuesta a urgencias de comercios</span></div><div><b>A medida</b><span>medimos en obra antes de fabricar</span></div></div>
 </div></section>
 
 <section class="sec"><div class="w">
-<div class="shd"><h2>Cómo trabajamos</h2><p class="lead">De la primera consulta a la colocación, sin vueltas.</p></div>
-<div class="steps">${[['Nos escribís','Por WhatsApp o con el cotizador: qué necesitás, fotos y medidas aproximadas.'],['Presupuesto','Te pasamos el precio y, si hace falta, coordinamos una visita para medir.'],['Fabricación','Cortamos, templamos o armamos el DVH a la medida exacta.'],['Colocación','Instalamos, sellamos y te dejamos el trabajo limpio y listo.']].map(([t,d],i)=>`<div><span class="n">Paso ${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
+<div class="rhd"><h2>Obras terminadas</h2><a class="lk" href="#obras">Ver todas las obras</a></div>
+<div class="bento">${['frente-obra','espejo-led-1','escalera-1','oficina-2','mampara-3','balcon-1','puerta-edificio'].map((n,i)=>zoom(n,'b'+(i+1))).join('')}</div>
 </div></section>
 
 <section class="sec t"><div class="w">
-<div class="shd"><h2>Obras recientes</h2><p class="lead">Fotos reales de trabajos terminados. <a class="lk" href="#obras">Ver todas las obras</a></p></div>
-<div class="works">${[0,6,14,10,20].map(i=>`<button type="button" data-lb="${i}"><img src="${PICS[i].src}" alt="${PICS[i].n}" loading="lazy"><span>${PICS[i].n}</span></button>`).join('')}</div>
+<h2>Cómo trabajamos</h2>
+<div class="steps">${[['Nos escribís','Por WhatsApp o con el cotizador: qué necesitás, fotos y medidas aproximadas.'],['Presupuesto','Te pasamos el precio y, si hace falta, coordinamos una visita para medir.'],['Fabricación','Cortamos, templamos o armamos el DVH a la medida exacta.'],['Colocación','Instalamos, sellamos y te dejamos el trabajo limpio y listo.']].map(([t,d],i)=>`<div><span class="n">Paso ${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
 </div></section>
 
 ${reviews()}
 
 <section class="sec t"><div class="w split">
-<div style="background:#1d2a28">${tess(600,520)}</div>
+<div style="background:#1d2a28">${tess(600,620)}</div>
 <div><h2>Vidrio espejo para artesanías, con envío a todo el país</h2><p class="lead">Recortes de espejo de nuestro taller, listos para venecitas y mosaicos. Desde ${fmt(5990)} los 100 g, con mejor precio por cantidad.</p><a class="btn g" href="#tienda" style="margin-top:12px">Ir a la tienda</a></div>
 </div></section>
 ${closing()}`;
 
-P.servicios=()=>`${ph('Servicios','Vidrios, espejos, aberturas y cerramientos a medida, para casas y para empresas.','img/oficinas2.jpg')}
-<section class="sec"><div class="w"><div class="sg">${SV.map(s=>`<a href="#${s.id}"><div class="im"><img src="${svImgs(s)[0]}" alt="" loading="lazy"></div><h3>${s.t}</h3><p>${s.s}</p></a>`).join('')}</div></div></section>${closing()}`;
+P.servicios=()=>`${ph('Servicios','Vidrios, espejos, aberturas y cerramientos a medida, para casas y para empresas.',null)}
+<section class="sec t"><div class="w"><div class="sg">${SV.map(s=>`<a href="#${s.id}"><div class="ph-img">${pic(s.ph[0],'','(max-width:900px) 50vw, 33vw')}</div><h3>${s.t}</h3><p>${s.s}</p></a>`).join('')}</div></div></section>${closing()}`;
 
-const svPage=s=>{const im=svImgs(s);return `${ph(s.t,s.s,null,`<a href="#servicios">Servicios</a> / ${s.t}`)}
-<section class="sec" style="padding-top:64px"><div class="w sdl">
+const svPage=s=>`${ph(s.t,s.s,s.ph[0],`<a href="#servicios">Servicios</a> / ${s.t}`)}
+<section class="sec"><div class="w sdl">
 <div>
 <p class="lead">${s.intro}</p>
-<div class="sd-g">${im.slice(0,im.length>=4?4:2).map(src=>`<img src="${src}" alt="${s.t}" data-src="${src}" loading="lazy">`).join('')}</div>
-<h2 style="font-size:28px">Qué hacemos</h2><ul class="chk">${s.do.map(d=>`<li>${d}</li>`).join('')}</ul>
+<div class="sd-g">${s.ph.slice(s.ph.length>=3?1:0,s.ph.length>=3?3:2).map(n=>zoom(n)).join('')}</div>
+<h2 style="font-size:30px">Qué hacemos</h2><ul class="chk">${s.do.map(d=>`<li>${d}</li>`).join('')}</ul>
 <p class="h4">Ideal para</p><div class="tags">${s.for.map(f=>`<span>${f}</span>`).join('')}</div>
-<h2 style="font-size:28px">Preguntas frecuentes</h2>${faqBlock(s.faq)}
+<h2 style="font-size:30px">Preguntas frecuentes</h2>${faqBlock(s.faq)}
 </div>
 <aside class="side"><h3>Presupuesto para ${s.t}</h3><p style="color:var(--mut)">Mandanos fotos y medidas aproximadas. Si hace falta, coordinamos una visita para medir.</p>
 <a class="btn" href="#cotizar" data-pre="${s.id}">Pedir presupuesto</a>
 <a class="btn o" href="${wa(`Hola Cristales Aylen, quiero consultar por: ${s.t}`)}" target="_blank" rel="noopener">${waI} Consultar por WhatsApp</a>
 <p style="margin:22px 0 0;font-size:15px;color:var(--mut)">Lunes a viernes de 9 a 15 h y sábados de 9 a 12 h. Urgencias por WhatsApp.</p></aside>
 </div></section>
-<section class="sec t"><div class="w"><h2 style="font-size:28px;margin-bottom:24px">Otros servicios</h2>${indexList(SV.filter(x=>x!==s).slice(0,5))}</div></section>`};
+<section class="sec t"><div class="railw"><div class="w rhd"><h2 style="font-size:34px">Otros servicios</h2><div class="arr"><button class="ib" type="button" data-rl="-1" aria-label="Servicios anteriores">${svg('<path d="M15 6l-6 6 6 6"/>')}</button><button class="ib" type="button" data-rl="1" aria-label="Más servicios">${svg('<path d="M9 6l6 6-6 6"/>')}</button></div></div>${rail(SV.filter(x=>x!==s))}</div></section>
+${closing()}`;
 
 let gcur='todos';
 P.obras=()=>`${ph('Obras','Trabajos terminados por nuestro equipo. Tocá una foto para verla en grande.',null)}
-<section class="sec" style="padding-top:48px"><div class="w"><div class="flt" id="flt"></div><span class="hint">Deslizá los filtros para ver otros rubros</span><div class="gal" id="gal"></div>
-<p style="margin-top:28px"><a class="lk" href="https://www.instagram.com/cristalesaylen/" target="_blank" rel="noopener">Más obras en nuestro Instagram</a></p></div></section>${closing('¿Querés algo así en tu casa o tu local?')}`;
+<section class="sec t"><div class="w"><div class="flt" id="flt"></div><span class="hint">Deslizá los filtros para ver otros rubros</span><div class="gal" id="gal"></div>
+<p style="margin-top:32px"><a class="lk" href="https://www.instagram.com/cristalesaylen/" target="_blank" rel="noopener">Más obras en nuestro Instagram</a></p></div></section>${closing('¿Querés algo así en tu casa o tu local?')}`;
 
 const lv=n=>`<span class="lv" aria-label="${n} de 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'f':''}"></i>`).join('')}</span>`;
 P.guia=()=>`${ph('¿Qué vidrio necesito?','No todos los vidrios sirven para lo mismo. Compará los más usados antes de pedir presupuesto.',null)}
-<section class="sec" style="padding-top:48px"><div class="w">
+<section class="sec t"><div class="w">
 <table class="gt"><thead><tr><th>Vidrio</th><th>Seguridad</th><th>Térmica</th><th>Acústica</th><th>Costo</th><th>Ideal para</th></tr></thead><tbody>
 ${[['Común (float)','Económico y transparente. Al romperse deja astillas filosas.',[1,1,1,1],'Ventanas chicas, cuadros, muebles sin riesgo'],
 ['Laminado','Dos vidrios con una lámina en medio: si se rompe, el paño queda en su lugar.',[4,2,3,3],'Vidrieras, barandas, techos y frentes'],
@@ -590,32 +595,32 @@ ${[['Común (float)','Económico y transparente. Al romperse deja astillas filos
 ['DVH','Dos vidrios con cámara de aire sellada. Aísla frío, calor y ruido.',[2,5,4,4],'Dormitorios, departamentos y oficinas'],
 ['Espejo','Se corta a medida, con canto pulido o biselado, y puede llevar LED.',[1,1,1,2],'Baños, gimnasios, locales y artesanías']].map(([t,d,v,u])=>`<tr><th>${t}<small>${d}</small></th>${['Seguridad','Térmica','Acústica','Costo'].map((l,i)=>`<td data-l="${l}">${lv(v[i])}</td>`).join('')}<td class="u" data-l="Ideal para">${u}</td></tr>`).join('')}
 </tbody></table>
-<p style="color:var(--mut);font-size:14px;margin-top:20px">Escala orientativa, para comparar entre sí. El espesor y la combinación final dependen de la medida y del lugar.</p>
-</div></section>${closing('¿Todavía no sabés cuál?','Contanos dónde va y para qué, y te recomendamos el vidrio correcto.')}`;
+<p class="cap" style="margin-top:20px">Escala orientativa, para comparar entre sí. El espesor y la combinación final dependen de la medida y del lugar.</p>
+</div></section>${closing('¿Todavía no sabés cuál?','Contanos dónde va y para qué, y te recomendamos el vidrio correcto.','ventana-1')}`;
 
-P.empresas=()=>`${ph('Comercios, edificios y obras','Tu local no puede quedar abierto ni tu obra parada por un vidrio. Respondemos rápido y trabajamos con el material que cada lugar exige.','img/puertas3.jpg','Comercios y obras')}
+P.empresas=()=>`${ph('Comercios, edificios y obras','Tu local no puede quedar abierto ni tu obra parada por un vidrio. Respondemos rápido y trabajamos con el material que cada lugar exige.','frente-obra','Comercios y obras')}
 <section class="sec"><div class="w split">
 <div><h2>Urgencias en el día para comercios</h2><p class="lead">Una puerta blindex que no cierra o una vidriera rota se atienden en el acto. Aseguramos el local y después hacemos el reemplazo definitivo.</p>
 <ul class="chk"><li>Urgencias en toda la zona sur</li><li>Reparación de puertas blindex, frenos y cerraduras</li><li>Frentes y vidrieras con vidrio laminado</li><li>Espejos y divisores para locales y oficinas</li><li>Aberturas, ventanales y DVH para obra nueva</li></ul>
-<a class="btn" href="${wa('Hola Cristales Aylen, escribo por un comercio/obra:')}" target="_blank" rel="noopener">${waI} Hablar con nosotros</a></div>
-<img src="img/oficinas4.jpg" alt="Divisores de vidrio en oficina" data-src="img/oficinas4.jpg" loading="lazy">
+<a class="btn" href="${wa('Hola Cristales Aylen, escribo por un comercio u obra:')}" target="_blank" rel="noopener">${waI} Hablar con nosotros</a></div>
+<div class="ph-img">${pic('oficina-4','Divisores de vidrio en oficina')}</div>
 </div></section>
 <section class="sec t"><div class="w"><h2>A quién atendemos</h2>
 <div class="who">${[['Comercios','Vidrieras, blindex, espejos y urgencias.'],['Edificios y consorcios','Halls, puertas de acceso, barandas y reposición.'],['Oficinas','Divisores, puertas de vidrio y esmerilados.'],['Constructoras','Ventanales, aberturas y DVH para obra.']].map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('')}</div></div></section>
-${reviews()}${closing('¿Administrás un local o un edificio?','Guardá nuestro WhatsApp: cuando haga falta, respondemos rápido.')}`;
+${reviews()}${closing('¿Administrás un local o un edificio?','Guardá nuestro WhatsApp: cuando haga falta, respondemos rápido.','frente-blindex')}`;
 
-P.nosotros=()=>`${ph('Nosotros','Una vidriería de barrio con 27 años de oficio en Lomas de Zamora.','img/hero.jpg')}
+P.nosotros=()=>`${ph('Nosotros','Una vidriería de barrio con 27 años de oficio en Lomas de Zamora.','frente-edificio')}
 <section class="sec"><div class="w split">
 <div><h2>27 años en el rubro</h2><p class="lead" style="color:var(--ink)">Cristales Aylen es una vidriería de Lomas de Zamora que trabaja para casas, comercios, edificios, departamentos y empresas de toda la zona sur.</p><p class="lead">Nos especializamos en aberturas, vidrieras, sistemas de puertas y espejos. Sabemos lo que cuesta mantener un local y lo valioso que es tener tus puertas blindex y vidrieras listas en todo momento. Por eso respondemos en el acto y estamos preparados para cualquier necesidad.</p></div>
-<img src="img/mamparas3.jpg" alt="Mampara de vidrio colocada" data-src="img/mamparas3.jpg" loading="lazy">
+<div class="ph-img">${pic('escalera-1','Baranda de vidrio en escalera')}</div>
 </div></section>
 ${reviews()}${closing()}`;
 
 P.tienda=()=>`${ph('Vidrio espejo para artesanías','Recortes de espejo de nuestro taller para venecitas, mosaicos y manualidades. Enviamos por Correo a todo el país.',null,'Tienda')}
-<section class="sec" style="padding-top:56px"><div class="w shop">
+<section class="sec t"><div class="w shop">
 <div class="pimg">${tess(600,600)}</div>
 <div>
-<h2 style="font-size:clamp(28px,3vw,38px)">Espejo cortado por peso</h2>
+<h2 style="font-size:clamp(28px,3vw,40px)">Espejo cortado por peso</h2>
 <div><span class="price" id="pp"></span><span class="old" id="po"></span></div>
 <div id="pu" style="color:var(--edge);font-weight:600;margin-top:4px"></div>
 <fieldset class="pk" id="pk"><legend>Elegí la cantidad</legend>
@@ -630,7 +635,7 @@ ${PK.map((k,i)=>`<label>${k.tag?`<em>${k.tag}</em>`:''}<input type="radio" name=
 </section>`;
 
 P.contacto=()=>`${ph('Contacto','Escribinos, llamanos o vení al local.',null)}
-<section class="sec" style="padding-top:56px"><div class="w ct">
+<section class="sec t"><div class="w ct">
 <div><div class="cl">
 <div><span class="k">Dirección</span><span class="v">Colombres 917, Lomas de Zamora</span></div>
 <div><span class="k">WhatsApp</span><span class="v"><a href="https://wa.me/5491164625899" target="_blank" rel="noopener">11 6462-5899</a></span></div>
@@ -640,7 +645,7 @@ P.contacto=()=>`${ph('Contacto','Escribinos, llamanos o vení al local.',null)}
 <div><span class="k">Horarios</span><span class="v">Lunes a viernes de 9 a 15 h<br>Sábados de 9 a 12 h<br><span style="color:var(--mut);font-size:16px">Urgencias por WhatsApp</span></span></div>
 </div></div>
 <div>
-<a class="map" href="https://www.google.com/maps/search/?api=1&query=Colombres+917+Lomas+de+Zamora" target="_blank" rel="noopener"><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="currentColor" opacity=".06"/><g stroke="currentColor" stroke-opacity=".14" stroke-width="12"><path d="M-10 70h420M-10 180h420M90-10v270M250-10v270M330-10v270"/></g><g stroke="currentColor" stroke-opacity=".22" stroke-width="18"><path d="M-10 125h420"/></g><path d="M250 128s-16-16-16-28a16 16 0 1 1 32 0c0 12-16 28-16 28z" fill="#c8102e"/><circle cx="250" cy="100" r="6" fill="#fff"/></svg><span>Abrir en Google Maps</span></a>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Colombres+917+Lomas+de+Zamora" target="_blank" rel="noopener"><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="currentColor" opacity=".05"/><g stroke="currentColor" stroke-opacity=".13" stroke-width="12"><path d="M-10 70h420M-10 180h420M90-10v270M250-10v270M330-10v270"/></g><g stroke="currentColor" stroke-opacity=".2" stroke-width="18"><path d="M-10 125h420"/></g><path d="M250 128s-16-16-16-28a16 16 0 1 1 32 0c0 12-16 28-16 28z" fill="#c8102e"/><circle cx="250" cy="100" r="6" fill="#fff"/></svg><span>Abrir en Google Maps</span></a>
 <form id="cf"><h3>Mandanos tu consulta</h3><p style="color:var(--mut)">Se abre WhatsApp con tu mensaje listo para enviar.</p>
 <label class="fld"><span>Nombre</span><input id="fn" autocomplete="name" required></label>
 <label class="fld"><span>Consulta</span><textarea id="fm" required></textarea></label>
@@ -648,17 +653,16 @@ P.contacto=()=>`${ph('Contacto','Escribinos, llamanos o vení al local.',null)}
 </div></div></section>`;
 
 P.cotizar=()=>`${ph('Pedir presupuesto','Cuatro pasos y te llega el pedido armado por WhatsApp. Sin compromiso.',null)}
-<section class="sec" style="padding-top:56px"><div class="w wzl"><ol class="wsteps" id="wst"></ol><div id="wz"></div></div></section>`;
+<section class="sec t"><div class="w wzl"><ol class="wsteps" id="wst"></ol><div id="wz"></div></div></section>`;
 
 function tess(w,h){let t='';const cols=Math.round(w/34),rows=Math.round(h/44);let i=0;for(let r=0;r<rows;r++)for(let c=0;c<cols;c++,i++){const x=c*34+4,y=r*44+6,ww=22+(i*7)%9,hh=30+(i*5)%10,l=58+(i*37)%38;t+=`<rect x="${x}" y="${y}" width="${ww}" height="${hh}" transform="rotate(${(i*13)%14-7} ${x+ww/2} ${y+hh/2})" fill="hsl(170 14% ${l}%)"/>`}return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Piezas de vidrio espejo cortado"><rect width="${w}" height="${h}" fill="#1d2a28"/>${t}</svg>`}
 
 /* router */
-const app=$('app');let heroT,io;
+const app=$('app');let heroT;
 $('nav').innerHTML=NAV.map(([k,t])=>`<li><a href="#${k}" data-n="${k}">${t}</a></li>`).join('');
 $('mm').insertAdjacentHTML('beforeend',NAV.map(([k,t])=>`<a href="#${k}">${t}</a>`).join('')+`<a class="btn" href="#cotizar" style="font-size:16px;margin-top:24px;border:0">Pedir presupuesto</a>`);
 $('fsv').innerHTML=SV.slice(0,7).map(s=>`<li><a href="#${s.id}">${s.t}</a></li>`).join('');
-const sv_=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">${p}</svg>`;
-$('bn').innerHTML=`<a href="#inicio" data-b="inicio">${sv_('<path d="M3 11l9-7 9 7v9H3z"/>')}Inicio</a><a href="#servicios" data-b="servicios">${sv_('<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>')}Servicios</a><a href="#cotizar" data-b="cotizar" class="cta">${sv_('<path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/>')}Presupuesto</a><a href="#obras" data-b="obras">${sv_('<rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>')}Obras</a><a class="wa" href="${wa('Hola Cristales Aylen, quiero hacer una consulta')}" target="_blank" rel="noopener">${sv_('<path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/>')}WhatsApp</a>`;
+$('bn').innerHTML=`<a href="#inicio" data-b="inicio">${svg('<path d="M3 11l9-7 9 7v9H3z"/>')}Inicio</a><a href="#servicios" data-b="servicios">${svg('<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>')}Servicios</a><a href="#cotizar" data-b="cotizar" class="cta">${svg('<path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/>')}Presupuesto</a><a href="#obras" data-b="obras">${svg('<rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>')}Obras</a><a class="wa" href="${wa('Hola Cristales Aylen, quiero hacer una consulta')}" target="_blank" rel="noopener">${svg('<path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/>')}WhatsApp</a>`;
 function render(){
   const h=(location.hash||'#inicio').slice(1);
   const sv=SV.find(s=>s.id===h);
@@ -681,24 +685,24 @@ function render(){
     if(key==='cotizar')wzInit();
     if(key==='contacto')$('cf').addEventListener('submit',e=>{e.preventDefault();go(wa(`Hola Cristales Aylen, soy ${$('fn').value}.\n${$('fm').value}`));e.target.reset()});
     const r=$('rvw');if(r)r.addEventListener('scroll',()=>{$('rc').textContent=`${Math.round(r.scrollLeft/r.clientWidth)+1} de ${REV.length}`},{passive:true});
-  },app.innerHTML?160:0);
+  },app.innerHTML?150:0);
 }
-function hdr(){$('top').classList.toggle('solid',!app.querySelector('.hero')||scrollY>40)}
+function hdr(){const hero=app.querySelector('.hero,.phimg');const lim=hero&&app.querySelector('.hero')?60:-1;$('top').classList.toggle('solid',!app.querySelector('.hero')||scrollY>lim)}
 addEventListener('scroll',hdr,{passive:true});
 addEventListener('hashchange',render);
 
 function heroInit(){const im=[...$('sl').children];let i=0;
  $('dots').innerHTML=im.map((_,j)=>`<button type="button" aria-label="Ver foto ${j+1}" class="${j?'':'on'}"></button>`).join('');
- const show=n=>{i=(n+im.length)%im.length;im.forEach((x,j)=>x.classList.toggle('on',j===i));[...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===i))};
+ const show=n=>{i=(n+im.length)%im.length;im.forEach((x,j)=>x.classList.toggle('on',j===i));[...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===i));$('hcap').textContent=LABEL[HERO[i]]};
  $('dots').onclick=e=>{const b=e.target.closest('button');if(b){show([...$('dots').children].indexOf(b));clearInterval(heroT);heroT=setInterval(()=>show(i+1),7000)}};
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)heroT=setInterval(()=>show(i+1),7000)}
 
 function drawGal(){$('flt').innerHTML=[['todos','Todas'],...Object.entries(CATS).map(([k,[n]])=>[k,n])].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${k===gcur}">${n}</button>`).join('');
- $('gal').innerHTML=PICS.map((p,i)=>[p,i]).filter(([p])=>gcur==='todos'||p.k===gcur).map(([p,i])=>`<button type="button" data-lb="${i}"><img src="${p.src}" alt="${p.n}" loading="lazy"><span>${p.n}</span></button>`).join('')}
+ $('gal').innerHTML=PICS.filter(p=>gcur==='todos'||p.k===gcur).map(p=>zoom(p.n)).join('')}
 
 /* lightbox */
 let lbList=[],lbI=0;
-const lbShow=()=>{$('lbi').src=lbList[lbI].src;$('lbi').alt=lbList[lbI].n||'';$('lbc').textContent=`${lbList[lbI].n?lbList[lbI].n+', ':''}foto ${lbI+1} de ${lbList.length}`};
+const lbShow=()=>{const n=lbList[lbI];$('lbi').src=`img/${n}-l.webp`;$('lbi').alt=LABEL[n]||'';$('lbc').textContent=`${LABEL[n]?LABEL[n]+', ':''}foto ${lbI+1} de ${lbList.length}`};
 const lbOpen=(list,i)=>{lbList=list;lbI=i;lbShow();$('lb').classList.add('on');$('lbx').focus()};
 const lbClose=()=>$('lb').classList.remove('on');
 $('lbx').onclick=lbClose;$('lbp').onclick=()=>{lbI=(lbI-1+lbList.length)%lbList.length;lbShow()};$('lbn').onclick=()=>{lbI=(lbI+1)%lbList.length;lbShow()};
@@ -752,10 +756,10 @@ function wzMsg(){const sv=SV.find(x=>x.id===W.sv);return`Hola Cristales Aylen! Q
 
 /* global clicks */
 document.addEventListener('click',e=>{
- const lb=e.target.closest('[data-lb]');if(lb){lbOpen(PICS,+lb.dataset.lb);return}
- const im=e.target.closest('[data-src]');if(im){const all=[...app.querySelectorAll('[data-src]')].map(x=>({src:x.dataset.src,n:x.alt}));lbOpen(all,all.findIndex(x=>x.src===im.dataset.src));return}
+ const z=e.target.closest('[data-z]');if(z){const all=[...app.querySelectorAll('[data-z]')].map(x=>x.dataset.z);lbOpen(all,all.indexOf(z.dataset.z));return}
  const f=e.target.closest('[data-f]');if(f){gcur=f.dataset.f;drawGal();return}
  const rs=e.target.closest('[data-rs]');if(rs){const r=$('rvw');r.scrollBy({left:+rs.dataset.rs*r.clientWidth,behavior:'smooth'});return}
+ const rl=e.target.closest('[data-rl]');if(rl){const r=rl.closest('.railw').querySelector('.rail');r.scrollBy({left:+rl.dataset.rl*r.clientWidth*.75,behavior:'smooth'});return}
  const pre=e.target.closest('[data-pre]');if(pre)preSv=pre.dataset.pre;
 });
 $('burger').onclick=()=>$('mm').classList.add('on');$('mmx').onclick=()=>$('mm').classList.remove('on');
