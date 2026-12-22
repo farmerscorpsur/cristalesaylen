@@ -386,7 +386,7 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 .leaflet-container{font-family:Montserrat,sans-serif}.lmap .leaflet-tile-pane{filter:saturate(.55) contrast(.95)}
 .cmap .t{font:600 13px Montserrat,sans-serif;fill:var(--ink)}
 .cmap .t2{font:500 11px Montserrat,sans-serif;fill:var(--mut)}
-.cmap .zone{fill:color-mix(in srgb,var(--ca-ice) 55%,transparent);stroke:var(--edge);stroke-width:2;stroke-dasharray:7 6}
+.cmap .zone{fill:color-mix(in srgb,var(--ca-ice) 50%,transparent);stroke:var(--edge);stroke-width:1.6;stroke-linejoin:round}
 .cmap .rail{stroke:var(--mut);stroke-width:2;stroke-dasharray:2 5;fill:none;opacity:.8}
 .cmap .av{stroke:color-mix(in srgb,var(--mut) 55%,transparent);stroke-width:5;fill:none;stroke-linecap:round}
 .cmap .pt{fill:var(--paper);stroke:var(--edge);stroke-width:2.5}
@@ -473,7 +473,7 @@ const SV=[
  intro:'Se rompió un vidrio y no puede esperar. Medimos, cortamos y colocamos el reemplazo lo antes posible. Si traés la hoja al local, en muchos casos te la llevás lista el mismo día.',
  do:['Reposición de vidrios de ventanas, puertas y paños','Corte de vidrio a medida en el local','Vidrios comunes, laminados y templados','Atención de urgencias en comercios','Retiro de la hoja y entrega colocada'],
  for:['Casas','Locales','Edificios','Oficinas'],
- faq:[['¿Puedo llevar la ventana al local?','Sí. Traé la hoja a Colombres 917 y te colocamos el vidrio nuevo.'],['¿Hasta dónde llegan?','Desde el local cubrimos de Lanús a Adrogué: Lanús, Remedios de Escalada, Banfield, Lomas de Zamora, Temperley, Turdera, Llavallol y Adrogué. Si estás fuera de esa zona, consultanos igual.']]},
+ faq:[['¿Puedo llevar la ventana al local?','Sí. Traé la hoja a Colombres 917 y te colocamos el vidrio nuevo.'],['¿Hasta dónde llegan?','Desde el local cubrimos de Lanús a Adrogué: Lanús, Lanús Este, Remedios de Escalada, Banfield, Lomas de Zamora, Temperley, Turdera y Adrogué. Si estás fuera de esa zona, consultanos igual.']]},
 {id:'dvh',t:'DVH doble vidriado',s:'Aislación térmica y acústica para casas y oficinas.',ph:['ventanal-1', 'ventana-1', 'ventana-2', 'ventana-4'],cat:'ventanas',
  intro:'El DVH son dos vidrios separados por una cámara de aire sellada. Aísla mucho mejor que un vidrio simple: entra menos frío, menos calor y menos ruido de la calle, y se empaña mucho menos.',
  do:['Fabricación de DVH a medida','Combinaciones con laminado de seguridad','Cambio de vidrio simple por DVH cuando la carpintería lo permite','Ventanales y paños fijos de obra'],
@@ -530,7 +530,7 @@ const LABEL={'frente-obra':'Frente vidriado de local','hall-blindex':'Acceso con
 'mueble-1':'Mueble espejado','mesa-1':'Tapa de mesa','estante-1':'Estantes de vidrio','mostrador-1':'Mampara de mostrador'};
 const CATS={puertas:['Puertas y frentes',['frente-obra','hall-blindex','frente-blindex','frente-acceso','frente-edificio','puerta-edificio','puerta-doble']],mamparas:['Mamparas',['mampara-1','mampara-2','mampara-3','mampara-4','mampara-5','mampara-6','mampara-7','mampara-8']],espejos:['Espejos',['espejo-led-1','espejo-arco','espejo-led-2','espejo-1','espejo-2']],oficinas:['Oficinas',['oficina-1','oficina-2','oficina-3','oficina-4','oficina-5','oficina-6','oficina-7']],barandas:['Balcones y escaleras',['balcon-1','escalera-1','balcon-2','escalera-2','balcon-3','escalera-3','balcon-4','escalera-4']],aberturas:['Aberturas y ventanas',['ventana-3','ventana-1','techo-1','ventana-2','ventana-4','ventanal-1']],muebles:['Muebles',['mueble-1','mesa-1','estante-1','mostrador-1']]};
 const PICS=Object.entries(CATS).flatMap(([k,[,l]])=>l.map(n=>({k,n,lab:LABEL[n]}))).filter(p=>META[p.n]);
-const ZONAS=['Lomas de Zamora','Banfield','Temperley','Adrogué','Turdera','Llavallol','Lanús','Remedios de Escalada','Otra localidad (consultar)'];
+const ZONAS=['Lomas de Zamora','Banfield','Temperley','Turdera','Adrogué','Remedios de Escalada','Lanús','Lanús Este','Otra localidad (consultar)'];
 
 /* partials */
 const ph=(t,s,img,crumb)=>`<section class="ph"><div class="w"><div class="crumb"><a href="#inicio">Inicio</a> / ${crumb||t}</div><div class="grid"><h1>${t}</h1><p class="lead">${s}</p></div></div></section>${img?`<div class="phimg ph-img">${pic(img,'','100vw',false)}</div>`:''}`;
@@ -546,17 +546,17 @@ const rail=list=>`<div class="rail" id="rail">${list.map(s=>`<a href="#${s.id}">
 
 
 /* cobertura: posiciones aproximadas (lat, lng) */
-const SHOP={n:'Cristales Aylén',d:'Colombres 917',la:-34.7618,lo:-58.3990};
-const LOC=[['Lanús',-34.7035,-58.3955,'N'],['Remedios de Escalada',-34.7245,-58.3935,'N'],['Banfield',-34.7442,-58.3968,'N'],['Lomas de Zamora',-34.7608,-58.4068,'C'],['Temperley',-34.7762,-58.3958,'S'],['Turdera',-34.7902,-58.4050,'S'],['Llavallol',-34.7930,-58.4255,'S'],['Adrogué',-34.7990,-58.3900,'S']];
-const ZONE=[[-34.698,-58.381],[-34.700,-58.408],[-34.735,-58.414],[-34.756,-58.424],[-34.782,-58.441],[-34.802,-58.437],[-34.808,-58.405],[-34.806,-58.378],[-34.790,-58.372],[-34.760,-58.380],[-34.725,-58.376]];
+const SHOP={n:'Cristales Aylén',d:'Colombres 917',la:-34.7628,lo:-58.4109};
+const ZN=[["Lanús",-34.7031,-58.3953,[[-34.6886,-58.4469],[-34.7135,-58.428],[-34.7091,-58.4196],[-34.7054,-58.4165],[-34.7117,-58.4113],[-34.7117,-58.4107],[-34.7202,-58.4042],[-34.7147,-58.4029],[-34.7158,-58.3933],[-34.6945,-58.386],[-34.6843,-58.3999],[-34.6796,-58.4042],[-34.6848,-58.4086],[-34.6881,-58.4169],[-34.6861,-58.4177],[-34.6777,-58.4237],[-34.6787,-58.4274],[-34.6761,-58.4248],[-34.6707,-58.4287],[-34.6697,-58.4309],[-34.6886,-58.4469]]],["Lanús Este",-34.7109,-58.3742,[[-34.7149,-58.3924],[-34.7127,-58.3891],[-34.7149,-58.3862],[-34.7133,-58.3846],[-34.721,-58.3739],[-34.7218,-58.3747],[-34.7236,-58.3722],[-34.7228,-58.3714],[-34.726,-58.3669],[-34.712,-58.3508],[-34.7006,-58.364],[-34.705,-58.3686],[-34.7067,-58.3714],[-34.6945,-58.386],[-34.7083,-58.391],[-34.7149,-58.3924]]],["Remedios de Escalada",-34.7276,-58.3954,[[-34.7135,-58.428],[-34.7328,-58.4131],[-34.7371,-58.3861],[-34.7388,-58.3802],[-34.7382,-58.3809],[-34.726,-58.3669],[-34.7228,-58.3714],[-34.7236,-58.3722],[-34.7218,-58.3747],[-34.721,-58.3739],[-34.7133,-58.3846],[-34.7149,-58.3862],[-34.7127,-58.3891],[-34.7149,-58.3924],[-34.7126,-58.3921],[-34.7128,-58.3927],[-34.7158,-58.3933],[-34.7147,-58.4029],[-34.7202,-58.4042],[-34.7117,-58.4107],[-34.7117,-58.4113],[-34.7054,-58.4165],[-34.7091,-58.4196],[-34.7135,-58.428]]],["Banfield",-34.7437,-58.3961,[[-34.7384,-58.4261],[-34.7463,-58.4245],[-34.7516,-58.387],[-34.7502,-58.3841],[-34.7572,-58.3787],[-34.7495,-58.3638],[-34.7454,-58.3668],[-34.7413,-58.3719],[-34.743,-58.3751],[-34.7388,-58.3802],[-34.7371,-58.3861],[-34.7326,-58.4134],[-34.7384,-58.4261]]],["Lomas de Zamora",-34.7573,-58.4027,[[-34.7517,-58.4359],[-34.7584,-58.4309],[-34.7648,-58.4281],[-34.7691,-58.4297],[-34.7718,-58.4282],[-34.7759,-58.4273],[-34.7784,-58.4247],[-34.7816,-58.4245],[-34.7572,-58.3787],[-34.7502,-58.3841],[-34.7516,-58.387],[-34.7463,-58.4245],[-34.7415,-58.4251],[-34.7418,-58.4282],[-34.7433,-58.4294],[-34.7481,-58.4305],[-34.7509,-58.4355],[-34.7517,-58.4359]]],["Temperley",-34.7759,-58.3971,[[-34.7812,-58.4237],[-34.7849,-58.421],[-34.7855,-58.4115],[-34.7869,-58.4031],[-34.7862,-58.4],[-34.7846,-58.3977],[-34.7825,-58.3963],[-34.7796,-58.396],[-34.7905,-58.395],[-34.7743,-58.3644],[-34.7659,-58.3706],[-34.7663,-58.3713],[-34.7566,-58.3775],[-34.7812,-58.4237]]],["Turdera",-34.7909,-58.4051,[[-34.7849,-58.421],[-34.7988,-58.4102],[-34.7905,-58.395],[-34.7796,-58.396],[-34.7825,-58.3963],[-34.7843,-58.3974],[-34.7867,-58.4018],[-34.7849,-58.421]]],["Adrogué",-34.7974,-58.3886,[[-34.7988,-58.4102],[-34.8011,-58.4085],[-34.8011,-58.4078],[-34.8173,-58.3957],[-34.8058,-58.3735],[-34.7988,-58.378],[-34.7866,-58.3877],[-34.7988,-58.4102]]]];
+const LOC=ZN.map(([n,a,b])=>[n,a,b]);
+
 const km=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return Math.sqrt(x*x+y*y)*6371};
 function covMap(){
- const W=520,H=640,la0=-34.690,la1=-34.815,lo0=-58.448,lo1=-58.352;
+ const W=520,H=700,la0=-34.664,la1=-34.822,lo0=-58.452,lo1=-58.345;
  const X=lo=>(lo-lo0)/(lo1-lo0)*W,Y=la=>(la-la0)/(la1-la0)*H;
- const pts=ZONE.map(([a,b])=>[X(b),Y(a)]);
- const path='M'+pts.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join(' L')+' Z';
- const rail=[[-34.690,-58.3935],[-34.7035,-58.3940],[-34.7245,-58.3945],[-34.7442,-58.3980],[-34.7608,-58.4010],[-34.7762,-58.3965],[-34.7990,-58.3910],[-34.815,-58.3880]];
- const av=[[-34.690,-58.3895],[-34.730,-58.3900],[-34.760,-58.3935],[-34.790,-58.3880],[-34.815,-58.3850]];
+ const path=ZN.map(z=>'M'+z[3].map(([a,b])=>X(b).toFixed(1)+' '+Y(a).toFixed(1)).join(' L')+' Z').join(' ');
+ const rail=[[-34.664,-58.3930],[-34.7035,-58.3940],[-34.7245,-58.3945],[-34.7442,-58.3980],[-34.7608,-58.4010],[-34.7762,-58.3965],[-34.7990,-58.3910],[-34.815,-58.3880]];
+ const av=[[-34.664,-58.3890],[-34.730,-58.3900],[-34.760,-58.3935],[-34.790,-58.3880],[-34.815,-58.3850]];
  const line=l=>'M'+l.map(([a,b])=>X(b).toFixed(1)+' '+Y(a).toFixed(1)).join(' L');
  const sx=X(SHOP.lo),sy=Y(SHOP.la);
  const dots=LOC.map(([n,a,b])=>{const x=X(b),y=Y(a),left=b<-58.40;return`<circle class="pt" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/><text class="t" x="${(left?x-12:x+12).toFixed(1)}" y="${(y+4).toFixed(1)}" text-anchor="${left?'end':'start'}">${n}</text>`}).join('');
@@ -568,14 +568,14 @@ function covMap(){
  ${dots}
  <circle class="pulse" cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="16"/>
  <path class="pin" d="M${sx} ${sy} c-9 -12 -14 -19 -14 -26 a14 14 0 1 1 28 0 c0 7 -5 14 -14 26z"/><circle cx="${sx}" cy="${sy-26}" r="5" fill="#fff"/>
- <g transform="translate(${(sx+20).toFixed(1)} ${(sy-44).toFixed(1)})"><rect width="150" height="40" rx="3" fill="var(--ca-navy)"/><text x="10" y="17" style="font:700 12px Montserrat,sans-serif;fill:#fff">${SHOP.n}</text><text x="10" y="32" style="font:500 11px Montserrat,sans-serif;fill:#cfe0ee">${SHOP.d}</text></g>
+ <g transform="translate(${(sx-75).toFixed(1)} ${(sy+14).toFixed(1)})"><rect width="150" height="40" rx="3" fill="var(--ca-navy)"/><text x="10" y="17" style="font:700 12px Montserrat,sans-serif;fill:#fff">${SHOP.n}</text><text x="10" y="32" style="font:500 11px Montserrat,sans-serif;fill:#cfe0ee">${SHOP.d}</text></g>
  <g transform="translate(20 ${H-30})"><path d="M0 0 h${(kmpx*2).toFixed(1)}" stroke="var(--ink)" stroke-width="2"/><path d="M0 -5 v10 M${(kmpx*2).toFixed(1)} -5 v10" stroke="var(--ink)" stroke-width="2"/><text class="t2" x="0" y="-10">2 km</text></g>
  <g transform="translate(${W-34} 34)"><path d="M0 -16 L7 6 L0 1 L-7 6Z" fill="var(--ink)"/><text class="t2" x="0" y="22" text-anchor="middle">N</text></g>
  </svg>`}
 const covBlock=(t='')=>{const kn=km(SHOP.la,SHOP.lo,LOC[0][1],LOC[0][2]),ks=km(SHOP.la,SHOP.lo,LOC[7][1],LOC[7][2]);return`<section class="sec ${t}"><div class="w cov">
 <div class="cmap"><div class="cmi">${covMap()}</div><a class="gm" href="https://www.google.com/maps/search/?api=1&query=Colombres+917+Lomas+de+Zamora" target="_blank" rel="noopener">Abrir en Google Maps</a></div>
 <div><h2>Dónde trabajamos</h2><p class="lead">Desde nuestro local en Colombres 917 cubrimos todo el corredor del Roca: hasta Lanús hacia el norte y hasta Adrogué hacia el sur.</p>
-<ul class="zl">${LOC.map(([n,a,b])=>`<li>${n}<span>${n==='Lomas de Zamora'?'local':'aprox. '+km(SHOP.la,SHOP.lo,a,b).toFixed(1).replace('.',',')+' km'}</span></li>`).join('')}</ul>
+<ul class="zl">${LOC.map(([n,a,b])=>`<li>${n}<span>${n==='Lomas de Zamora'?'acá estamos':'aprox. '+km(SHOP.la,SHOP.lo,a,b).toFixed(1).replace('.',',')+' km'}</span></li>`).join('')}</ul>
 <p style="color:var(--mut);font-size:15px">¿Estás fuera de esta zona? Escribinos igual: según el trabajo, coordinamos.</p>
 <a class="btn" href="${wa('Hola Cristales Aylen, quiero consultar si llegan a mi zona:')}" target="_blank" rel="noopener">${waI} Consultar por mi zona</a></div>
 </div></section>`};
@@ -590,10 +590,10 @@ function initMaps(){document.querySelectorAll('.cmap:not([data-m])').forEach(el=
  const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25});m.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
  const t=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
  t.once('tileload',()=>el.classList.add('live'));t.addTo(m);
- const poly=L.polygon(ZONE,{color:'#397DA8',weight:2.5,dashArray:'7 6',fillColor:'#A9D4E8',fillOpacity:.32}).addTo(m);
- LOC.forEach(([n,a,b])=>{if(n==='Lomas de Zamora')return;L.circleMarker([a,b],{radius:5,color:'#397DA8',weight:2.5,fillColor:'#fff',fillOpacity:1}).addTo(m).bindTooltip(n,{permanent:true,direction:b<-58.40?'left':'right',className:'zt',offset:[b<-58.40?-6:6,0]})});
+ const poly=L.featureGroup(ZN.map(z=>L.polygon(z[3],{color:'#397DA8',weight:2,fillColor:'#A9D4E8',fillOpacity:.3}))).addTo(m);
+ LOC.forEach(([n,a,b])=>{L.circleMarker([a,b],{radius:5,color:'#397DA8',weight:2.5,fillColor:'#fff',fillOpacity:1}).addTo(m).bindTooltip(n,{permanent:true,direction:b<-58.40?'left':'right',className:'zt',offset:[b<-58.40?-6:6,0]})});
  const ic=L.divIcon({className:'',html:'<svg class="shopic" viewBox="0 0 34 44"><path d="M17 44c-11-15-17-23-17-30a17 17 0 1 1 34 0c0 7-6 15-17 30z" fill="#092846"/><circle cx="17" cy="16" r="6" fill="#fff"/></svg>',iconSize:[34,44],iconAnchor:[17,44]});
- L.marker([SHOP.la,SHOP.lo],{icon:ic,title:'Cristales Aylén, Colombres 917'}).addTo(m).bindTooltip('Cristales Aylén · Colombres 917',{permanent:true,direction:'left',offset:[-18,-26],className:'shopt'});
+ L.marker([SHOP.la,SHOP.lo],{icon:ic,title:'Cristales Aylén, Colombres 917'}).addTo(m).bindTooltip('Cristales Aylén · Colombres 917',{permanent:true,direction:'bottom',offset:[0,4],className:'shopt'});
  m.fitBounds(poly.getBounds(),{padding:[24,24]});
  new ResizeObserver(()=>m.invalidateSize()).observe(box);
 }).catch(()=>{})})}
