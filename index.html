@@ -587,7 +587,7 @@ let leafP;
 const loadLeaf=()=>leafP||(leafP=new Promise((res,rej)=>{if(window.L)return res();const l=document.createElement('link');l.rel='stylesheet';l.href=LEAF+'leaflet.min.css';document.head.appendChild(l);const sc=document.createElement('script');sc.src=LEAF+'leaflet.min.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)}));
 function initMaps(){document.querySelectorAll('.cmap:not([data-m])').forEach(el=>{el.dataset.m=1;loadLeaf().then(()=>{
  const box=document.createElement('div');box.className='lmap';el.querySelector('.cmi').appendChild(box);
- const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25});m.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+ const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25}).setView([-34.745,-58.400],13);m.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
  const t=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
  t.once('tileload',()=>el.classList.add('live'));t.addTo(m);
  const poly=L.featureGroup(ZN.map(z=>L.polygon(z[3],{color:'#397DA8',weight:2,fillColor:'#A9D4E8',fillOpacity:.3}))).addTo(m);
@@ -596,7 +596,7 @@ function initMaps(){document.querySelectorAll('.cmap:not([data-m])').forEach(el=
  L.marker([SHOP.la,SHOP.lo],{icon:ic,title:'Cristales Aylén, Colombres 917'}).addTo(m).bindTooltip('Cristales Aylén · Colombres 917',{permanent:true,direction:'bottom',offset:[0,4],className:'shopt'});
  m.fitBounds(poly.getBounds(),{padding:[24,24]});
  new ResizeObserver(()=>m.invalidateSize()).observe(box);
-}).catch(()=>{})})}
+}).catch(e=>console.warn('mapa',e))})}
 
 /* pages */
 const HERO=['frente-obra','hall-blindex','mampara-1','oficina-1'];
