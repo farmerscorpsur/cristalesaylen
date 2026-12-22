@@ -376,12 +376,12 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 /* cobertura */
 .cov{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 .cmap{background:var(--mist);border:1px solid var(--line);position:relative}
-.cmap svg{display:block;width:100%;height:auto}
-.cmi{position:relative}.cmi .lmap{position:absolute;inset:0;opacity:0;transition:opacity .5s;background:var(--mist)}.cmap.live .lmap{opacity:1}.cmap.live .cmi>svg{visibility:hidden}
+.cmi>svg{display:block;width:100%;height:auto}
+.cmi{position:relative}.cmi .lmap{position:absolute;inset:0;filter:none;opacity:0;transition:opacity .5s;background:var(--mist)}.cmap.live .lmap{opacity:1}.cmap.live .cmi>svg{visibility:hidden}
 .cmap a.gm{z-index:500}
 .leaflet-tooltip.zt{background:var(--ca-white);border:1px solid var(--ca-border);color:var(--ca-navy);font:600 12px Montserrat,sans-serif;box-shadow:none;padding:3px 7px}.leaflet-tooltip.zt::before{display:none}
 .shopic{width:34px;height:44px}.shopt{background:var(--ca-navy)!important;color:#fff!important;border:0!important;font:700 12px Montserrat,sans-serif!important;padding:6px 10px!important}.shopt::before{display:none}
-.leaflet-container{font-family:Montserrat,sans-serif}
+.leaflet-container{font-family:Montserrat,sans-serif}.lmap .leaflet-tile-pane{filter:saturate(.55) contrast(.95)}
 .cmap .t{font:600 13px Montserrat,sans-serif;fill:var(--ink)}
 .cmap .t2{font:500 11px Montserrat,sans-serif;fill:var(--mut)}
 .cmap .zone{fill:color-mix(in srgb,var(--ca-ice) 55%,transparent);stroke:var(--edge);stroke-width:2;stroke-dasharray:7 6}
@@ -585,13 +585,13 @@ let leafP;
 const loadLeaf=()=>leafP||(leafP=new Promise((res,rej)=>{if(window.L)return res();const l=document.createElement('link');l.rel='stylesheet';l.href=LEAF+'leaflet.min.css';document.head.appendChild(l);const sc=document.createElement('script');sc.src=LEAF+'leaflet.min.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)}));
 function initMaps(){document.querySelectorAll('.cmap:not([data-m])').forEach(el=>{el.dataset.m=1;loadLeaf().then(()=>{
  const box=document.createElement('div');box.className='lmap';el.querySelector('.cmi').appendChild(box);
- const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25});
- const t=L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap · © CARTO'});
+ const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25});m.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+ const t=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
  t.once('tileload',()=>el.classList.add('live'));t.addTo(m);
  const poly=L.polygon(ZONE,{color:'#397DA8',weight:2.5,dashArray:'7 6',fillColor:'#A9D4E8',fillOpacity:.32}).addTo(m);
  LOC.forEach(([n,a,b])=>{if(n==='Lomas de Zamora')return;L.circleMarker([a,b],{radius:5,color:'#397DA8',weight:2.5,fillColor:'#fff',fillOpacity:1}).addTo(m).bindTooltip(n,{permanent:true,direction:b<-58.40?'left':'right',className:'zt',offset:[b<-58.40?-6:6,0]})});
  const ic=L.divIcon({className:'',html:'<svg class="shopic" viewBox="0 0 34 44"><path d="M17 44c-11-15-17-23-17-30a17 17 0 1 1 34 0c0 7-6 15-17 30z" fill="#092846"/><circle cx="17" cy="16" r="6" fill="#fff"/></svg>',iconSize:[34,44],iconAnchor:[17,44]});
- L.marker([SHOP.la,SHOP.lo],{icon:ic,title:'Cristales Aylén, Colombres 917'}).addTo(m).bindTooltip('Cristales Aylén · Colombres 917',{permanent:true,direction:'right',offset:[14,-28],className:'shopt'});
+ L.marker([SHOP.la,SHOP.lo],{icon:ic,title:'Cristales Aylén, Colombres 917'}).addTo(m).bindTooltip('Cristales Aylén · Colombres 917',{permanent:true,direction:'top',offset:[0,-46],className:'shopt'});
  m.fitBounds(poly.getBounds(),{padding:[24,24]});
  new ResizeObserver(()=>m.invalidateSize()).observe(box);
 }).catch(()=>{})})}
