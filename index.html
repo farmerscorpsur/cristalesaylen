@@ -3,30 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Cristales Aylen — Vidriería en Lomas de Zamora</title>
+<title>Cristales Aylén — Vidriería en Lomas de Zamora</title>
 <meta name="claude:search" content="Sitio web de una vidriería de zona sur centrado en fotos reales de obras a pantalla completa: servicios con página propia, galería de obras con visor, guía para elegir vidrio, página para comercios y obras, tienda de vidrio espejo para artesanías con carrito y cotizador paso a paso por WhatsApp. Estilo editorial y arquitectónico, blanco con verde canto de vidrio y rojo de marca.">
 <meta name="description" content="Vidriería en Lomas de Zamora con 27 años de oficio. Vidrios, espejos, DVH, mamparas, puertas blindex y aberturas para casas, comercios, edificios y obras de zona sur.">
+<link rel="icon" type="image/svg+xml" href="assets/brand/logos/cristales-aylen-icon-color.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/frente-obra-l.webp" imagesrcset="img/frente-obra-s.webp 900w, img/frente-obra-l.webp 2000w" imagesizes="100vw">
 <style>
 :root{color-scheme:light dark;
---paper:light-dark(#ffffff,#0f1514);--mist:light-dark(#f1f4f3,#161e1d);--mist2:light-dark(#e3e9e8,#1f2927);
---ink:light-dark(#0f1413,#eef3f2);--mut:light-dark(#5b6765,#9fb0ad);--line:light-dark(#dfe5e4,#26302e);
---edge:light-dark(#2e5e57,#8fc1b8);--edged:#163631;--red:#c8102e;--redh:#a50c25;
---ease:cubic-bezier(.2,.7,.1,1);--wd:116%;--gut:clamp(20px,4vw,56px)}
+--ca-navy:#092846;--ca-glass-blue:#397DA8;--ca-ice:#A9D4E8;--ca-silver:#9CA3AF;--ca-muted:#647789;--ca-white:#F7F9FB;--ca-text:#263746;--ca-border:#DCE5EB;
+--paper:light-dark(#ffffff,#08192b);--mist:light-dark(var(--ca-white),#0e2236);--mist2:light-dark(#e6eef4,#16304a);
+--ink:light-dark(var(--ca-navy),#eef4f8);--body:light-dark(var(--ca-text),#d5e1ea);--mut:light-dark(var(--ca-muted),#9fb4c6);--line:light-dark(var(--ca-border),#1d3550);
+--edge:light-dark(var(--ca-glass-blue),#7fb9dd);--edged:var(--ca-navy);--red:light-dark(var(--ca-navy),var(--ca-ice));--redh:light-dark(var(--ca-glass-blue),#d9f1fb);--btnink:light-dark(#fff,var(--ca-navy));
+--ease:cubic-bezier(.2,.7,.1,1);--gut:clamp(20px,4vw,56px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.62 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--body);font:400 16.5px/1.7 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 html{scroll-padding-top:90px}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:var(--wd);font-weight:650;letter-spacing:-.028em;line-height:1.02;margin:0 0 .5em;text-wrap:balance}
-h1{font-size:clamp(42px,6.4vw,96px)}h2{font-size:clamp(32px,4.2vw,60px)}h3{font-size:21px;letter-spacing:-.015em;line-height:1.2;font-weight:600}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);font-weight:800;letter-spacing:-.03em;line-height:1.06;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,80px)}h2{font-size:clamp(28px,3.6vw,52px)}h3{font-size:19px;letter-spacing:-.01em;line-height:1.25;font-weight:700}
 p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:block}
 .w{max-width:1440px;margin:0 auto;padding:0 var(--gut)}
 .lead{font-size:clamp(17px,1.4vw,20px);color:var(--mut);max-width:34em;line-height:1.55}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:2px;font:600 16px Archivo,sans-serif;text-decoration:none;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer;transition:background .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:4px;letter-spacing:.01em;font:600 15.5px Montserrat,sans-serif;text-decoration:none;border:1px solid var(--red);background:var(--red);color:var(--btnink);cursor:pointer;transition:background .2s}
 .btn:hover{background:var(--redh);border-color:var(--redh)}
+.btn.w2{background:#fff;color:var(--ca-navy);border-color:#fff}
 .btn.o{background:transparent;color:inherit;border-color:currentColor}.btn.o:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
 .btn.g{background:var(--edge);border-color:var(--edge);color:var(--paper)}
 .btn svg{width:19px;height:19px;flex:none}
@@ -47,8 +50,8 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 #top.solid{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:var(--ink);border-color:var(--line)}
 #top .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
 .logo{text-decoration:none;text-align:center;line-height:.9;flex:none}
-.logo b{font:900 20px "Playfair Display",Georgia,serif;display:block}
-.logo span{display:block;border-top:1.5px solid currentColor;font:600 9px Archivo,sans-serif;letter-spacing:.34em;margin-top:5px;padding-top:4px}
+.logo svg{display:block;height:62px;width:auto;margin-left:-6px}@media(max-width:760px){.logo svg{height:50px}}.logo .lw{display:none}#top:not(.solid) .logo .lc{display:none}#top:not(.solid) .logo .lw{display:block}
+
 #nav{display:flex;gap:2px;list-style:none;margin:0;padding:0}
 #nav a{display:block;padding:10px 13px;text-decoration:none;font-size:15px;font-weight:500;opacity:.8}
 #nav a:hover,#nav a.on{opacity:1}
@@ -63,11 +66,11 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 @media(max-width:1120px){#nav,.tr .btn{display:none}#burger{display:grid}}
 #mm{position:fixed;inset:0;z-index:60;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;padding:22px 24px;transform:translateY(-102%);transition:transform .45s var(--ease);visibility:hidden;overflow:auto}
 #mm.on{transform:none;visibility:visible}
-#mm a{font:650 30px Archivo,sans-serif;font-stretch:var(--wd);letter-spacing:-.02em;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+#mm a{font:700 30px Montserrat,sans-serif;letter-spacing:-.02em;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
 #mm .x{align-self:flex-end;margin-bottom:16px}
 </style>
 <header id="top"><div class="w">
-  <a class="logo" href="#inicio" aria-label="Cristales Aylen, inicio"><b>CRISTALES<br>AYLEN</b><span>VIDRIERÍA</span></a>
+  <a class="logo" href="#inicio" aria-label="Cristales Aylén, desde 1999, vidriería. Ir al inicio"><svg class="lc" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 460" aria-label="Cristales Aylén, desde 1999, vidriería"> <g transform="translate(0 0) scale(1.0)"> <g> <polygon points="42,55 202,22 202,276 42,310" fill="#397DA8" stroke="#092846" stroke-width="7"/> <path d="M54 68 L190 39" stroke="#D9F1FB" stroke-width="4" opacity=".9"/> <polygon points="151,111 315,78 315,329 151,362" fill="#A9D4E8" stroke="#E8F7FC" stroke-width="7"/> <path d="M164 124 L302 96" stroke="#F5FCFF" stroke-width="4" opacity=".95"/> <path d="M160 127 L105 139 Q83 144 83 171 L83 235 Q83 263 110 257 L160 247" fill="none" stroke="#E8F7FC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/> <path d="M204 293 L247 167 L290 281 M224 235 L270 225" fill="none" stroke="#092846" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/> <path d="M202 116 L202 304" stroke="#FFFFFF" stroke-width="2" opacity=".18"/> </g></g> <path d="M364 56 V344" stroke="#9CA3AF" stroke-width="3"/> <text x="418" y="160" font-family="Montserrat, Arial, sans-serif" font-size="79" font-weight="700" letter-spacing="4" fill="#092846">CRISTALES</text> <text x="410" y="260" font-family="Montserrat, Arial, sans-serif" font-size="91" font-weight="800" letter-spacing="1" fill="#092846">AYLÉN</text> <path d="M414 300 H586 M931 300 H1110" stroke="#9CA3AF" stroke-width="3"/> <text x="758" y="313" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="8" fill="#647789">DESDE 1999</text> <text x="760" y="390" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="31" font-weight="500" letter-spacing="11" fill="#647789">VIDRIERÍA</text> </svg><svg class="lw" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 460" aria-label="Cristales Aylén, desde 1999, vidriería"> <g transform="translate(0 0) scale(1.0)"> <g> <polygon points="42,55 202,22 202,276 42,310" fill="#397DA8" stroke="#FFFFFF" stroke-width="7"/> <path d="M54 68 L190 39" stroke="#D9F1FB" stroke-width="4" opacity=".9"/> <polygon points="151,111 315,78 315,329 151,362" fill="#A9D4E8" stroke="#EAF7FC" stroke-width="7"/> <path d="M164 124 L302 96" stroke="#F5FCFF" stroke-width="4" opacity=".95"/> <path d="M160 127 L105 139 Q83 144 83 171 L83 235 Q83 263 110 257 L160 247" fill="none" stroke="#EAF7FC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/> <path d="M204 293 L247 167 L290 281 M224 235 L270 225" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/> <path d="M202 116 L202 304" stroke="#FFFFFF" stroke-width="2" opacity=".18"/> </g></g> <path d="M364 56 V344" stroke="#D4E0E8" stroke-width="3"/> <text x="418" y="160" font-family="Montserrat, Arial, sans-serif" font-size="79" font-weight="700" letter-spacing="4" fill="#FFFFFF">CRISTALES</text> <text x="410" y="260" font-family="Montserrat, Arial, sans-serif" font-size="91" font-weight="800" letter-spacing="1" fill="#FFFFFF">AYLÉN</text> <path d="M414 300 H586 M931 300 H1110" stroke="#D4E0E8" stroke-width="3"/> <text x="758" y="313" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="8" fill="#D4E0E8">DESDE 1999</text> <text x="760" y="390" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="31" font-weight="500" letter-spacing="11" fill="#D4E0E8">VIDRIERÍA</text> </svg></a>
   <ul id="nav"></ul>
   <div class="tr">
     <a class="btn" href="#cotizar">Pedir presupuesto</a>
@@ -84,21 +87,23 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 @keyframes fin{from{opacity:0}}
 
 /* hero */
-.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;color:#fff;background:#18201f;overflow:hidden}
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;color:#fff;background:#061a2e;overflow:hidden}
 .hero .sl,.hero .sl img{position:absolute;inset:0;width:100%;height:100%}
 .hero .sl img{object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.6s ease,transform 8s linear}
 .hero .sl img.on{opacity:1;transform:scale(1)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b1110f2 0%,#0b1110a8 30%,#0b111030 64%,#0b111077 100%),linear-gradient(90deg,#0b111088,transparent 60%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#04192cf2 0%,#04192ca8 30%,#04192c30 64%,#04192c77 100%),linear-gradient(90deg,#04192c88,transparent 60%)}
 .hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:0}
+.hero h1,.door h2,.close h2,.band h2{color:#fff}
 .hero h1{max-width:11.5em;margin-bottom:26px}
-.hero .lead{color:#dfe8e6;max-width:32em;margin-bottom:34px}
+.hero .lead{color:#dce8f1;max-width:32em;margin-bottom:34px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn.o{color:#fff;border-color:#ffffffa0}
+.hero .btn:not(.o),.close .btn:not(.o){background:#fff;color:var(--ca-navy);border-color:#fff}.hero .btn:not(.o):hover,.close .btn:not(.o):hover{background:var(--ca-ice);border-color:var(--ca-ice)}
 .strip{margin-top:clamp(40px,6vh,72px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.4fr);border-top:1px solid #ffffff38;background:linear-gradient(90deg,#ffffff10,#ffffff06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);margin-inline:calc(-1*var(--gut));padding-inline:var(--gut)}
 .strip>div{padding:20px 24px 24px 0}
 .strip>div+div{padding-left:24px;border-left:1px solid #ffffff22}
-.strip b{display:block;font-size:24px;font-stretch:var(--wd);font-weight:650;letter-spacing:-.02em}
-.strip span{font-size:14px;color:#c9d6d3}
+.strip b{display:block;font-size:24px;font-weight:700;letter-spacing:-.02em}
+.strip span{font-size:14px;color:#c6d6e3}
 .strip .now{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
 .strip .now span{display:block}
 .dots{display:flex;gap:4px}
@@ -109,7 +114,7 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 
 /* intro statement */
 .intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:end}
-.intro p.big{font-size:clamp(26px,2.9vw,42px);font-stretch:108%;line-height:1.22;letter-spacing:-.02em;font-weight:500;margin:0;text-wrap:balance}
+.intro p.big{font-size:clamp(26px,2.9vw,42px);line-height:1.22;letter-spacing:-.02em;font-weight:500;margin:0;text-wrap:balance}
 .intro .acts{display:grid;gap:12px}
 @media(max-width:900px){.intro{grid-template-columns:1fr}}
 
@@ -118,10 +123,10 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .door{position:relative;display:block;aspect-ratio:4/5;max-height:860px;width:100%;overflow:hidden;color:#fff;text-decoration:none;background:#222}
 .door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .door:hover img{transform:scale(1.035)}
-.door::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b1110e6 0%,#0b111066 40%,transparent 70%)}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#04192ce6 0%,#04192c66 40%,transparent 70%)}
 .door div{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:clamp(24px,3.4vw,52px)}
 .door h2{font-size:clamp(30px,3.2vw,48px);margin-bottom:12px}
-.door p{color:#d8e3e1;margin:0 0 20px;max-width:28em}
+.door p{color:#d6e4ee;margin:0 0 20px;max-width:28em}
 .door .lk{color:#fff;text-decoration-color:#ffffffaa}
 @media(max-width:800px){.doors{grid-template-columns:1fr}.door{aspect-ratio:4/4.4}}
 
@@ -153,10 +158,10 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--edged);color:#fff}
 .band .ph-img{min-height:560px}
 .band>div:last-child{padding:clamp(48px,7vw,110px) var(--gut);display:flex;flex-direction:column;justify-content:center}
-.band .lead{color:#c3d9d5}
+.band .lead{color:#c3d6e6}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin-top:40px;border-top:1px solid #ffffff2a;padding-top:36px}
-.facts b{display:block;font-size:clamp(34px,3.4vw,50px);font-stretch:var(--wd);font-weight:650;letter-spacing:-.03em;line-height:1;margin-bottom:10px}
-.facts span{font-size:15px;color:#bcd2ce}
+.facts b{display:block;font-size:clamp(34px,3.4vw,50px);font-weight:700;letter-spacing:-.03em;line-height:1;margin-bottom:10px}
+.facts span{font-size:15px;color:#b8cde0}
 @media(max-width:900px){.band{grid-template-columns:1fr}.band .ph-img{min-height:0;aspect-ratio:4/3}}
 
 /* process */
@@ -172,20 +177,20 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .rvw{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:1px solid var(--ink)}
 .rvw::-webkit-scrollbar{display:none}
 .rvw figure{flex:0 0 100%;scroll-snap-align:start;margin:0;padding:36px 0 0}
-.rvw blockquote{margin:0 0 28px;font-size:clamp(24px,2.7vw,38px);font-stretch:106%;font-weight:500;letter-spacing:-.018em;line-height:1.24;text-wrap:balance}
+.rvw blockquote{margin:0 0 28px;font-size:clamp(24px,2.7vw,38px);font-weight:500;letter-spacing:-.018em;line-height:1.24;text-wrap:balance}
 .rvw figcaption{color:var(--mut);font-size:15px}.rvw figcaption b{color:var(--ink);font-weight:600}
-.st{color:#cf9400;letter-spacing:2px;font-size:15px;margin-bottom:18px}
+.st{color:#c48a00;letter-spacing:2px;font-size:15px;margin-bottom:18px}
 .rnav{display:flex;align-items:center;gap:12px;margin-top:32px;font-size:14px;color:var(--mut)}
 .gscore{display:flex;align-items:baseline;gap:14px;margin:22px 0 6px}
-.gscore b{font-size:clamp(60px,6vw,88px);font-stretch:var(--wd);font-weight:650;letter-spacing:-.04em;line-height:1}
+.gscore b{font-size:clamp(60px,6vw,88px);font-weight:700;letter-spacing:-.04em;line-height:1}
 @media(max-width:900px){.rq{grid-template-columns:1fr;gap:16px}}
 
 /* closing */
-.close{position:relative;color:#fff;overflow:hidden;background:#18201f}
+.close{position:relative;color:#fff;overflow:hidden;background:#061a2e}
 .close .ph-img{position:absolute;inset:0}
-.close::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1110ee 0%,#0b1110c0 50%,#0b111070)}
+.close::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#04192cee 0%,#04192cc0 50%,#04192c70)}
 .close .w{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end;padding-block:clamp(90px,10vw,150px)}
-.close p{color:#d3dfdc;font-size:19px;margin:0;max-width:30em}
+.close p{color:#d3e1ec;font-size:19px;margin:0;max-width:30em}
 .close .acts{display:grid;gap:12px}
 .close .btn.o{color:#fff;border-color:#ffffff99}
 @media(max-width:860px){.close .w{grid-template-columns:1fr}}
@@ -209,7 +214,7 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .chk li{padding:15px 0 15px 32px;border-bottom:1px solid var(--line);position:relative}
 .chk li::before{content:"";position:absolute;left:0;top:26px;width:16px;height:1.5px;background:var(--edge)}
 .side{position:sticky;top:112px;border:1px solid var(--line);padding:36px;background:var(--paper)}
-.side::before{content:"";display:block;height:5px;margin:-36px -36px 32px;background:linear-gradient(90deg,#b9e3da,#3f7d73 50%,#1c4842)}
+.side::before{content:"";display:block;height:5px;margin:-36px -36px 32px;background:linear-gradient(90deg,#d9f1fb,#397DA8 50%,#092846)}
 .side h3{font-size:24px}.side .btn{width:100%;margin-top:10px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px}.tags span{background:var(--mist);padding:7px 15px;font-size:15px}
 .h4{font-size:15px;font-weight:600;color:var(--mut);margin:0 0 14px}
@@ -236,33 +241,33 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 
 /* gallery */
 .flt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:32px}
-.flt button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 15px Archivo,sans-serif;cursor:pointer;border-radius:2px}
+.flt button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:500 15px Montserrat,sans-serif;cursor:pointer;border-radius:2px}
 .flt button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .gal{columns:3 300px;column-gap:10px}
 .gal button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;overflow:hidden;position:relative;cursor:zoom-in;background:var(--mist);break-inside:avoid}
 .gal img{width:100%;height:auto;transition:transform 1.2s var(--ease)}
 .gal button:hover img{transform:scale(1.03)}
 .gal span{position:absolute;left:0;bottom:0;padding:9px 14px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:500}
-#lb{position:fixed;inset:0;z-index:80;background:#0b1110f4;display:none;align-items:center;justify-content:center;padding:70px 84px}
+#lb{position:fixed;inset:0;z-index:80;background:#04192cf4;display:none;align-items:center;justify-content:center;padding:70px 84px}
 #lb.on{display:flex;animation:fin .25s}
 #lb img{max-width:100%;max-height:100%;object-fit:contain}
 #lb .ib{position:absolute;color:#fff;background:#0006}
 #lbx{top:18px;right:18px}#lbp{left:18px;top:calc(50% - 23px)}#lbn{right:18px;top:calc(50% - 23px)}
-#lbc{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#c8d6d3;font-size:14px}
+#lbc{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#c6d6e3;font-size:14px}
 @media(max-width:600px){#lb{padding:70px 0}#lbp,#lbn{top:auto;bottom:12px}}
 
 /* guide */
 .gt{width:100%;border-collapse:collapse;font-size:16px}
 .gt th,.gt td{text-align:left;padding:20px 16px 20px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .gt thead th{font-size:14px;color:var(--mut);font-weight:500;border-bottom:1px solid var(--ink)}
-.gt tbody th{font-size:20px;font-stretch:var(--wd);font-weight:650;letter-spacing:-.01em;min-width:9em}
-.gt tbody th small{display:block;font:400 14px/1.5 Archivo,sans-serif;color:var(--mut);letter-spacing:0;margin-top:6px;max-width:30em}
+.gt tbody th{font-size:20px;font-weight:700;letter-spacing:-.01em;min-width:9em}
+.gt tbody th small{display:block;font:400 14px/1.5 Montserrat,sans-serif;color:var(--mut);letter-spacing:0;margin-top:6px;max-width:30em}
 .lv{display:inline-flex;gap:3px;vertical-align:middle}.lv i{width:16px;height:6px;background:var(--mist2)}.lv i.f{background:var(--edge)}
 .gt td.u{color:var(--mut)}
 
 /* shop */
 .shop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
-.pimg{background:#1d2a28;position:sticky;top:112px}
+.pimg{background:var(--ca-navy);position:sticky;top:112px}
 .pimg svg{display:block;width:100%;height:auto}
 .pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:26px 0;border:0;padding:0}
 .pk legend{font-weight:600;margin-bottom:10px;font-size:15px}
@@ -270,9 +275,9 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .pk input{position:absolute;opacity:0}
 .pk label:has(input:checked){border-color:var(--edge);box-shadow:inset 0 0 0 1px var(--edge);background:var(--mist)}
 .pk label:has(input:focus-visible){outline:2px solid var(--edge);outline-offset:2px}
-.pk b{display:block;font-size:20px;font-stretch:var(--wd)}.pk small{color:var(--mut);font-size:15px}
-.pk em{position:absolute;top:14px;right:14px;color:var(--edge);font:600 12px Archivo,sans-serif;font-style:normal}
-.price{font-size:50px;font-stretch:var(--wd);font-weight:650;letter-spacing:-.03em}
+.pk b{display:block;font-size:20px;}.pk small{color:var(--mut);font-size:15px}
+.pk em{position:absolute;top:14px;right:14px;color:var(--edge);font:600 12px Montserrat,sans-serif;font-style:normal}
+.price{font-size:50px;font-weight:700;letter-spacing:-.03em}
 .old{text-decoration:line-through;color:var(--mut);font-size:18px;margin-left:12px}
 .qty{display:inline-flex;align-items:center;border:1px solid var(--line)}
 .qty button{width:52px;height:52px;border:0;background:none;color:var(--ink);font-size:22px;cursor:pointer}
@@ -282,14 +287,14 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 .perks div{padding:16px 0;border-bottom:1px solid var(--line)}
 .perks b{display:block}.perks span{color:var(--mut);font-size:15px}
 .tabs{display:flex;border-bottom:1px solid var(--line);margin-top:80px;overflow-x:auto}
-.tabs button{border:0;background:none;color:var(--mut);font:600 16px Archivo,sans-serif;padding:16px 0;margin-right:30px;cursor:pointer;border-bottom:2px solid transparent;flex:none}
+.tabs button{border:0;background:none;color:var(--mut);font:600 16px Montserrat,sans-serif;padding:16px 0;margin-right:30px;cursor:pointer;border-bottom:2px solid transparent;flex:none}
 .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--edge)}
 .tp{padding:30px 0;max-width:760px}
 @media(max-width:900px){.shop{grid-template-columns:1fr}.pimg{position:static}}
 
 /* forms & wizard */
 .fld{display:grid;gap:6px;margin-bottom:18px}.fld>span{font-weight:600;font-size:15px}
-input,select,textarea{width:100%;min-height:52px;font:16px Archivo,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink)}
+input,select,textarea{width:100%;min-height:52px;font:16px Montserrat,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink)}
 input:focus,select:focus,textarea:focus{outline:0;border-color:var(--edge);box-shadow:0 0 0 3px color-mix(in srgb,var(--edge) 20%,transparent)}
 textarea{min-height:120px;resize:vertical}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -333,10 +338,10 @@ textarea{min-height:120px;resize:vertical}
 <style>
 footer{border-top:1px solid var(--line);padding:88px 0 36px;font-size:15px;color:var(--mut)}
 footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
-footer h4{font:600 15px Archivo,sans-serif;color:var(--ink);margin:0 0 16px}
+footer h4{font:600 15px Montserrat,sans-serif;color:var(--ink);margin:0 0 16px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 footer a{text-decoration:none}footer a:hover{color:var(--edge)}
-footer .logo{color:var(--ink);display:inline-block;margin-bottom:20px}
+footer .logo{display:inline-block;margin-bottom:22px}footer .logo svg{height:64px}
 footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px}
 @media(max-width:860px){footer .fg{grid-template-columns:1fr 1fr}}
 #wa{position:fixed;right:22px;bottom:22px;z-index:45;height:54px;padding:0 20px 0 16px;border-radius:30px;background:#1fa855;color:#fff;display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 12px 30px -12px #0008}
@@ -344,12 +349,12 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 </style>
 <footer><div class="w">
   <div class="fg">
-    <div><a class="logo" href="#inicio"><b>CRISTALES<br>AYLEN</b><span>VIDRIERÍA</span></a><p>Vidriería en Lomas de Zamora desde hace 27 años. Trabajamos para casas, comercios, edificios y obras de toda la zona sur.</p></div>
+    <div><a class="logo" href="#inicio" aria-label="Cristales Aylén, ir al inicio"><svg class="lc" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 460" aria-label="Cristales Aylén, desde 1999, vidriería"> <g transform="translate(0 0) scale(1.0)"> <g> <polygon points="42,55 202,22 202,276 42,310" fill="#397DA8" stroke="#092846" stroke-width="7"/> <path d="M54 68 L190 39" stroke="#D9F1FB" stroke-width="4" opacity=".9"/> <polygon points="151,111 315,78 315,329 151,362" fill="#A9D4E8" stroke="#E8F7FC" stroke-width="7"/> <path d="M164 124 L302 96" stroke="#F5FCFF" stroke-width="4" opacity=".95"/> <path d="M160 127 L105 139 Q83 144 83 171 L83 235 Q83 263 110 257 L160 247" fill="none" stroke="#E8F7FC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/> <path d="M204 293 L247 167 L290 281 M224 235 L270 225" fill="none" stroke="#092846" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/> <path d="M202 116 L202 304" stroke="#FFFFFF" stroke-width="2" opacity=".18"/> </g></g> <path d="M364 56 V344" stroke="#9CA3AF" stroke-width="3"/> <text x="418" y="160" font-family="Montserrat, Arial, sans-serif" font-size="79" font-weight="700" letter-spacing="4" fill="#092846">CRISTALES</text> <text x="410" y="260" font-family="Montserrat, Arial, sans-serif" font-size="91" font-weight="800" letter-spacing="1" fill="#092846">AYLÉN</text> <path d="M414 300 H586 M931 300 H1110" stroke="#9CA3AF" stroke-width="3"/> <text x="758" y="313" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="8" fill="#647789">DESDE 1999</text> <text x="760" y="390" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="31" font-weight="500" letter-spacing="11" fill="#647789">VIDRIERÍA</text> </svg></a><p>Vidriería en Lomas de Zamora desde hace 27 años. Trabajamos para casas, comercios, edificios y obras de toda la zona sur.</p></div>
     <div><h4>Servicios</h4><ul id="fsv"></ul></div>
     <div><h4>La vidriería</h4><ul><li><a href="#obras">Obras</a></li><li><a href="#guia">Qué vidrio elegir</a></li><li><a href="#empresas">Comercios y obras</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#tienda">Tienda de artesanías</a></li><li><a href="#cotizar">Pedir presupuesto</a></li></ul></div>
     <div><h4>Contacto</h4><ul><li>Colombres 917, Lomas de Zamora</li><li><a href="https://wa.me/5491164625899" target="_blank" rel="noopener">WhatsApp 11 6462-5899</a></li><li>Teléfono 4245-3200</li><li style="overflow-wrap:anywhere">miguelnayar@hotmail.com</li><li>Lunes a viernes de 9 a 15 h</li><li>Sábados de 9 a 12 h</li><li><a href="https://www.instagram.com/cristalesaylen/" target="_blank" rel="noopener">Instagram @cristalesaylen</a></li></ul></div>
   </div>
-  <div class="bt"><span>© Cristales Aylen</span><span>Vidrios, espejos, DVH, aberturas, mosquiteros y polarizados</span></div>
+  <div class="bt"><span>© Cristales Aylén · Desde 1999</span><span>Vidrios, espejos, DVH, aberturas, mosquiteros y polarizados</span></div>
 </div></footer>
 
 <a id="wa" href="https://wa.me/5491164625899?text=Hola%20Cristales%20Aylen%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1 1 .5 2 1.1 2.8 1.2 1.7 2.7 3 4.6 3.8 1.6.6 2.3.7 3.1.5.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>WhatsApp</a>
@@ -360,7 +365,7 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 <style>
 #cart{position:fixed;inset:0;z-index:70;visibility:hidden}
 #cart.on{visibility:visible}
-#cart .bk{position:absolute;inset:0;background:#0b111099;opacity:0;transition:opacity .3s}
+#cart .bk{position:absolute;inset:0;background:#04192c99;opacity:0;transition:opacity .3s}
 #cart.on .bk{opacity:1}
 #cart .p{position:absolute;right:0;top:0;bottom:0;width:min(460px,100%);background:var(--paper);padding:28px;display:flex;flex-direction:column;gap:14px;overflow:auto;transform:translateX(100%);transition:transform .4s var(--ease)}
 #cart.on .p{transform:none}
@@ -397,7 +402,7 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
  #bn a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;color:var(--mut);min-height:50px;justify-content:center}
  #bn a svg{width:22px;height:22px}
  #bn a.on{color:var(--edge)}
- #bn a.cta{color:#fff;background:var(--red);border-radius:8px;margin:0 3px}
+ #bn a.cta{color:var(--btnink);background:var(--red);border-radius:8px;margin:0 3px}
  #bn a.wa{color:#1fa855}
  .hint{display:block;font-size:13px;color:var(--mut);margin:-6px 0 14px}
 }
@@ -405,7 +410,7 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 <div id="cart" aria-hidden="true"><div class="bk" id="cbk"></div><div class="p" role="dialog" aria-label="Tu pedido">
   <div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:30px;margin:0">Tu pedido</h2><button class="ib" id="cx" type="button" aria-label="Cerrar pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <div id="items"></div>
-  <div style="display:flex;justify-content:space-between;font-size:22px;font-weight:700;font-stretch:116%"><span>Total</span><span id="tot">$0</span></div>
+  <div style="display:flex;justify-content:space-between;font-size:22px;font-weight:700;"><span>Total</span><span id="tot">$0</span></div>
   <label class="fld"><span>Nombre</span><input id="cn" autocomplete="name"></label>
   <label class="fld"><span>Localidad y provincia</span><input id="cl" placeholder="Por ejemplo: Rosario, Santa Fe"></label>
   <button class="btn" id="send" type="button">Enviar pedido por WhatsApp</button>
@@ -555,7 +560,7 @@ ${rail(SV)}</div></section>
 ${reviews()}
 
 <section class="sec t"><div class="w split">
-<div style="background:#1d2a28">${tess(600,620)}</div>
+<div style="background:var(--ca-navy)">${tess(600,620)}</div>
 <div><h2>Vidrio espejo para artesanías, con envío a todo el país</h2><p class="lead">Recortes de espejo de nuestro taller, listos para venecitas y mosaicos. Desde ${fmt(5990)} los 100 g, con mejor precio por cantidad.</p><a class="btn g" href="#tienda" style="margin-top:12px">Ir a la tienda</a></div>
 </div></section>
 ${closing()}`;
@@ -645,7 +650,7 @@ P.contacto=()=>`${ph('Contacto','Escribinos, llamanos o vení al local.',null)}
 <div><span class="k">Horarios</span><span class="v">Lunes a viernes de 9 a 15 h<br>Sábados de 9 a 12 h<br><span style="color:var(--mut);font-size:16px">Urgencias por WhatsApp</span></span></div>
 </div></div>
 <div>
-<a class="map" href="https://www.google.com/maps/search/?api=1&query=Colombres+917+Lomas+de+Zamora" target="_blank" rel="noopener"><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="currentColor" opacity=".05"/><g stroke="currentColor" stroke-opacity=".13" stroke-width="12"><path d="M-10 70h420M-10 180h420M90-10v270M250-10v270M330-10v270"/></g><g stroke="currentColor" stroke-opacity=".2" stroke-width="18"><path d="M-10 125h420"/></g><path d="M250 128s-16-16-16-28a16 16 0 1 1 32 0c0 12-16 28-16 28z" fill="#c8102e"/><circle cx="250" cy="100" r="6" fill="#fff"/></svg><span>Abrir en Google Maps</span></a>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Colombres+917+Lomas+de+Zamora" target="_blank" rel="noopener"><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="currentColor" opacity=".05"/><g stroke="currentColor" stroke-opacity=".13" stroke-width="12"><path d="M-10 70h420M-10 180h420M90-10v270M250-10v270M330-10v270"/></g><g stroke="currentColor" stroke-opacity=".2" stroke-width="18"><path d="M-10 125h420"/></g><path d="M250 128s-16-16-16-28a16 16 0 1 1 32 0c0 12-16 28-16 28z" fill="#397DA8"/><circle cx="250" cy="100" r="6" fill="#fff"/></svg><span>Abrir en Google Maps</span></a>
 <form id="cf"><h3>Mandanos tu consulta</h3><p style="color:var(--mut)">Se abre WhatsApp con tu mensaje listo para enviar.</p>
 <label class="fld"><span>Nombre</span><input id="fn" autocomplete="name" required></label>
 <label class="fld"><span>Consulta</span><textarea id="fm" required></textarea></label>
@@ -655,7 +660,7 @@ P.contacto=()=>`${ph('Contacto','Escribinos, llamanos o vení al local.',null)}
 P.cotizar=()=>`${ph('Pedir presupuesto','Cuatro pasos y te llega el pedido armado por WhatsApp. Sin compromiso.',null)}
 <section class="sec t"><div class="w wzl"><ol class="wsteps" id="wst"></ol><div id="wz"></div></div></section>`;
 
-function tess(w,h){let t='';const cols=Math.round(w/34),rows=Math.round(h/44);let i=0;for(let r=0;r<rows;r++)for(let c=0;c<cols;c++,i++){const x=c*34+4,y=r*44+6,ww=22+(i*7)%9,hh=30+(i*5)%10,l=58+(i*37)%38;t+=`<rect x="${x}" y="${y}" width="${ww}" height="${hh}" transform="rotate(${(i*13)%14-7} ${x+ww/2} ${y+hh/2})" fill="hsl(170 14% ${l}%)"/>`}return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Piezas de vidrio espejo cortado"><rect width="${w}" height="${h}" fill="#1d2a28"/>${t}</svg>`}
+function tess(w,h){let t='';const cols=Math.round(w/34),rows=Math.round(h/44);let i=0;for(let r=0;r<rows;r++)for(let c=0;c<cols;c++,i++){const x=c*34+4,y=r*44+6,ww=22+(i*7)%9,hh=30+(i*5)%10,l=58+(i*37)%38;t+=`<rect x="${x}" y="${y}" width="${ww}" height="${hh}" transform="rotate(${(i*13)%14-7} ${x+ww/2} ${y+hh/2})" fill="hsl(205 30% ${l}%)"/>`}return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Piezas de vidrio espejo cortado"><rect width="${w}" height="${h}" fill="var(--ca-navy)"/>${t}</svg>`}
 
 /* router */
 const app=$('app');let heroT;
@@ -677,7 +682,7 @@ function render(){
     document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',act(a.dataset.n)));
     document.querySelectorAll('#bn [data-b]').forEach(a=>a.classList.toggle('on',act(a.dataset.b)));
     $('mm').classList.remove('on');
-    document.title=(key==='inicio'?'':(sv?sv.t:NAV.find(n=>n[0]===key)?.[1]||'Pedir presupuesto')+' · ')+'Cristales Aylen — Vidriería en Lomas de Zamora';
+    document.title=(key==='inicio'?'':(sv?sv.t:NAV.find(n=>n[0]===key)?.[1]||'Pedir presupuesto')+' · ')+'Cristales Aylén — Vidriería en Lomas de Zamora';
     hdr();
     if(key==='inicio')heroInit();
     if(key==='obras')drawGal();

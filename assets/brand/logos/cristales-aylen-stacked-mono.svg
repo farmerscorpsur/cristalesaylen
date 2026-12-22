@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 820" role="img" aria-label="Cristales Aylén, desde 1999, vidriería">
+        <g transform="translate(200 0) scale(1.05)">
+    <g>
+      <polygon points="42,55 202,22 202,276 42,310" fill="#142C43" stroke="#142C43" stroke-width="7"/>
+      <path d="M54 68 L190 39" stroke="#D9F1FB" stroke-width="4" opacity=".9"/>
+      <polygon points="151,111 315,78 315,329 151,362" fill="#8D99A5" stroke="#FFFFFF" stroke-width="7"/>
+      <path d="M164 124 L302 96" stroke="#F5FCFF" stroke-width="4" opacity=".95"/>
+      <path d="M160 127 L105 139 Q83 144 83 171 L83 235 Q83 263 110 257 L160 247"
+            fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M204 293 L247 167 L290 281 M224 235 L270 225"
+            fill="none" stroke="#142C43" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M202 116 L202 304" stroke="#FFFFFF" stroke-width="2" opacity=".18"/>
+    </g></g>
+        <text x="380" y="490" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="65" font-weight="700" letter-spacing="4" fill="#142C43">CRISTALES</text>
+        <text x="380" y="580" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="1" fill="#142C43">AYLÉN</text>
+        <path d="M115 650 H250 M510 650 H645" stroke="#9AA5AF" stroke-width="3"/>
+        <text x="380" y="662" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="8" fill="#526170">DESDE 1999</text>
+        <text x="380" y="735" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="30" font-weight="500" letter-spacing="10" fill="#526170">VIDRIERÍA</text>
+        </svg>
