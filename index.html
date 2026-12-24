@@ -364,7 +364,7 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 .hx .w{pointer-events:none}.hx .w a,.hx .w button,.hx .gcard,.hx .rack:not(.gl) .pn{pointer-events:auto}
 .rack{position:relative;height:min(78svh,700px);min-height:560px;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .rview{position:relative;flex:1;min-height:0;perspective:1700px;perspective-origin:50% 28%}
-.rack.gl .stage{display:none}
+.rack:not(.nogl) .stage{display:none}
 .stage{position:absolute;left:50%;bottom:40px;width:0;height:0;transform-style:preserve-3d;transform:scale(var(--sc,1)) rotateX(calc(-7deg + var(--py,0)*4deg)) rotateY(calc(-20deg + var(--px,0)*10deg));transition:transform .8s var(--ease)}
 .pn{position:absolute;bottom:0;left:calc(var(--w)/-2);width:var(--w);height:var(--h);transform-style:preserve-3d;transform-origin:50% 100%;transform:translateX(calc((var(--i) - 3)*var(--gap) + var(--dx,0px))) translateZ(var(--dz,0px)) translateY(var(--dy,0px)) rotateY(var(--ry,66deg));transition:transform .75s var(--ease);cursor:pointer;outline:none}
 .pn.on{--ry:10deg;--dz:150px;--dy:-14px}
@@ -417,7 +417,7 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 #top:not(.solid) .tr .btn{background:transparent;border-color:#ffffff80;color:#fff}#top:not(.solid) .tr .btn:hover{background:#ffffff1f}
 @media(max-width:1000px){.hx .w{grid-template-columns:minmax(0,1fr);padding-top:104px;gap:8px}.rack{height:640px;min-height:0}}
 @media(max-width:600px){.hx .w{padding-bottom:28px}.hx h1{font-size:clamp(31px,8.8vw,40px);margin-bottom:12px}.hx .lead{font-size:16px;margin-bottom:20px}.hx .cta .btn{flex:1 1 0;padding:0 10px;font-size:14.5px;min-height:50px}.tru{margin-top:18px;gap:6px 18px;font-size:13.5px}
- .rack{height:600px;--sc:.6}.gcard{padding:16px;gap:12px 16px}.gcard h3{font-size:19px}.gcard .rt{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gcard .rt div{grid-template-columns:1fr;gap:5px;font-size:12.5px}.gcard .rt i b{flex:1;width:auto}.gcard .go{justify-content:space-between}}
+ .rack{height:600px}.gcard{padding:16px;gap:12px 16px}.gcard h3{font-size:19px}.gcard .rt{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gcard .rt div{grid-template-columns:1fr;gap:5px;font-size:12.5px}.gcard .rt i b{flex:1;width:auto}.gcard .go{justify-content:space-between}}
 /* selector "¿qué necesitás?" */
 .need{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:36px}
 .need a{background:var(--paper);text-decoration:none;padding:30px 28px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 20px;align-items:center;transition:background .25s}
@@ -677,13 +677,15 @@ function rackInit(el){if(el.dataset.ok)return;el.dataset.ok=1;const id=el.datase
  const sel=i=>{if(i===cur)return;cur=i;clearTimeout(back);pns.forEach((p,j)=>{p.classList.toggle('on',j===i);p.classList.toggle('af',j>i);p.classList.toggle('bf',j<i)});nb.forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)});const g=GL[i];
   card.innerHTML=`<div><h3>${g.n}<small>${g.e}</small></h3><p aria-live="${user?'polite':'off'}">${g.d}</p></div><div class="rt"${g.r?'':' style="visibility:hidden"'}>${RT.map((l,j)=>`<div><span>${l}</span><i role="img" aria-label="${g.r?g.r[j]:0} de 5">${[1,2,3,4,5].map(n=>`<b class="${g.r&&n<=g.r[j]?'f':''}"></b>`).join('')}</i></div>`).join('')}</div><div class="go"><button class="try" type="button">${svg(g.i)}<span>${g.a}</span></button><a href="#${g.sv}">Ver trabajos</a></div>`;
   card.querySelector('.try').onclick=()=>{stop();gl&&gl.demo(i)};if(gl)gl.select(i)};
+ /* sin WebGL: vidrios en CSS, a escala del espacio disponible */
+ const flat=()=>{el.classList.add('nogl');hint.textContent='Elegí un vidrio para ver para qué sirve';const v=el.querySelector('.rview');new ResizeObserver(()=>el.style.setProperty('--sc',Math.min(1,v.clientWidth/930,(v.clientHeight-70)/430).toFixed(3))).observe(v)};
  const stop=()=>{if(user)return;user=true;clearInterval(auto);hint.style.opacity=0};
  pns.forEach((p,i)=>{p.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){stop();sel(i)}});p.addEventListener('click',()=>{stop();sel(i)})});
  nb.forEach((b,i)=>b.addEventListener('click',()=>{stop();sel(i)}));
  el.addEventListener('keydown',e=>{if(!e.target.closest('.rnum')||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;e.preventDefault();stop();sel((cur+(e.key==='ArrowRight'?1:-1)+GL.length)%GL.length);nb[cur].focus({preventScroll:true})});
  sel(2);
  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
- loadGL().then(()=>{if(!el.isConnected||!window.Vidrios)return;gl=window.Vidrios(el,{onHover:i=>{stop();sel(i)},onDemo:(i,on)=>{const g=GL[i],p=card.querySelector('p');if(g.b)card.querySelector('.try span').textContent=on?g.b:g.a;p.textContent=Array.isArray(g.o)?g.o[on?0:1]:g.o;p.className='res';clearTimeout(back);if(!Array.isArray(g.o))back=setTimeout(()=>{if(cur===i){p.textContent=g.d;p.className=''}},6500)}});if(gl){el.classList.add('gl');gl.select(cur);el._gl=gl}}).catch(()=>{});
+ loadGL().then(()=>{if(!el.isConnected||!window.Vidrios)return;gl=window.Vidrios(el,{onHover:i=>{stop();sel(i)},onDemo:(i,on)=>{const g=GL[i],p=card.querySelector('p');if(g.b)card.querySelector('.try span').textContent=on?g.b:g.a;p.textContent=Array.isArray(g.o)?g.o[on?0:1]:g.o;p.className='res';clearTimeout(back);if(!Array.isArray(g.o))back=setTimeout(()=>{if(cur===i){p.textContent=g.d;p.className=''}},6500)}});if(gl){el.classList.add('gl');gl.select(cur);el._gl=gl}else flat()}).catch(()=>flat());
  if(!calm)auto=setInterval(()=>{if(!el.isConnected)return clearInterval(auto);if(!document.hidden)sel((cur+1)%GL.length)},3600)}
 /* entrada por necesidad: dibujo + frase corta, va directo al cotizador */
 const NEED=[['reposicion-urgencias','Se me rompió un vidrio','Lo reponemos en el día','<path class="mv m1" d="M8 6h14l-5 13 5 6-8 17H8z"/><path class="mv m2" d="M26 6h14v36H19l8-17-5-6z"/>'],
