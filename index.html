@@ -87,32 +87,6 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{max-width:100%;display:blo
 #app.enter{animation:fin .45s var(--ease)}
 @keyframes fin{from{opacity:0}}
 
-/* hero */
-.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;color:#fff;background:#061a2e;overflow:hidden}
-.hero .sl,.hero .sl img{position:absolute;inset:0;width:100%;height:100%}
-.hero .sl img{object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.6s ease,transform 8s linear}
-.hero .sl img.on{opacity:1;transform:scale(1)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#04192cf2 0%,#04192ca8 30%,#04192c30 64%,#04192c77 100%),linear-gradient(90deg,#04192c88,transparent 60%)}
-.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:0}
-.hero h1,.door h2,.close h2,.band h2{color:#fff}
-.hero h1{max-width:11.5em;margin-bottom:26px}
-.hero .lead{color:#dce8f1;max-width:32em;margin-bottom:34px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn.o{color:#fff;border-color:#ffffffa0}
-.hero .btn:not(.o),.close .btn:not(.o){background:#fff;color:var(--ca-navy);border-color:#fff}.hero .btn:not(.o):hover,.close .btn:not(.o):hover{background:var(--ca-ice);border-color:var(--ca-ice)}
-.strip{margin-top:clamp(40px,6vh,72px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.4fr);border-top:1px solid #ffffff38;background:linear-gradient(90deg,#ffffff10,#ffffff06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);margin-inline:calc(-1*var(--gut));padding-inline:var(--gut)}
-.strip>div{padding:20px 24px 24px 0}
-.strip>div+div{padding-left:24px;border-left:1px solid #ffffff22}
-.strip b{display:block;font-size:24px;font-weight:700;letter-spacing:-.02em}
-.strip span{font-size:14px;color:#c6d6e3}
-.strip .now{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
-.strip .now span{display:block}
-.dots{display:flex;gap:4px}
-.dots button{width:30px;height:30px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
-.dots button::after{content:"";width:18px;height:2px;background:#ffffff66;transition:background .3s,width .3s}
-.dots button.on::after{background:#fff;width:26px}
-@media(max-width:900px){.strip{grid-template-columns:1fr 1fr}.strip>div:nth-child(3){display:none}.strip .now{grid-column:1/-1;border-left:0!important;padding-left:0!important;border-top:1px solid #ffffff22}}
-
 /* intro statement */
 .intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:end}
 .intro p.big{font-size:clamp(26px,2.9vw,42px);line-height:1.22;letter-spacing:-.02em;font-weight:500;margin:0;text-wrap:balance}
@@ -374,6 +348,93 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
 .qs{display:flex;align-items:center;gap:6px}
 .qs button{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
 
+/* ===== hero interactivo: vidrios en exhibidor ===== */
+.hx{position:relative;min-height:100svh;color:#fff;overflow:hidden;background:radial-gradient(120% 90% at 72% 38%,#15426a 0%,#0a2a48 38%,#061a2e 72%);display:flex;align-items:center}
+.hx::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff07 0 1px,transparent 1px 96px),repeating-linear-gradient(0deg,#ffffff05 0 1px,transparent 1px 96px);mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+.hx .w{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:16px;align-items:center;padding-top:110px;padding-bottom:48px}
+.hx h1{color:#fff;font-size:clamp(34px,4vw,62px);margin-bottom:20px}
+.hx .lead{color:#c9dbe8;margin-bottom:30px;max-width:26em}
+.hx .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hx .btn:not(.o){background:#fff;color:var(--ca-navy);border-color:#fff}.hx .btn:not(.o):hover{background:var(--ca-ice);border-color:var(--ca-ice)}
+.hx .btn.o{color:#fff;border-color:#ffffff88}
+.tru{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:38px;font-size:14.5px;color:#c9dbe8}
+.tru span{display:flex;align-items:center;gap:8px}.tru svg{width:18px;height:18px;color:var(--ca-ice)}
+.glcv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;opacity:0;animation:glin .5s .05s forwards}
+@keyframes glin{to{opacity:1}}
+.hx .w{pointer-events:none}.hx .w a,.hx .w button,.hx .gcard,.hx .rack:not(.gl) .pn{pointer-events:auto}
+.rack{position:relative;height:min(78svh,700px);min-height:560px;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.rview{position:relative;flex:1;min-height:0;perspective:1700px;perspective-origin:50% 28%}
+.rack.gl .stage{display:none}
+.stage{position:absolute;left:50%;bottom:40px;width:0;height:0;transform-style:preserve-3d;transform:scale(var(--sc,1)) rotateX(calc(-7deg + var(--py,0)*4deg)) rotateY(calc(-20deg + var(--px,0)*10deg));transition:transform .8s var(--ease)}
+.pn{position:absolute;bottom:0;left:calc(var(--w)/-2);width:var(--w);height:var(--h);transform-style:preserve-3d;transform-origin:50% 100%;transform:translateX(calc((var(--i) - 3)*var(--gap) + var(--dx,0px))) translateZ(var(--dz,0px)) translateY(var(--dy,0px)) rotateY(var(--ry,66deg));transition:transform .75s var(--ease);cursor:pointer;outline:none}
+.pn.on{--ry:10deg;--dz:150px;--dy:-14px}
+.pn.af{--dx:86px}.pn.bf{--dx:-46px}
+.pn .f{position:absolute;inset:0;box-sizing:border-box}
+.pn .fr{transform:translateZ(calc(var(--t)/2));overflow:hidden}
+.pn .bk{transform:rotateY(180deg) translateZ(calc(var(--t)/2))}
+.pn .ed{width:var(--t);left:calc(50% - var(--t)/2)}
+.pn .er{transform:rotateY(90deg) translateZ(calc(var(--w)/2))}
+.pn .el{transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}
+.pn .tpf{height:var(--t);top:calc(var(--t)/-2);transform:rotateX(90deg)}
+.pn .sh{position:absolute;left:-14%;width:128%;height:46px;bottom:-23px;background:radial-gradient(closest-side,#000a,transparent);transform:rotateX(90deg);pointer-events:none}
+.pn .fr,.pn .bk{background:linear-gradient(118deg,#d9f1fb40,#a9d4e81a 38%,#ffffff3d 47%,#a9d4e812 56%,#397da82e);border:1px solid #d9f1fb66}
+.pn .ed,.pn .tpf{background:linear-gradient(180deg,#86cdbd,#3c8f80)}
+.pn .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,#ffffff55 46%,transparent 54%);background-size:320% 100%;animation:sweep 7s ease-in-out infinite;animation-delay:calc(var(--i)*.55s)}
+@keyframes sweep{0%{background-position:130% 0}60%,100%{background-position:-70% 0}}
+.pn.on .fr{border-color:#e8f7fc;box-shadow:0 0 0 1px #e8f7fc,0 0 60px #a9d4e840}
+.pn:focus-visible .fr{outline:2px solid #fff;outline-offset:4px}
+/* tipos */
+.g-lam .ed,.g-lam .tpf{background:linear-gradient(90deg,#3c8f80 0 40%,#eef7f6 40% 60%,#3c8f80 60%)}
+.g-lam .fr,.g-lam .bk{background:linear-gradient(118deg,#eaf6fb4d,#cfe6ef26 38%,#ffffff3d 47%,#cfe6ef1f 56%,#397da82e)}
+.g-tem .fr::before{content:"TEMPLADO";position:absolute;left:10px;bottom:10px;font:700 7px/1 Montserrat,sans-serif;letter-spacing:.12em;color:#ffffff80;border:1px solid #ffffff55;padding:3px 4px}
+.g-dvh .ed,.g-dvh .tpf{background:linear-gradient(90deg,#3c8f80 0 15%,#5c6670 15% 21%,#c8d0d7 21% 79%,#5c6670 79% 85%,#3c8f80 85%)}
+.g-dvh .fr::before{content:"";position:absolute;inset:7px;border:5px solid #c8d0d799}
+.g-esp .fr{background:linear-gradient(122deg,#b9c6cf,#f3f7fa 28%,#94a3af 44%,#e7edf1 60%,#aab7c1);border-color:#e7edf1}
+.g-esp .bk{background:#38444f;border-color:#2a333c}
+.g-esp .ed,.g-esp .tpf{background:linear-gradient(90deg,#3c8f80 0 70%,#38444f 70%)}
+.g-esm .fr,.g-esm .bk{background:linear-gradient(118deg,#eef5f9d9,#dde9f0c7 50%,#eef5f9e0);border-color:#ffffffaa}
+.g-abe .fr,.g-abe .bk{border:13px solid #b9c2ca;background:linear-gradient(118deg,#d9f1fb33,#a9d4e814 40%,#ffffff33 48%,#397da82e);box-shadow:inset 0 0 0 2px #8a949d}
+.g-abe .fr::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:9px;margin-left:-4px;background:#b9c2ca;box-shadow:0 0 0 1px #8a949d}
+.g-abe .ed,.g-abe .tpf{background:linear-gradient(90deg,#8a949d,#d3dae0 50%,#8a949d)}
+/* tarjeta */
+.gcard{position:relative;z-index:2;width:100%;max-width:640px;margin:0 auto;background:#071f38e0;border:1px solid #ffffff24;border-radius:4px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center}
+.gcard h3{color:#fff;margin:0 0 5px;font-size:21px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.gcard h3 small{font:600 13px Montserrat,sans-serif;color:var(--ca-ice);letter-spacing:0}
+.gcard p{margin:0;color:#d3e2ee;font-size:15.5px;line-height:1.45;min-height:2.9em}
+.gcard p.res{color:#fff;font-weight:600}
+.gcard .rt{display:grid;gap:7px;font-size:13px;color:#c9dbe8}
+.gcard .rt div{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:8px}
+.gcard .rt i{display:flex;gap:3px}.gcard .rt i b{width:14px;height:6px;border-radius:1px;background:#ffffff24;transition:background .3s}.gcard .rt i b.f{background:var(--ca-ice)}
+.gcard .go{grid-column:1/-1;display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap;padding-top:14px;border-top:1px solid #ffffff1c}
+.gcard .try{display:none;align-items:center;gap:9px;min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--ca-ice);color:var(--ca-navy);font:700 15px Montserrat,sans-serif;cursor:pointer;transition:background .2s}
+.gcard .try:hover{background:#fff}.gcard .try svg{width:18px;height:18px}.rack.gl .gcard .try{display:inline-flex}
+.gcard .go a{color:#fff;font-weight:600;font-size:15px;text-underline-offset:5px;text-decoration-color:var(--ca-ice);padding:10px 0}
+.rhint{position:absolute;top:0;left:0;right:0;text-align:center;font-size:14px;color:#bcd2e2;pointer-events:none;transition:opacity .4s;z-index:2}
+.rnum{position:relative;z-index:2;display:flex;justify-content:center;margin-bottom:8px}
+.rnum button{width:34px;height:34px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.rnum button::after{content:"";width:18px;height:3px;border-radius:2px;background:#ffffff4d;transition:background .3s,width .3s}
+.rnum button.on::after{background:#fff;width:28px}
+#top:not(.solid) .tr .btn{background:transparent;border-color:#ffffff80;color:#fff}#top:not(.solid) .tr .btn:hover{background:#ffffff1f}
+@media(max-width:1000px){.hx .w{grid-template-columns:minmax(0,1fr);padding-top:104px;gap:8px}.rack{height:640px;min-height:0}}
+@media(max-width:600px){.hx .w{padding-bottom:28px}.hx h1{font-size:clamp(31px,8.8vw,40px);margin-bottom:12px}.hx .lead{font-size:16px;margin-bottom:20px}.hx .cta .btn{flex:1 1 0;padding:0 10px;font-size:14.5px;min-height:50px}.tru{margin-top:18px;gap:6px 18px;font-size:13.5px}
+ .rack{height:600px;--sc:.6}.gcard{padding:16px;gap:12px 16px}.gcard h3{font-size:19px}.gcard .rt{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gcard .rt div{grid-template-columns:1fr;gap:5px;font-size:12.5px}.gcard .rt i b{flex:1;width:auto}.gcard .go{justify-content:space-between}}
+/* selector "¿qué necesitás?" */
+.need{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:36px}
+.need a{background:var(--paper);text-decoration:none;padding:30px 28px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 20px;align-items:center;transition:background .25s}
+.need svg{grid-row:1/3;width:52px;height:52px;color:var(--edge);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.need b{color:var(--ink);font-size:18px;line-height:1.25;align-self:end}.need span{color:var(--mut);font-size:15px;align-self:start}
+.need a:hover{background:var(--mist)}
+.need .mv{transition:transform .5s var(--ease),opacity .5s}
+.need a:hover .m1{transform:translate(-2.5px,2px) rotate(-7deg)}.need a:hover .m2{transform:translate(3px,3px) rotate(9deg)}.need a:hover .m3{transform:translateX(9px)}.need a:hover .m4{transform:translateX(-7px)}.need a:hover .m5{opacity:1}.m5{opacity:.25}
+.mv{transform-box:fill-box;transform-origin:center}
+@media(max-width:900px){.need{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.need a{grid-template-columns:1fr;padding:18px 16px;gap:8px}.need svg{grid-row:auto;width:42px;height:42px}.need b{font-size:16px}.need span{display:none}}
+@media(max-width:1240px){.zl{grid-template-columns:1fr}.zl li{padding:12px 0!important;border-left:0!important}}
+/* chips de puertas */
+.door ul.pl{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:6px}
+.door ul.pl li{font-size:13.5px;font-weight:500;background:#ffffff1f;border:1px solid #ffffff38;padding:5px 11px;color:#fff;backdrop-filter:blur(6px)}
+.ico{width:40px;height:40px;color:var(--ca-ice);margin-bottom:14px}
+
 /* cobertura */
 .cov{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 .cmap{background:var(--mist);border:1px solid var(--line);position:relative}
@@ -406,10 +467,6 @@ footer .bt{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;dis
  body{font-size:16px}
  .lead{font-size:17px}
  h1{font-size:clamp(36px,10.4vw,48px)}h2{font-size:clamp(28px,8vw,38px)}
- .hero{height:auto;min-height:100svh;max-height:none}
- .hero .w{min-height:100svh;padding-top:110px}
- .hero .cta .btn{flex:1 1 100%}
- .hero .lead{margin-bottom:26px}
  .strip>div{padding:14px 12px 16px 0}.strip>div+div{padding-left:12px}.strip b{font-size:19px}.strip span{font-size:13px}
  .rail a{flex-basis:72vw}
  .sg h3{font-size:17px}.sg p{display:none}.sg .ph-img{margin-bottom:10px}
@@ -597,26 +654,62 @@ function initMaps(){document.querySelectorAll('.cmap:not([data-m])').forEach(el=
  new ResizeObserver(()=>m.invalidateSize()).observe(box);
 }).catch(e=>console.warn('mapa',e))})}
 
+/* ===== exhibidor de vidrios ===== */
+/* a: texto del botón de prueba. o: lo que se ve al probarlo ([encender, apagar] en los que alternan). */
+const HIT='<path d="M14 4l6 6-3 3-6-6zM12.5 8.5L4 17l3 3 8.5-8.5"/>',EYE='<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>';
+const GL=[
+{k:'flo',n:'Vidrio común',e:'4 mm',d:'Transparente y económico. El de las ventanas de siempre.',r:[1,1,1],sv:'reposicion-urgencias',h:300,t:6,a:'Golpealo',i:HIT,o:'Se rompe en puntas grandes y filosas.'},
+{k:'lam',n:'Laminado',e:'3+3 mm',d:'Dos vidrios pegados con una lámina. El de las vidrieras.',r:[4,2,1],sv:'vidrieras-frentes',h:360,t:11,a:'Golpealo',i:HIT,o:'Se raja, pero no se cae. Tu local sigue cerrado.'},
+{k:'tem',n:'Templado',e:'10 mm',d:'Mucho más resistente. El de las puertas blindex y las mamparas.',r:[4,1,1],sv:'puertas-blindex',h:400,t:15,a:'Golpealo fuerte',i:HIT,o:'Si llega a romperse, cae en granitos, sin puntas grandes.'},
+{k:'dvh',n:'DVH',e:'4+12+4 mm',d:'Dos vidrios con aire en el medio. Menos frío, calor y ruido.',r:[2,5,1],sv:'dvh',h:370,t:28,a:'Hacé ruido',i:'<path d="M4 9v6h4l5 4V5L8 9zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>',o:'El ruido queda del otro lado y pasa mucho menos.'},
+{k:'esp',n:'Espejo',e:'4 mm',d:'A la medida de tu pared, con luz LED si querés.',r:[1,1,5],sv:'espejos',h:340,t:7,a:'Prendé el LED',b:'Apagalo',i:'<path d="M12 3v2M5 6l1.5 1.5M19 6l-1.5 1.5M9 17h6M10 20h4M8.5 14a5 5 0 1 1 7 0c-.6.6-1 1.5-1 3h-5c0-1.5-.4-2.4-1-3z"/>',o:['Luz pareja, sin sombras en la cara.','Apagado es un espejo a medida, como cualquiera.']},
+{k:'esm',n:'Esmerilado',e:'4 a 10 mm',d:'Para baños y oficinas donde querés privacidad.',r:[2,1,5],sv:'oficinas-divisores',h:320,t:8,a:'Mirá a través',i:EYE,o:'Pasa la luz, no la mirada.'},
+{k:'abe',n:'Abertura de aluminio',e:'a medida',d:'Ventanas y puertas con cualquiera de estos vidrios.',r:null,sv:'aberturas',h:390,t:30,a:'Abrila',b:'Cerrala',i:'<path d="M4 4h16v16H4zM12 4v16M15 12h3"/>',o:['Corrediza, hecha a la medida de tu hueco.','Cerrada: ahí es donde importa qué vidrio elegiste.']}];
+const RT=['Seguridad','Aislación','Privacidad'];
+const rackHTML=id=>`<div class="rack" data-rack="${id}" role="group" aria-label="Exhibidor de tipos de vidrio. Elegí uno y probalo.">
+<div class="rview"><div class="rhint" id="${id}-h">${matchMedia('(pointer:coarse)').matches?'Tocá un vidrio. Tocalo de nuevo para probarlo':'Pasá el cursor por los vidrios y hacé clic para probarlos'}</div>
+<div class="stage" id="${id}-s" style="--w:200px;--gap:88px">${GL.map((g,i)=>`<div class="pn g-${g.k}" data-gi="${i}" style="--i:${i};--h:${g.h}px;--t:${g.t}px"><span class="f bk"></span><span class="f ed el"></span><span class="f ed er"></span><span class="f tpf"></span><span class="f fr"></span><span class="sh"></span></div>`).join('')}</div></div>
+<div class="rnum" id="${id}-n">${GL.map((g,i)=>`<button type="button" aria-label="${g.n}"></button>`).join('')}</div>
+<div class="gcard" id="${id}-c"></div></div>`;
+let glP;
+const loadGL=()=>glP||(glP=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='assets/vidrios.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)}));
+function rackInit(el){if(el.dataset.ok)return;el.dataset.ok=1;const id=el.dataset.rack,pns=[...el.querySelectorAll('.pn')],nb=[...el.querySelectorAll('.rnum button')],card=$(id+'-c'),hint=$(id+'-h');let cur=-1,auto,user=false,gl=null,back;
+ const sel=i=>{if(i===cur)return;cur=i;clearTimeout(back);pns.forEach((p,j)=>{p.classList.toggle('on',j===i);p.classList.toggle('af',j>i);p.classList.toggle('bf',j<i)});nb.forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)});const g=GL[i];
+  card.innerHTML=`<div><h3>${g.n}<small>${g.e}</small></h3><p aria-live="${user?'polite':'off'}">${g.d}</p></div><div class="rt"${g.r?'':' style="visibility:hidden"'}>${RT.map((l,j)=>`<div><span>${l}</span><i role="img" aria-label="${g.r?g.r[j]:0} de 5">${[1,2,3,4,5].map(n=>`<b class="${g.r&&n<=g.r[j]?'f':''}"></b>`).join('')}</i></div>`).join('')}</div><div class="go"><button class="try" type="button">${svg(g.i)}<span>${g.a}</span></button><a href="#${g.sv}">Ver trabajos</a></div>`;
+  card.querySelector('.try').onclick=()=>{stop();gl&&gl.demo(i)};if(gl)gl.select(i)};
+ const stop=()=>{if(user)return;user=true;clearInterval(auto);hint.style.opacity=0};
+ pns.forEach((p,i)=>{p.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){stop();sel(i)}});p.addEventListener('click',()=>{stop();sel(i)})});
+ nb.forEach((b,i)=>b.addEventListener('click',()=>{stop();sel(i)}));
+ el.addEventListener('keydown',e=>{if(!e.target.closest('.rnum')||(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'))return;e.preventDefault();stop();sel((cur+(e.key==='ArrowRight'?1:-1)+GL.length)%GL.length);nb[cur].focus({preventScroll:true})});
+ sel(2);
+ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ loadGL().then(()=>{if(!el.isConnected||!window.Vidrios)return;gl=window.Vidrios(el,{onHover:i=>{stop();sel(i)},onDemo:(i,on)=>{const g=GL[i],p=card.querySelector('p');if(g.b)card.querySelector('.try span').textContent=on?g.b:g.a;p.textContent=Array.isArray(g.o)?g.o[on?0:1]:g.o;p.className='res';clearTimeout(back);if(!Array.isArray(g.o))back=setTimeout(()=>{if(cur===i){p.textContent=g.d;p.className=''}},6500)}});if(gl){el.classList.add('gl');gl.select(cur);el._gl=gl}}).catch(()=>{});
+ if(!calm)auto=setInterval(()=>{if(!el.isConnected)return clearInterval(auto);if(!document.hidden)sel((cur+1)%GL.length)},3600)}
+/* entrada por necesidad: dibujo + frase corta, va directo al cotizador */
+const NEED=[['reposicion-urgencias','Se me rompió un vidrio','Lo reponemos en el día','<path class="mv m1" d="M8 6h14l-5 13 5 6-8 17H8z"/><path class="mv m2" d="M26 6h14v36H19l8-17-5-6z"/>'],
+['espejos','Quiero un espejo','A medida o con LED','<rect x="12" y="6" width="24" height="36" rx="12"/><path d="M19 22l8-8M20 29l9-9"/><path class="mv m5" d="M6 12l-3-2M6 24H2M6 36l-3 2M42 12l3-2M42 24h4M42 36l3 2"/>'],
+['dvh','Entra frío o ruido','Doble vidrio que aísla','<path d="M26 6v36M33 6v36M26 6h7M26 42h7"/><path class="mv m4" d="M4 16c3-3 5 3 8 0s5 3 8 0M4 24c3-3 5 3 8 0s5 3 8 0M4 32c3-3 5 3 8 0s5 3 8 0"/><path d="M39 24h4"/>'],
+['mamparas','Mampara para el baño','Chau cortina','<path d="M6 6h36M6 42h36M42 6v36"/><path d="M24 6v36H6V6"/><path class="mv m3" d="M27 10h11v28H27z"/>'],
+['vidrieras-frentes','Tengo un local','Vidrieras y blindex','<path d="M6 18l3-10h30l3 10M9 18v24h30V18M6 18h36"/><path d="M14 24h10v12H14z"/><path class="mv m3" d="M29 24h6v18h-6z"/>'],
+['aberturas','Estoy en obra','Ventanas y puertas','<path d="M6 8h36v32H6zM24 8v32"/><path class="mv m3" d="M10 12h11v24H10zM18 24v3"/>']];
+const needBlock=()=>`<section class="sec"><div class="w"><h2>¿Qué necesitás?</h2><div class="need">${NEED.map(([id,t,d,p])=>`<a href="#cotizar" data-pre="${id}"><svg viewBox="0 0 48 48" aria-hidden="true">${p}</svg><b>${t}</b><span>${d}</span></a>`).join('')}</div></div></section>`;
+
 /* pages */
-const HERO=['frente-obra','hall-blindex','mampara-1','oficina-1'];
 const P={};
 P.inicio=()=>`
-<section class="hero"><div class="sl" id="sl">${HERO.map((n,i)=>pic(n,'','100vw',!!i).replace('<img','<img'+(i?'':' class="on"'))).join('')}</div>
-<div class="w">
+<section class="hx"><div class="w">
+<div>
 <h1>Vidrio a medida para casas, comercios y obras</h1>
-<p class="lead">Desde 1999 en Lomas de Zamora. Medimos, fabricamos y colocamos vidrios, espejos, mamparas, blindex y aberturas, de Lanús a Adrogué.</p>
+<p class="lead">Desde 1999 en Lomas de Zamora. Medimos, fabricamos y colocamos.</p>
 <div class="cta"><a class="btn" href="#cotizar">Pedir presupuesto</a><a class="btn o" href="${wa('Hola Cristales Aylen, tengo una urgencia con un vidrio')}" target="_blank" rel="noopener">${waI} Tengo una urgencia</a></div>
-<div class="strip"><div><b>Desde 1999</b><span>en Lomas de Zamora</span></div><div><b>5,0 en Google</b><span>según nuestros clientes</span></div><div><b>En el día</b><span>urgencias de comercios</span></div><div class="now"><div><span>En la foto</span><b id="hcap" style="font-size:17px;font-weight:600">${LABEL[HERO[0]]}</b></div><div class="dots" id="dots"></div></div></div>
+<div class="tru"><span>${svg('<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>')}5,0 en Google</span><span>${svg('<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>')}Urgencias en el día</span><span>${svg('<path d="M12 22s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>')}De Lanús a Adrogué</span></div>
+</div>
+${rackHTML('rk1')}
 </div></section>
-
-<section class="sec"><div class="w intro">
-<p class="big">Somos la vidriería que llaman los comercios cuando se rompe una vidriera, y la que eligen las familias para el espejo del baño. El mismo cuidado para un trabajo chico que para un frente de edificio.</p>
-<div class="acts"><a class="btn g" href="#servicios">Ver servicios</a><a class="btn o" href="#obras">Ver obras terminadas</a></div>
-</div></section>
-
+${needBlock()}
 <section class="sec t"><div class="w doors">
-<a class="door" href="#servicios">${pic('mampara-1','Mampara de baño colocada')}<div><h2>Para tu casa</h2><p>Espejos a medida y con LED, mamparas, reposición de vidrios rotos, DVH para el frío y el ruido, mosquiteros.</p><span class="lk">Ver servicios para el hogar</span></div></a>
-<a class="door" href="#empresas">${pic('frente-blindex','Frente de local en blindex')}<div><h2>Para tu empresa, comercio u obra</h2><p>Frentes vidriados, puertas blindex, divisores de oficina, aberturas para obra y urgencias en el día.</p><span class="lk">Ver soluciones para empresas</span></div></a>
+<a class="door" href="#servicios">${pic('mampara-1','Mampara de baño colocada')}<div><h2>Para tu casa</h2><ul class="pl"><li>Espejos y LED</li><li>Mamparas</li><li>Vidrios rotos</li><li>DVH</li><li>Mosquiteros</li></ul><span class="lk">Ver servicios para el hogar</span></div></a>
+<a class="door" href="#empresas">${pic('hall-blindex','Acceso con puertas blindex')}<div><h2>Para tu empresa, comercio u obra</h2><ul class="pl"><li>Frentes vidriados</li><li>Blindex</li><li>Divisores</li><li>Aberturas para obra</li><li>Urgencias</li></ul><span class="lk">Ver soluciones para empresas</span></div></a>
 </div></section>
 
 <section class="sec"><div class="railw"><div class="w rhd"><h2>Lo que hacemos</h2><div class="arr"><button class="ib" type="button" data-rl="-1" aria-label="Servicios anteriores">${svg('<path d="M15 6l-6 6 6 6"/>')}</button><button class="ib" type="button" data-rl="1" aria-label="Más servicios">${svg('<path d="M9 6l6 6-6 6"/>')}</button></div></div>
@@ -625,8 +718,8 @@ ${rail(SV)}</div></section>
 
 <section class="band"><div class="ph-img">${pic('puerta-edificio','Puerta de acceso a edificio','(max-width:900px) 100vw, 50vw')}</div><div>
 <h2>Sabemos lo que cuesta mantener un local abierto</h2>
-<p class="lead">Un vidrio roto es un local que no puede cerrar, una casa expuesta o una obra parada. Por eso respondemos en el acto y usamos el vidrio correcto para cada lugar.</p>
-<div class="facts"><div><b>1999</b><span>el año en que abrimos en Lomas de Zamora</span></div><div><b>11</b><span>líneas de servicio, de espejos a frentes de edificio</span></div><div><b>En el día</b><span>respuesta a urgencias de comercios</span></div><div><b>A medida</b><span>medimos en obra antes de fabricar</span></div></div>
+<p class="lead">Un vidrio roto no espera. Respondemos en el acto y usamos el vidrio correcto para cada lugar.</p>
+<div class="facts"><div><b>1999</b><span>abrimos en Lomas de Zamora</span></div><div><b>11</b><span>servicios con vidrio</span></div><div><b>En el día</b><span>urgencias de comercios</span></div><div><b>A medida</b><span>medimos antes de fabricar</span></div></div>
 </div></section>
 
 <section class="sec"><div class="w">
@@ -636,7 +729,7 @@ ${rail(SV)}</div></section>
 
 <section class="sec t"><div class="w">
 <h2>Cómo trabajamos</h2>
-<div class="steps">${[['Nos escribís','Por WhatsApp o con el cotizador: qué necesitás, fotos y medidas aproximadas.'],['Presupuesto','Te pasamos el precio y, si hace falta, coordinamos una visita para medir.'],['Fabricación','Cortamos, templamos o armamos el DVH a la medida exacta.'],['Colocación','Instalamos, sellamos y te dejamos el trabajo limpio y listo.']].map(([t,d],i)=>`<div><span class="n">Paso ${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
+<div class="steps">${[['Nos escribís','Fotos y medidas por WhatsApp.'],['Presupuesto','Precio claro. Si hace falta, vamos a medir.'],['Fabricación','Cortado y armado a medida.'],['Colocación','Instalado, sellado y limpio.']].map(([t,d],i)=>`<div><span class="n">Paso ${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
 </div></section>
 
 ${reviews()}
@@ -674,6 +767,7 @@ P.obras=()=>`${ph('Obras','Trabajos terminados por nuestro equipo. Tocá una fot
 
 const lv=n=>`<span class="lv" aria-label="${n} de 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'f':''}"></i>`).join('')}</span>`;
 P.guia=()=>`${ph('¿Qué vidrio necesito?','No todos los vidrios sirven para lo mismo. Compará los más usados antes de pedir presupuesto.',null)}
+<section class="hx" style="min-height:0"><div class="w" style="grid-template-columns:1fr;padding:40px var(--gut) 40px">${rackHTML('rk2')}</div></section>
 <section class="sec t"><div class="w">
 <table class="gt"><thead><tr><th>Vidrio</th><th>Seguridad</th><th>Térmica</th><th>Acústica</th><th>Costo</th><th>Ideal para</th></tr></thead><tbody>
 ${[['Común (float)','Económico y transparente. Al romperse deja astillas filosas.',[1,1,1,1],'Ventanas chicas, cuadros, muebles sin riesgo'],
@@ -745,16 +839,15 @@ P.cotizar=()=>`${ph('Pedir presupuesto','Cuatro pasos y te llega el pedido armad
 function tess(w,h){let t='';const cols=Math.round(w/34),rows=Math.round(h/44);let i=0;for(let r=0;r<rows;r++)for(let c=0;c<cols;c++,i++){const x=c*34+4,y=r*44+6,ww=22+(i*7)%9,hh=30+(i*5)%10,l=58+(i*37)%38;t+=`<rect x="${x}" y="${y}" width="${ww}" height="${hh}" transform="rotate(${(i*13)%14-7} ${x+ww/2} ${y+hh/2})" fill="hsl(205 30% ${l}%)"/>`}return`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Piezas de vidrio espejo cortado"><rect width="${w}" height="${h}" fill="var(--ca-navy)"/>${t}</svg>`}
 
 /* router */
-const app=$('app');let heroT;
+const app=$('app');
 $('nav').innerHTML=NAV.map(([k,t])=>`<li><a href="#${k}" data-n="${k}">${t}</a></li>`).join('');
 $('mm').insertAdjacentHTML('beforeend',NAV.map(([k,t])=>`<a href="#${k}">${t}</a>`).join('')+`<a class="btn" href="#cotizar" style="font-size:16px;margin-top:24px;border:0">Pedir presupuesto</a>`);
 $('fsv').innerHTML=SV.slice(0,7).map(s=>`<li><a href="#${s.id}">${s.t}</a></li>`).join('');
-$('bn').innerHTML=`<a href="#inicio" data-b="inicio">${svg('<path d="M3 11l9-7 9 7v9H3z"/>')}Inicio</a><a href="#servicios" data-b="servicios">${svg('<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>')}Servicios</a><a href="#cotizar" data-b="cotizar" class="cta">${svg('<path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/>')}Presupuesto</a><a href="#obras" data-b="obras">${svg('<rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>')}Obras</a><a class="wa" href="${wa('Hola Cristales Aylen, quiero hacer una consulta')}" target="_blank" rel="noopener">${svg('<path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/>')}WhatsApp</a>`;
+$('bn').innerHTML=`<a href="#inicio" data-b="inicio">${svg('<path d="M3 11l9-7 9 7v9H3z"/>')}Inicio</a><a href="#servicios" data-b="servicios">${svg('<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>')}Servicios</a><a href="#cotizar" data-b="cotizar" class="cta" aria-label="Pedir presupuesto">${svg('<path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/>')}Cotizar</a><a href="#obras" data-b="obras">${svg('<rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>')}Obras</a><a class="wa" href="${wa('Hola Cristales Aylen, quiero hacer una consulta')}" target="_blank" rel="noopener">${svg('<path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/>')}WhatsApp</a>`;
 function render(){
   const h=(location.hash||'#inicio').slice(1);
   const sv=SV.find(s=>s.id===h);
   const key=sv?'sv':(P[h]?h:'inicio');
-  clearInterval(heroT);
   app.classList.add('leave');
   setTimeout(()=>{
     app.innerHTML=sv?svPage(sv):P[key]();
@@ -766,8 +859,8 @@ function render(){
     $('mm').classList.remove('on');
     document.title=(key==='inicio'?'':(sv?sv.t:NAV.find(n=>n[0]===key)?.[1]||'Pedir presupuesto')+' · ')+'Cristales Aylén — Vidriería en Lomas de Zamora';
     hdr();
-    if(key==='inicio')heroInit();
-    initMaps();
+    
+    initMaps();document.querySelectorAll('[data-rack]').forEach(rackInit);
     if(key==='obras')drawGal();
     if(key==='tienda')shopInit();
     if(key==='cotizar')wzInit();
@@ -775,15 +868,9 @@ function render(){
     const r=$('rvw');if(r)r.addEventListener('scroll',()=>{$('rc').textContent=`${Math.round(r.scrollLeft/r.clientWidth)+1} de ${REV.length}`},{passive:true});
   },app.innerHTML?150:0);
 }
-function hdr(){const hero=app.querySelector('.hero,.phimg');const lim=hero&&app.querySelector('.hero')?60:-1;$('top').classList.toggle('solid',!app.querySelector('.hero')||scrollY>lim)}
+function hdr(){const f=app.firstElementChild;$('top').classList.toggle('solid',!(f&&f.matches('.hx'))||scrollY>60)}
 addEventListener('scroll',hdr,{passive:true});
 addEventListener('hashchange',render);
-
-function heroInit(){const im=[...$('sl').children];let i=0;
- $('dots').innerHTML=im.map((_,j)=>`<button type="button" aria-label="Ver foto ${j+1}" class="${j?'':'on'}"></button>`).join('');
- const show=n=>{i=(n+im.length)%im.length;im.forEach((x,j)=>x.classList.toggle('on',j===i));[...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===i));$('hcap').textContent=LABEL[HERO[i]]};
- $('dots').onclick=e=>{const b=e.target.closest('button');if(b){show([...$('dots').children].indexOf(b));clearInterval(heroT);heroT=setInterval(()=>show(i+1),7000)}};
- if(!matchMedia('(prefers-reduced-motion:reduce)').matches)heroT=setInterval(()=>show(i+1),7000)}
 
 function drawGal(){$('flt').innerHTML=[['todos','Todas'],...Object.entries(CATS).map(([k,[n]])=>[k,n])].map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${k===gcur}">${n}</button>`).join('');
  $('gal').innerHTML=PICS.filter(p=>gcur==='todos'||p.k===gcur).map(p=>zoom(p.n)).join('')}
